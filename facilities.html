@@ -33,7 +33,7 @@
       <div class="nav-tools order-xl-3">
         <button class="icon-btn" id="themeToggle" aria-label="Toggle theme"><i class="bi bi-sun-fill"></i></button>
         <button class="icon-btn" id="directionToggle" aria-label="Toggle text direction">LTR</button>
-        <div class="dropdown">
+        <div class="dropdown d-none d-xl-block">
           <button class="icon-btn" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Profile">
             <i class="bi bi-person"></i><i class="bi bi-chevron-down tiny-chevron"></i>
           </button>
@@ -60,6 +60,13 @@
           <li class="nav-item"><a class="nav-link" href="service.html">Service</a></li>
           <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
           <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item d-xl-none mobile-profile-block">
+            <div class="mobile-profile-header"><i class="bi bi-person-circle"></i><span>Guest Profile</span></div>
+            <div class="mobile-profile-actions">
+              <a class="mobile-profile-link" href="login.html"><i class="bi bi-box-arrow-in-right"></i> Login</a>
+              <a class="mobile-profile-link mobile-profile-accent" href="register.html"><i class="bi bi-person-plus"></i> Register</a>
+            </div>
+          </li>
         </ul>
       </div>
     </div>
