@@ -1,0 +1,592 @@
+/* StayScape Authentication & Legal Pages — Concept 01 Editorial Design */
+.auth-page,
+.legal-page {
+  background: var(--paper);
+  overflow-x: hidden;
+}
+
+.auth-page .site-nav,
+.legal-page .site-nav {
+  padding: 15px 0;
+  background: rgba(11, 37, 29, 0.96);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 10px 28px rgba(5, 20, 16, 0.24);
+}
+
+.auth-page .site-nav .navbar-nav,
+.legal-page .site-nav .navbar-nav {
+  gap: 2px;
+}
+
+.auth-page .site-nav .nav-link,
+.legal-page .site-nav .nav-link {
+  padding: 12px 9px !important;
+  white-space: nowrap;
+}
+
+.auth-page .brand-mark-svg,
+.legal-page .brand-mark-svg {
+  width: 34px;
+  height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.auth-page .nav-tools .icon-btn,
+.legal-page .nav-tools .icon-btn {
+  border-color: rgba(255, 255, 255, 0.42);
+  background: rgba(8, 28, 22, 0.36);
+}
+
+/* Auth Main Canvas */
+.auth-section {
+  min-height: calc(100vh - 120px);
+  padding: 132px 0 94px;
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(circle at 86% 18%, rgba(223, 182, 111, 0.14), transparent 36%), var(--paper);
+}
+
+.auth-palm {
+  position: absolute;
+  width: 240px;
+  height: auto;
+  color: #5b6d5e;
+  opacity: 0.11;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.auth-palm-right {
+  right: -44px;
+  top: 76px;
+}
+
+.auth-palm-left {
+  left: -44px;
+  bottom: 24px;
+  transform: scaleX(-1);
+}
+
+.auth-shell {
+  position: relative;
+  z-index: 2;
+  max-width: 1060px;
+  margin: 0 auto;
+  background: #fffaf1;
+  border: 1px solid rgba(18, 56, 44, 0.12);
+  border-radius: 26px;
+  overflow: hidden;
+  box-shadow: 0 26px 56px rgba(16, 46, 36, 0.12);
+}
+
+/* Left Sanctuary Visual Panel */
+.auth-visual {
+  position: relative;
+  min-height: 620px;
+  height: 100%;
+  background: #102e24 url("../assets/about-hero-sanctuary.jpg") center center / cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 40px 36px;
+  color: #fff;
+}
+
+.auth-visual-alt {
+  background-image: url("../assets/service-hero-pavilion.jpg");
+}
+
+.auth-visual::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(6, 24, 19, 0.25) 0%, rgba(6, 24, 19, 0.88) 100%);
+}
+
+.auth-visual-copy {
+  position: relative;
+  z-index: 2;
+}
+
+.auth-eyebrow {
+  font-size: 10px;
+  letter-spacing: 3px;
+  font-weight: 700;
+  color: #e9c98d;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.auth-eyebrow span {
+  width: 24px;
+  height: 1px;
+  background: rgba(233, 201, 141, 0.78);
+}
+
+.auth-visual-copy h2 {
+  font: 400 clamp(28px, 3vw, 38px) / 1.15 var(--serif);
+  color: #fff;
+  margin: 0 0 12px;
+}
+
+.auth-visual-copy p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: rgba(242, 239, 232, 0.86);
+  margin-bottom: 22px;
+}
+
+.auth-perk-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 13px;
+  color: rgba(242, 239, 232, 0.92);
+}
+
+.auth-perk-list span {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.auth-perk-list i {
+  color: var(--gold);
+}
+
+/* Right Form Panel */
+.auth-panel {
+  padding: 42px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+}
+
+.auth-tabs {
+  display: inline-flex;
+  padding: 4px;
+  border-radius: 34px;
+  background: #f2e8d7;
+  border: 1px solid rgba(18, 56, 44, 0.12);
+  margin-bottom: 26px;
+  align-self: flex-start;
+}
+
+.auth-tab-btn {
+  border: 0;
+  background: transparent;
+  color: #5b6359;
+  font-size: 12.5px;
+  font-weight: 700;
+  padding: 9px 22px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.auth-tab-btn.active {
+  background: var(--forest);
+  color: #fff;
+}
+
+.auth-panel h1 {
+  font: 400 clamp(30px, 3.2vw, 40px) / 1.14 var(--serif);
+  color: var(--forest);
+  margin: 0 0 8px;
+}
+
+.auth-subtitle {
+  font-size: 14px;
+  color: #5b6359;
+  margin-bottom: 24px;
+  line-height: 1.65;
+}
+
+/* Social Auth Buttons */
+.auth-social-stack {
+  display: grid;
+  gap: 11px;
+  margin-bottom: 20px;
+}
+
+.auth-social-btn {
+  width: 100%;
+  border-radius: 14px;
+  padding: 12px 16px;
+  font-size: 13.5px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.auth-social-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(16, 46, 36, 0.1);
+}
+
+.auth-google-btn {
+  background: #fff;
+  color: #1f2923;
+  border: 1px solid rgba(18, 56, 44, 0.2);
+}
+
+.auth-google-btn:hover {
+  background: #f9f6ef;
+}
+
+.auth-apple-btn {
+  background: #141917;
+  color: #fff;
+  border: 1px solid #141917;
+}
+
+.auth-apple-btn:hover {
+  background: #232b27;
+}
+
+.auth-divider {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #7d8379;
+  margin-bottom: 20px;
+}
+
+.auth-divider::before,
+.auth-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: rgba(18, 56, 44, 0.14);
+}
+
+.auth-field {
+  margin-bottom: 16px;
+}
+
+.auth-field label {
+  display: block;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+  color: #7a664c;
+  margin-bottom: 6px;
+}
+
+.auth-input-wrap {
+  position: relative;
+}
+
+.auth-field input {
+  width: 100%;
+  border: 1px solid rgba(18, 56, 44, 0.18);
+  background: #fff;
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-size: 14px;
+  color: var(--forest);
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.auth-field input:focus {
+  border-color: var(--forest);
+}
+
+.auth-pw-toggle {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: 0;
+  background: transparent;
+  color: #6b7268;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.auth-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 12.5px;
+  margin-bottom: 20px;
+  color: #5b6359;
+}
+
+.auth-remember {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.auth-remember input {
+  accent-color: var(--forest);
+}
+
+.auth-link {
+  color: var(--forest);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.auth-success-state {
+  text-align: center;
+  padding: 24px 12px;
+}
+
+.auth-success-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--forest);
+  color: var(--gold);
+  display: grid;
+  place-items: center;
+  font-size: 28px;
+  margin: 0 auto 18px;
+}
+
+.auth-success-state h2 {
+  font: 500 30px / 1.2 var(--serif);
+  color: var(--forest);
+  margin-bottom: 8px;
+}
+
+.auth-success-state p {
+  font-size: 14px;
+  color: #5b6359;
+  margin-bottom: 22px;
+}
+
+/* Legal Pages */
+.legal-hero {
+  background: #102e24;
+  color: #fff;
+  padding: 146px 0 86px;
+  position: relative;
+}
+
+.legal-hero h1 {
+  font: 400 clamp(38px, 4.8vw, 60px) / 1.08 var(--serif);
+  color: #fff;
+  margin: 12px 0;
+}
+
+.legal-hero p {
+  max-width: 560px;
+  color: rgba(235, 232, 224, 0.84);
+  font-size: 14.5px;
+}
+
+.legal-body {
+  padding: 72px 0 92px;
+  background: var(--paper);
+}
+
+.legal-card {
+  background: #fffaf1;
+  border: 1px solid rgba(18, 56, 44, 0.1);
+  border-radius: 22px;
+  padding: 36px;
+}
+
+.legal-card h2 {
+  font: 500 24px / 1.25 var(--serif);
+  color: var(--forest);
+  margin: 24px 0 10px;
+}
+
+.legal-card h2:first-child {
+  margin-top: 0;
+}
+
+.legal-card p {
+  font-size: 14.5px;
+  line-height: 1.8;
+  color: #555e54;
+}
+
+/* Footer styling match */
+.auth-footer-shell {
+  background: #0a221a;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+}
+
+.auth-page .site-footer,
+.legal-page .site-footer {
+  background: #0a221a;
+  padding: 54px 0 32px;
+}
+
+.auth-page .footer-brand strong,
+.legal-page .footer-brand strong {
+  font-size: 30px;
+}
+
+.auth-page .footer-brand small,
+.legal-page .footer-brand small {
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+
+.auth-page .footer-about,
+.legal-page .footer-about {
+  max-width: 340px;
+  font-size: 13.5px;
+  line-height: 1.75;
+  color: rgba(214, 224, 217, 0.84);
+  margin: 16px 0 22px;
+}
+
+.auth-page .site-footer .social-links,
+.legal-page .site-footer .social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.auth-page .site-footer .social-links a,
+.legal-page .site-footer .social-links a {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(223, 182, 111, 0.25);
+  color: #f3ece0;
+  display: grid;
+  place-items: center;
+  font-size: 15px;
+}
+
+.auth-page .site-footer h6,
+.legal-page .site-footer h6 {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: #e6c58a;
+  margin: 6px 0 18px;
+}
+
+.auth-page .footer-contact,
+.legal-page .footer-contact {
+  font-size: 13.5px;
+  color: rgba(226, 234, 228, 0.88);
+  margin-bottom: 12px;
+  display: flex;
+  gap: 10px;
+}
+
+.auth-page .footer-contact i,
+.legal-page .footer-contact i {
+  color: var(--gold);
+}
+
+.auth-page .footer-contact-link,
+.legal-page .footer-contact-link {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--gold);
+}
+
+.auth-page .footer-bottom,
+.legal-page .footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  margin-top: 44px;
+  padding-top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 13px;
+  color: rgba(196, 210, 201, 0.82);
+}
+
+/* Dark Mode */
+body.dark-mode.auth-page,
+body.dark-mode.legal-page {
+  --paper: #16241e;
+  --ink: #f2ebdf;
+  background: #16241e;
+}
+
+body.dark-mode.auth-page .auth-shell,
+body.dark-mode.legal-page .legal-card {
+  background: #1d3028;
+  border-color: rgba(223, 182, 111, 0.26);
+}
+
+body.dark-mode.auth-page .auth-panel h1,
+body.dark-mode.auth-page .auth-success-state h2,
+body.dark-mode.auth-page .auth-link,
+body.dark-mode.legal-page .legal-card h2 {
+  color: #f4ecde;
+}
+
+body.dark-mode.auth-page .auth-subtitle,
+body.dark-mode.auth-page .auth-meta-row,
+body.dark-mode.auth-page .auth-field label,
+body.dark-mode.auth-page .auth-success-state p,
+body.dark-mode.legal-page .legal-card p {
+  color: #c9d0c7;
+}
+
+body.dark-mode.auth-page .auth-field input {
+  background: #16251f;
+  border-color: rgba(223, 182, 111, 0.3);
+  color: #f4ecde;
+}
+
+body.dark-mode.auth-page .auth-tabs {
+  background: #15241e;
+}
+
+body.dark-mode.auth-page .auth-tab-btn {
+  color: #c9d0c7;
+}
+
+body.dark-mode.auth-page .auth-tab-btn.active {
+  background: var(--gold);
+  color: #1c261e;
+}
+
+@media (max-width: 991px) {
+  .auth-visual {
+    min-height: 290px;
+  }
+
+  .auth-panel {
+    padding: 32px 24px;
+  }
+}
+
+html[dir="rtl"] body.auth-page,
+html[dir="rtl"] body.legal-page {
+  text-align: right;
+}
+
+html[dir="rtl"] .auth-pw-toggle {
+  right: auto;
+  left: 12px;
+}

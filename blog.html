@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The StayScape Journal | StayScape</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <meta name="description" content="Travel stories, architectural notes, culinary journeys, and destination guides from The StayScape Journal.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <link href="css/blog.css" rel="stylesheet">
+</head>
+<body class="blog-page">
+  <!-- Navbar (Matching Home) -->
+  <nav class="navbar navbar-expand-xl navbar-dark site-nav fixed-top">
+    <div class="container-fluid px-lg-5">
+      <a class="navbar-brand brand-lockup" href="index.html">
+        <span class="brand-mark-svg" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="32" height="32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 5C14.8 10.2 14.2 16.4 18 22.5C21.8 16.4 21.2 10.2 18 5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+            <path d="M18 22.5C12.2 21.6 7.8 17.5 6.5 11.8C11.4 12.1 15.6 15.6 18 22.5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+            <path d="M18 22.5C23.8 21.6 28.2 17.5 29.5 11.8C24.6 12.1 20.4 15.6 18 22.5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+            <path d="M10 25.5C14.8 27.6 21.2 27.6 26 25.5" stroke="#dfb66f" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span><strong>StayScape</strong><small>HOTELS · RESORTS · EXPERIENCES</small></span>
+      </a>
+
+      <div class="nav-tools order-xl-3">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme"><i class="bi bi-sun-fill"></i></button>
+        <button class="icon-btn" id="directionToggle" aria-label="Toggle text direction">LTR</button>
+        <div class="dropdown">
+          <button class="icon-btn" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Profile">
+            <i class="bi bi-person"></i><i class="bi bi-chevron-down tiny-chevron"></i>
+          </button>
+          <ul class="dropdown-menu dropdown-menu-end profile-menu">
+            <li><a class="dropdown-item" href="login.html"><i class="bi bi-box-arrow-in-right me-2"></i>Login</a></li>
+            <li><a class="dropdown-item" href="register.html"><i class="bi bi-person-plus me-2"></i>Register</a></li>
+          </ul>
+        </div>
+        <a href="reservations.html" class="btn btn-gold nav-cta d-none d-sm-inline-flex align-items-center gap-2">Discover Stays <i class="bi bi-arrow-right"></i></a>
+      </div>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse order-xl-2" id="mainNav">
+        <ul class="navbar-nav mx-auto align-items-xl-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="home2.html">Home 2</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="properties.html">Properties</a></li>
+          <li class="nav-item"><a class="nav-link" href="rooms.html">Rooms</a></li>
+          <li class="nav-item"><a class="nav-link" href="facilities.html">Facilities</a></li>
+          <li class="nav-item"><a class="nav-link" href="service.html">Service</a></li>
+          <li class="nav-item"><a class="nav-link active" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section (Home Style + Floating Journal Search Bar) -->
+  <header class="blog-hero">
+    <div class="blog-hero-bg"></div>
+    <div class="blog-hero-shade"></div>
+
+    <div class="container blog-hero-content">
+      <div class="blog-eyebrow"><span></span> THE STAYSCAPE JOURNAL <span></span></div>
+      <h1>Stories That Take You<br>Somewhere Beautiful</h1>
+      <p>Travel essays, coastal destination guides, architectural notes, and culinary discoveries from our collection.</p>
+      <div class="d-flex flex-wrap align-items-center gap-3 hero-actions">
+        <a href="#featured-story" class="btn btn-gold d-inline-flex align-items-center gap-2">Read Featured Story <i class="bi bi-arrow-right"></i></a>
+        <a href="#journal-grid" class="btn blog-btn-glass d-inline-flex align-items-center gap-2"><i class="bi bi-book"></i> Browse All Stories</a>
+      </div>
+    </div>
+
+    <div class="blog-hero-wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 116" preserveAspectRatio="none">
+        <path class="blog-wave-stroke-gold" d="M0,46 C290,104 600,6 950,36 C1180,55 1330,100 1440,66" />
+        <path class="blog-wave-fill-paper" d="M0,54 C290,112 600,14 950,44 C1180,63 1330,106 1440,72 L1440,116 L0,116 Z" />
+      </svg>
+    </div>
+
+    <div class="container blog-search-wrap">
+      <form class="blog-search-bar row g-0 align-items-center" id="blogSearchForm">
+        <label class="blog-field col-md">
+          <i class="bi bi-search"></i>
+          <span><small>Search Journal</small><input type="text" id="blogQuery" placeholder="Keywords, destinations, or writers..." aria-label="Search journal"></span>
+        </label>
+        <label class="blog-field col-md">
+          <i class="bi bi-journal-bookmark"></i>
+          <span>
+            <small>Topic</small>
+            <select id="blogCategorySelect" aria-label="Topic">
+              <option value="all">All Topics</option>
+              <option value="slow-travel">Slow Travel</option>
+              <option value="destination">Destination Guides</option>
+              <option value="architecture">Architecture &amp; Design</option>
+              <option value="culinary">Culinary Stories</option>
+              <option value="wellness">Wellness &amp; Spa</option>
+              <option value="behind-stays">Behind the Stays</option>
+            </select>
+          </span>
+        </label>
+        <div class="blog-submit-wrap col-md-auto">
+          <button type="submit" class="btn btn-forest w-100">Find Stories <i class="bi bi-arrow-right"></i></button>
+        </div>
+      </form>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECTION 1: Editor's Featured Story -->
+    <section class="blog-featured organic-section" id="featured-story">
+      <svg class="blog-palm blog-palm-right" viewBox="0 0 220 260" fill="currentColor" aria-hidden="true">
+        <path d="M210,15 C155,45 125,85 110,145 C140,115 170,95 215,82 C175,112 142,140 124,185 C155,165 186,154 218,150 C178,175 148,198 132,245 C118,200 105,165 125,115 C88,128 52,155 24,195 C46,145 84,112 130,95 C88,92 48,104 12,128 C48,88 94,72 145,74 C112,52 72,42 30,48 C78,28 132,30 175,54 C162,34 150,18 135,5 C165,12 190,15 210,15 Z" />
+      </svg>
+
+      <div class="container">
+        <div class="row align-items-center g-4 g-xl-5">
+          <div class="col-lg-6 reveal">
+            <div class="featured-visual-wrap">
+              <div class="featured-arch-frame">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=85" alt="Sunlit tropical shoreline at dawn" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+              </div>
+              <a href="blog-detail.html?id=slower-kind-of-escape" class="featured-inset-card">
+                <img src="assets/Luxury Tropical Resort at Sunset.png" alt="StayScape infinity pool at twilight">
+                <span>READ ISSUE 14 <i class="bi bi-arrow-up-right"></i></span>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-6 reveal">
+            <div class="eyebrow"><span></span> EDITOR'S PICK · SLOW TRAVEL</div>
+            <h2 class="section-title">The Art of a Slower<br>Kind of Escape</h2>
+            <p class="section-copy">Why leaving room for unscheduled mornings beside the infinity pool transforms the way we remember a destination—featuring reflections from Maldives, Goa, and Coorg.</p>
+            <div class="featured-author-meta">
+              <span><strong>Meera Krishnan</strong> · Senior Travel Editor</span>
+              <span>6 min read · Nov 2026</span>
+            </div>
+            <a href="blog-detail.html?id=slower-kind-of-escape" class="btn btn-gold mt-3 d-inline-flex align-items-center gap-2">Read Full Story <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: Browse by Journal Topics -->
+    <section class="blog-topics organic-section">
+      <svg class="blog-palm blog-palm-left" viewBox="0 0 220 260" fill="currentColor" aria-hidden="true">
+        <path d="M210,15 C155,45 125,85 110,145 C140,115 170,95 215,82 C175,112 142,140 124,185 C155,165 186,154 218,150 C178,175 148,198 132,245 C118,200 105,165 125,115 C88,128 52,155 24,195 C46,145 84,112 130,95 C88,92 48,104 12,128 C48,88 94,72 145,74 C112,52 72,42 30,48 C78,28 132,30 175,54 C162,34 150,18 135,5 C165,12 190,15 210,15 Z" />
+      </svg>
+
+      <div class="container">
+        <div class="blog-heading-row reveal">
+          <div>
+            <div class="eyebrow"><span></span> CURATED CHAPTERS</div>
+            <h2 class="section-title">Browse by Journal Topic</h2>
+          </div>
+          <p class="section-copy">Pick a theme below to filter our stories by travel style, architecture, cuisine, or wellness.</p>
+        </div>
+
+        <div class="topic-tile-grid reveal">
+          <a href="#journal-grid" class="topic-tile blog-topic-filter topic-tile-jump active" data-filter="all">
+            <i class="bi bi-journals"></i><span>All Stories</span>
+          </a>
+          <a href="#journal-grid" class="topic-tile blog-topic-filter topic-tile-jump" data-filter="destination">
+            <i class="bi bi-compass"></i><span>Destination Guides</span>
+          </a>
+          <a href="#journal-grid" class="topic-tile blog-topic-filter topic-tile-jump" data-filter="architecture">
+            <i class="bi bi-buildings"></i><span>Architecture</span>
+          </a>
+          <a href="#journal-grid" class="topic-tile blog-topic-filter topic-tile-jump" data-filter="culinary">
+            <i class="bi bi-cup-hot"></i><span>Culinary</span>
+          </a>
+          <a href="#journal-grid" class="topic-tile blog-topic-filter topic-tile-jump" data-filter="wellness">
+            <i class="bi bi-flower1"></i><span>Wellness &amp; Spa</span>
+          </a>
+          <a href="#journal-grid" class="topic-tile blog-topic-filter topic-tile-jump" data-filter="slow-travel">
+            <i class="bi bi-sun"></i><span>Slow Travel</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: Latest Journal Stories Grid -->
+    <section class="blog-grid-section organic-section" id="journal-grid">
+      <div class="container">
+        <div class="blog-filter-bar">
+          <div>
+            <div class="eyebrow"><span></span> LATEST STORIES</div>
+            <h2 class="section-title mb-0">Dispatches From the Collection</h2>
+          </div>
+          <div class="blog-count"><span id="blogCount">06</span> ARTICLES PUBLISHED</div>
+        </div>
+
+        <div class="row g-4" id="blogGrid">
+          <!-- Article 1 -->
+          <div class="col-lg-4 col-md-6 blog-item" data-category="slow-travel" data-title="The Art of a Slower Kind of Escape" data-author="Meera Krishnan">
+            <article class="blog-card reveal">
+              <div class="blog-card-img">
+                <a href="blog-detail.html?id=slower-kind-of-escape" class="d-block h-100">
+                  <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=85" alt="Tropical shoreline escape" loading="lazy" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+                </a>
+                <span class="blog-pill">SLOW TRAVEL</span>
+                <button type="button" class="blog-bookmark" aria-label="Save article"><i class="bi bi-bookmark"></i></button>
+              </div>
+              <div class="blog-card-body">
+                <div class="blog-meta"><span>NOV 2026</span><span>6 MIN READ</span></div>
+                <h3><a href="blog-detail.html?id=slower-kind-of-escape">The Art of a Slower Kind of Escape</a></h3>
+                <p>Why leaving room for unscheduled mornings by the infinity pool transforms how we remember a journey.</p>
+                <div class="blog-card-foot">
+                  <span>Meera Krishnan</span>
+                  <a href="blog-detail.html?id=slower-kind-of-escape" class="blog-read-link">Read Story <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Article 2 -->
+          <div class="col-lg-4 col-md-6 blog-item" data-category="destination" data-title="Finding Beauty Along Scenic Coastal Routes" data-author="Meera Krishnan">
+            <article class="blog-card reveal">
+              <div class="blog-card-img">
+                <a href="blog-detail.html?id=scenic-coastal-routes" class="d-block h-100">
+                  <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=900&q=85" alt="Scenic mountain and lake travel route" loading="lazy" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+                </a>
+                <span class="blog-pill">DESTINATION GUIDE</span>
+                <button type="button" class="blog-bookmark" aria-label="Save article"><i class="bi bi-bookmark"></i></button>
+              </div>
+              <div class="blog-card-body">
+                <div class="blog-meta"><span>NOV 2026</span><span>5 MIN READ</span></div>
+                <h3><a href="blog-detail.html?id=scenic-coastal-routes">Finding Beauty Along Scenic Coastal Routes</a></h3>
+                <p>From Malabar’s palm-lined coves to the Aegean cliffs of Santorini, the road between stays holds its own magic.</p>
+                <div class="blog-card-foot">
+                  <span>Meera Krishnan</span>
+                  <a href="blog-detail.html?id=scenic-coastal-routes" class="blog-read-link">Read Story <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Article 3 -->
+          <div class="col-lg-4 col-md-6 blog-item" data-category="architecture" data-title="Spaces Shaped by Sea Breeze and Natural Stone" data-author="Oliver Grant">
+            <article class="blog-card reveal">
+              <div class="blog-card-img">
+                <a href="blog-detail.html?id=architecture-of-calm" class="d-block h-100">
+                  <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85" alt="Natural stone and timber resort lounge" loading="lazy" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+                </a>
+                <span class="blog-pill">ARCHITECTURE</span>
+                <button type="button" class="blog-bookmark" aria-label="Save article"><i class="bi bi-bookmark"></i></button>
+              </div>
+              <div class="blog-card-body">
+                <div class="blog-meta"><span>OCT 2026</span><span>7 MIN READ</span></div>
+                <h3><a href="blog-detail.html?id=architecture-of-calm">Spaces Shaped by Sea Breeze and Natural Stone</a></h3>
+                <p>How regional timber, open-air arches, and water reflections create quiet thermal comfort without clutter.</p>
+                <div class="blog-card-foot">
+                  <span>Oliver Grant</span>
+                  <a href="blog-detail.html?id=architecture-of-calm" class="blog-read-link">Read Story <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Article 4 -->
+          <div class="col-lg-4 col-md-6 blog-item" data-category="culinary" data-title="Inside Our Wood-Fired Coastal Kitchens" data-author="Sora Takahashi">
+            <article class="blog-card reveal">
+              <div class="blog-card-img">
+                <a href="blog-detail.html?id=wood-fired-coastal-kitchens" class="d-block h-100">
+                  <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85" alt="Gourmet coastal culinary plating" loading="lazy" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+                </a>
+                <span class="blog-pill">CULINARY STORIES</span>
+                <button type="button" class="blog-bookmark" aria-label="Save article"><i class="bi bi-bookmark"></i></button>
+              </div>
+              <div class="blog-card-body">
+                <div class="blog-meta"><span>OCT 2026</span><span>4 MIN READ</span></div>
+                <h3><a href="blog-detail.html?id=wood-fired-coastal-kitchens">Inside Our Wood-Fired Coastal Kitchens</a></h3>
+                <p>Morning catch, heirloom spices, and botanical sunset infusions defining the StayScape dining table.</p>
+                <div class="blog-card-foot">
+                  <span>Sora Takahashi</span>
+                  <a href="blog-detail.html?id=wood-fired-coastal-kitchens" class="blog-read-link">Read Story <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Article 5 -->
+          <div class="col-lg-4 col-md-6 blog-item" data-category="wellness" data-title="Restorative Morning Rituals by the Lagoon" data-author="Meera Krishnan">
+            <article class="blog-card reveal">
+              <div class="blog-card-img">
+                <a href="blog-detail.html?id=ayurvedic-morning-rituals" class="d-block h-100">
+                  <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=900&q=85" alt="Spa wellness treatment" loading="lazy" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+                </a>
+                <span class="blog-pill">WELLNESS &amp; SPA</span>
+                <button type="button" class="blog-bookmark" aria-label="Save article"><i class="bi bi-bookmark"></i></button>
+              </div>
+              <div class="blog-card-body">
+                <div class="blog-meta"><span>SEP 2026</span><span>5 MIN READ</span></div>
+                <h3><a href="blog-detail.html?id=ayurvedic-morning-rituals">Restorative Morning Rituals by the Lagoon</a></h3>
+                <p>Simple breathwork, warm herbal oils, and sunrise swimming practices that reset your rhythm in 48 hours.</p>
+                <div class="blog-card-foot">
+                  <span>Meera Krishnan</span>
+                  <a href="blog-detail.html?id=ayurvedic-morning-rituals" class="blog-read-link">Read Story <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Article 6 -->
+          <div class="col-lg-4 col-md-6 blog-item" data-category="behind-stays" data-title="Monsoon Mist in Coorg & Autumn Maples in Kyoto" data-author="Oliver Grant">
+            <article class="blog-card reveal">
+              <div class="blog-card-img">
+                <a href="blog-detail.html?id=kyoto-and-coorg-seasons" class="d-block h-100">
+                  <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=900&q=85" alt="Forest cabin retreat in misty hills" loading="lazy" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+                </a>
+                <span class="blog-pill">BEHIND THE STAYS</span>
+                <button type="button" class="blog-bookmark" aria-label="Save article"><i class="bi bi-bookmark"></i></button>
+              </div>
+              <div class="blog-card-body">
+                <div class="blog-meta"><span>SEP 2026</span><span>6 MIN READ</span></div>
+                <h3><a href="blog-detail.html?id=kyoto-and-coorg-seasons">Monsoon Mist in Coorg &amp; Autumn Maples in Kyoto</a></h3>
+                <p>Why shoulder-season travel reveals the quietest, most atmospheric side of our hillside and heritage sanctuaries.</p>
+                <div class="blog-card-foot">
+                  <span>Oliver Grant</span>
+                  <a href="blog-detail.html?id=kyoto-and-coorg-seasons" class="blog-read-link">Read Story <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="no-blogs" id="noBlogs">
+          <i class="bi bi-journal-x"></i>
+          <h3>No matching articles found</h3>
+          <p>Try another keyword or reset your topic filter.</p>
+          <button type="button" class="btn btn-gold mt-2" id="resetBlogFilters">Show All Articles</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: Destination Dispatches (Deep Forest Band with Organic Waves) -->
+    <section class="blog-dispatches">
+      <div class="blog-wave-top" aria-hidden="true">
+        <svg viewBox="0 0 1440 58" preserveAspectRatio="none">
+          <path class="blog-wave-fill-paper" d="M0,0 L1440,0 L1440,26 C1120,62 760,-8 410,36 C210,60 80,44 0,24 Z" />
+        </svg>
+      </div>
+
+      <div class="container blog-band-inner">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-4 reveal">
+            <div class="eyebrow light-eyebrow">DESTINATION DISPATCHES <span></span></div>
+            <h2 class="section-title text-white">Postcards From<br>Our Sanctuaries</h2>
+            <p class="section-copy text-white-50">Visual essays capturing twilight horizons, cliffside mornings, and tranquil maple gardens across the collection.</p>
+            <a href="properties.html" class="btn btn-gold mt-3 d-inline-flex align-items-center gap-2">Explore Destinations <i class="bi bi-arrow-right"></i></a>
+          </div>
+
+          <div class="col-lg-8">
+            <div class="row g-3">
+              <div class="col-md-4 reveal">
+                <a class="dispatch-card" href="blog-detail.html?id=slower-kind-of-escape">
+                  <img src="assets/Luxury Tropical Resort at Sunset.png" alt="Maldives infinity pool at twilight">
+                  <span class="dispatch-overlay">
+                    <strong>Maldives at Dusk</strong>
+                    <span><i class="bi bi-geo-alt"></i> Indian Ocean · 6 min</span>
+                  </span>
+                  <span class="dispatch-arrow"><i class="bi bi-arrow-right"></i></span>
+                </a>
+              </div>
+              <div class="col-md-4 reveal">
+                <a class="dispatch-card" href="blog-detail.html?id=scenic-coastal-routes">
+                  <img src="https://images.unsplash.com/photo-1533104816931-20fa691ff6ca?auto=format&fit=crop&w=800&q=85" alt="Santorini coastal cliffside" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+                  <span class="dispatch-overlay">
+                    <strong>Aegean Horizons</strong>
+                    <span><i class="bi bi-geo-alt"></i> Santorini · 5 min</span>
+                  </span>
+                  <span class="dispatch-arrow"><i class="bi bi-arrow-right"></i></span>
+                </a>
+              </div>
+              <div class="col-md-4 reveal">
+                <a class="dispatch-card" href="blog-detail.html?id=kyoto-and-coorg-seasons">
+                  <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=85" alt="Kyoto garden sanctuary" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+                  <span class="dispatch-overlay">
+                    <strong>Quiet Courtyard</strong>
+                    <span><i class="bi bi-geo-alt"></i> Kyoto · 6 min</span>
+                  </span>
+                  <span class="dispatch-arrow"><i class="bi bi-arrow-right"></i></span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="blog-wave-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1440 58" preserveAspectRatio="none">
+          <path class="blog-wave-fill-paper" d="M0,26 C320,-8 680,62 1060,22 C1240,4 1360,18 1440,36 L1440,58 L0,58 Z" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- SECTION 5: Culinary & Taste Stories (Home 3-Circle Collage) -->
+    <section class="blog-culinary organic-section">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5 reveal">
+            <div class="culinary-collage">
+              <div class="culinary-circle culinary-main">
+                <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85" alt="Chef plated coastal meal" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+              </div>
+              <div class="culinary-circle culinary-top">
+                <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=500&q=85" alt="Fine dining ambiance" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+              </div>
+              <div class="culinary-circle culinary-bottom">
+                <img src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?auto=format&fit=crop&w=500&q=85" alt="Botanical culinary harvest" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7 reveal">
+            <div class="eyebrow"><span></span> TABLE NOTES</div>
+            <h2 class="section-title">Flavours Worth Travelling For</h2>
+            <p class="section-copy mb-4">Our culinary writers spend mornings with coastal fishermen and estate coffee roasters to bring you the stories behind every dish.</p>
+            <div class="row g-3">
+              <div class="col-md-4">
+                <a href="blog-detail.html?id=wood-fired-coastal-kitchens" class="table-note-card">
+                  <span>01 / KITCHEN</span>
+                  <h4>Wood-Fired Sea Bass</h4>
+                  <p>Coconut husk embers &amp; heirloom coastal spices.</p>
+                </a>
+              </div>
+              <div class="col-md-4">
+                <a href="blog-detail.html?id=kyoto-and-coorg-seasons" class="table-note-card">
+                  <span>02 / ROASTERY</span>
+                  <h4>Coorg Dawn Brews</h4>
+                  <p>Single-estate shade-grown arabica poured fresh.</p>
+                </a>
+              </div>
+              <div class="col-md-4">
+                <a href="blog-detail.html?id=ayurvedic-morning-rituals" class="table-note-card">
+                  <span>03 / BOTANICALS</span>
+                  <h4>Hibiscus &amp; Ginger</h4>
+                  <p>Zero-proof sunset elixirs served beside the pool.</p>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: Architecture & Sanctuary Design (Deep Forest Story Strip) -->
+    <section class="blog-architecture">
+      <div class="blog-wave-top" aria-hidden="true">
+        <svg viewBox="0 0 1440 58" preserveAspectRatio="none">
+          <path class="blog-wave-fill-paper" d="M0,0 L1440,0 L1440,34 C1110,-6 740,58 370,18 C190,-2 75,18 0,32 Z" />
+        </svg>
+      </div>
+
+      <div class="arch-band-inner">
+        <div class="arch-image"></div>
+        <div class="container arch-content reveal">
+          <div class="eyebrow light-eyebrow">ARCHITECTURE &amp; DESIGN</div>
+          <h2 class="section-title text-white">Spaces Shaped by Sea Breeze<br>and Natural Light</h2>
+          <p>Explore how vernacular timber, lime plaster, and quiet water courts shape serene sanctuaries without excess.</p>
+          <a href="blog-detail.html?id=architecture-of-calm" class="btn btn-gold d-inline-flex align-items-center gap-2">Read Design Essay <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="blog-wave-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1440 58" preserveAspectRatio="none">
+          <path class="blog-wave-fill-paper" d="M0,32 C340,-4 760,56 1140,18 C1280,4 1380,12 1440,24 L1440,58 L0,58 Z" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- SECTION 7: Wellness & Mindful Rituals -->
+    <section class="blog-wellness organic-section">
+      <svg class="blog-palm blog-palm-right" viewBox="0 0 220 260" fill="currentColor" aria-hidden="true">
+        <path d="M210,15 C155,45 125,85 110,145 C140,115 170,95 215,82 C175,112 142,140 124,185 C155,165 186,154 218,150 C178,175 148,198 132,245 C118,200 105,165 125,115 C88,128 52,155 24,195 C46,145 84,112 130,95 C88,92 48,104 12,128 C48,88 94,72 145,74 C112,52 72,42 30,48 C78,28 132,30 175,54 C162,34 150,18 135,5 C165,12 190,15 210,15 Z" />
+      </svg>
+
+      <div class="container">
+        <div class="blog-heading-row reveal">
+          <div>
+            <div class="eyebrow"><span></span> MINDFUL LIVING</div>
+            <h2 class="section-title">Wellness &amp; Restorative Rituals</h2>
+          </div>
+          <a href="service.html" class="btn btn-outline-forest">Explore Spa Services <i class="bi bi-arrow-right ms-1"></i></a>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6 reveal">
+            <div class="wellness-note-card">
+              <i class="bi bi-sunrise"></i>
+              <h3>Dawn Breathwork by the Lagoon</h3>
+              <p>Ten quiet minutes before sunrise that restore circadian balance during coastal travel.</p>
+              <a href="blog-detail.html?id=ayurvedic-morning-rituals">Read Ritual <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 reveal">
+            <div class="wellness-note-card">
+              <i class="bi bi-droplet"></i>
+              <h3>Botanical Oils &amp; Hydrotherapy</h3>
+              <p>Why warm sesame, vetiver, and saltwater plunges work together to melt travel fatigue.</p>
+              <a href="blog-detail.html?id=ayurvedic-morning-rituals">Read Ritual <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-12 reveal">
+            <div class="wellness-note-card">
+              <i class="bi bi-moon-stars"></i>
+              <h3>The Screen-Free Evening Hour</h3>
+              <p>Lantern-lit terraces and curated books that invite genuine rest before sleep.</p>
+              <a href="blog-detail.html?id=slower-kind-of-escape">Read Ritual <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8: Meet Our Storytellers & Contributors -->
+    <section class="blog-authors organic-section">
+      <div class="container">
+        <div class="blog-heading-row reveal">
+          <div>
+            <div class="eyebrow"><span></span> CONTRIBUTORS</div>
+            <h2 class="section-title">The Voices Behind the Journal</h2>
+          </div>
+          <p class="section-copy">Travel editors, architectural critics, and culinary storytellers documenting life across our sanctuaries.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6 reveal">
+            <div class="author-card">
+              <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=85" alt="Meera Krishnan, Senior Travel Editor" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+              <div class="author-card-body">
+                <span>SENIOR TRAVEL EDITOR</span>
+                <h3>Meera Krishnan</h3>
+                <p>Writes about slow coastal journeys, heritage stays, and mindful travel across South Asia.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 reveal">
+            <div class="author-card">
+              <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=85" alt="Oliver Grant, Architecture Critic" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+              <div class="author-card-body">
+                <span>ARCHITECTURE &amp; DESIGN</span>
+                <h3>Oliver Grant</h3>
+                <p>Explores vernacular materials, passive coastal cooling, and tranquil resort craftsmanship.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-12 reveal">
+            <div class="author-card">
+              <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=600&q=85" alt="Sora Takahashi, Culinary Writer" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+              <div class="author-card-body">
+                <span>CULINARY &amp; CULTURE</span>
+                <h3>Sora Takahashi</h3>
+                <p>Chronicles regional harvests, open-fire kitchens, and botanical beverage craft.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 9: Curated Travel Checklists & Seasonal Guides -->
+    <section class="blog-guides organic-section">
+      <svg class="blog-palm blog-palm-left" viewBox="0 0 220 260" fill="currentColor" aria-hidden="true">
+        <path d="M210,15 C155,45 125,85 110,145 C140,115 170,95 215,82 C175,112 142,140 124,185 C155,165 186,154 218,150 C178,175 148,198 132,245 C118,200 105,165 125,115 C88,128 52,155 24,195 C46,145 84,112 130,95 C88,92 48,104 12,128 C48,88 94,72 145,74 C112,52 72,42 30,48 C78,28 132,30 175,54 C162,34 150,18 135,5 C165,12 190,15 210,15 Z" />
+      </svg>
+
+      <div class="container">
+        <div class="blog-heading-row reveal">
+          <div>
+            <div class="eyebrow"><span></span> FIELD NOTES</div>
+            <h2 class="section-title">Seasonal Guides &amp; Field Checklists</h2>
+          </div>
+          <p class="section-copy">Quick practical reads to help you pack thoughtfully and time every destination at its best.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3 reveal">
+            <a href="blog-detail.html?id=slower-kind-of-escape" class="guide-card">
+              <span class="guide-num">01</span>
+              <h3>Packing Light for Coastal Villas</h3>
+              <p>Linen layers, reef-safe sun care, and breezy evening silhouettes.</p>
+            </a>
+          </div>
+          <div class="col-md-6 col-lg-3 reveal">
+            <a href="blog-detail.html?id=scenic-coastal-routes" class="guide-card">
+              <span class="guide-num">02</span>
+              <h3>48 Hours in Heritage Udaipur</h3>
+              <p>Dawn boat rides, sandstone courtyards, and rooftop sunsets.</p>
+            </a>
+          </div>
+          <div class="col-md-6 col-lg-3 reveal">
+            <a href="blog-detail.html?id=kyoto-and-coorg-seasons" class="guide-card">
+              <span class="guide-num">03</span>
+              <h3>When to Visit Coorg &amp; Kyoto</h3>
+              <p>Month-by-month weather notes for misty hills and autumn maples.</p>
+            </a>
+          </div>
+          <div class="col-md-6 col-lg-3 reveal">
+            <a href="blog-detail.html?id=wood-fired-coastal-kitchens" class="guide-card">
+              <span class="guide-num">04</span>
+              <h3>Dining Etiquette &amp; Chef Tables</h3>
+              <p>How to reserve twilight cabanas and custom tasting menus.</p>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 10: Reader Reflections & Journal CTA -->
+    <section class="blog-cta">
+      <div class="blog-wave-top" aria-hidden="true">
+        <svg viewBox="0 0 1440 58" preserveAspectRatio="none">
+          <path class="blog-wave-fill-paper" d="M0,0 L1440,0 L1440,26 C1120,62 760,-8 410,36 C210,60 80,44 0,24 Z" />
+        </svg>
+      </div>
+
+      <div class="container blog-cta-inner reveal">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <div class="eyebrow light-eyebrow"><span></span> READER REFLECTIONS</div>
+            <h2 class="section-title text-white">Let Every Journey<br>Become a Story</h2>
+            <p class="text-white-50 mb-4">Inspired by our coastal dispatches or architectural notes? Discover the sanctuaries behind the stories and plan your next escape.</p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="properties.html" class="btn btn-gold d-inline-flex align-items-center gap-2">Explore Properties <i class="bi bi-arrow-right"></i></a>
+              <a href="reservations.html" class="btn blog-btn-glass">Plan Your Stay</a>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="reader-quote-box">
+              <span class="reader-quote-mark">“</span>
+              <p>"Reading the StayScape Journal led us to Mistwood Hideaway during monsoon season—easily the quietest, most restorative four days we have ever spent."</p>
+              <div class="reader-quote-meta">
+                <strong>Rohan &amp; Tara Kapoor</strong>
+                <span>Readers · Mumbai, India</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="blog-wave-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1440 58" preserveAspectRatio="none">
+          <path class="blog-wave-fill-footer" d="M0,32 C340,-4 760,56 1140,18 C1280,4 1380,12 1440,24 L1440,58 L0,58 Z" />
+        </svg>
+      </div>
+    </section>
+  </main>
+
+  <!-- Enlarged Footer (Matching Home) -->
+  <div class="blog-footer-shell">
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row g-4 g-lg-5 footer-main">
+          <div class="col-lg-3 col-md-12">
+            <a class="navbar-brand brand-lockup footer-brand" href="index.html">
+              <span class="brand-mark-svg" aria-hidden="true">
+                <svg viewBox="0 0 36 36" width="38" height="38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M18 5C14.8 10.2 14.2 16.4 18 22.5C21.8 16.4 21.2 10.2 18 5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+                  <path d="M18 22.5C12.2 21.6 7.8 17.5 6.5 11.8C11.4 12.1 15.6 15.6 18 22.5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+                  <path d="M18 22.5C23.8 21.6 28.2 17.5 29.5 11.8C24.6 12.1 20.4 15.6 18 22.5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+                  <path d="M10 25.5C14.8 27.6 21.2 27.6 26 25.5" stroke="#dfb66f" stroke-width="1.6" stroke-linecap="round" />
+                </svg>
+              </span>
+              <span><strong>StayScape</strong><small>HOTELS · RESORTS · EXPERIENCES</small></span>
+            </a>
+            <p class="footer-about">A thoughtful collection of places to pause, explore and feel at home wherever the journey takes you.</p>
+            <div class="social-links">
+              <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+              <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+              <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+              <a href="#" aria-label="X"><i class="bi bi-twitter-x"></i></a>
+            </div>
+          </div>
+
+          <div class="col-6 col-sm-4 col-lg-2">
+            <h6>Explore</h6>
+            <ul class="footer-link-list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="home2.html">Home 2</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="properties.html">Properties</a></li>
+              <li><a href="rooms.html">Rooms</a></li>
+              <li><a href="facilities.html">Facilities</a></li>
+              <li><a href="service.html">Service</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-sm-8 col-lg-4">
+            <h6>Support &amp; Sub Pages</h6>
+            <ul class="footer-link-list footer-subgrid">
+              <li><a href="special-offers.html">Special Offers</a></li>
+              <li><a href="experiences.html">Experiences</a></li>
+              <li><a href="reservations.html">Reservations</a></li>
+              <li><a href="contact.html#faq">FAQs</a></li>
+              <li><a href="terms.html">Terms &amp; Conditions</a></li>
+              <li><a href="privacy.html">Privacy Policy</a></li>
+              <li><a href="login.html">Guest Login</a></li>
+              <li><a href="register.html">Create Account</a></li>
+            </ul>
+          </div>
+
+          <div class="col-12 col-lg-3">
+            <h6>Get in Touch</h6>
+            <p class="footer-contact"><i class="bi bi-geo-alt"></i> Chennai, India</p>
+            <p class="footer-contact"><i class="bi bi-envelope"></i> hello@stayscape.example</p>
+            <p class="footer-contact"><i class="bi bi-telephone"></i> +91 98765 43210</p>
+            <a href="reservations.html" class="footer-contact-link">Reserve a Sanctuary <i class="bi bi-arrow-up-right"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 StayScape. All rights reserved.</span>
+          <div class="footer-bottom-links">
+            <a href="special-offers.html">Special Offers</a>
+            <a href="reservations.html">Reservations</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms &amp; Conditions</a>
+            <a href="contact.html">Support</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <div class="toast-message" id="toastMessage" role="status"></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/blog-data.js"></script>
+  <script src="js/blog.js"></script>
+</body>
+</html>

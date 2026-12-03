@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Create your StayScape account using Google, Apple, or email &amp; password.">
+  <title>Sign Up | StayScape</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <link href="css/auth.css" rel="stylesheet">
+</head>
+
+<body class="auth-page" data-auth-mode="register">
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-xl navbar-dark site-nav fixed-top">
+    <div class="container-fluid px-lg-5">
+      <a class="navbar-brand brand-lockup" href="index.html">
+        <span class="brand-mark-svg" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="32" height="32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 5C14.8 10.2 14.2 16.4 18 22.5C21.8 16.4 21.2 10.2 18 5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+            <path d="M18 22.5C12.2 21.6 7.8 17.5 6.5 11.8C11.4 12.1 15.6 15.6 18 22.5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+            <path d="M18 22.5C23.8 21.6 28.2 17.5 29.5 11.8C24.6 12.1 20.4 15.6 18 22.5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+            <path d="M10 25.5C14.8 27.6 21.2 27.6 26 25.5" stroke="#dfb66f" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span><strong>StayScape</strong><small>HOTELS · RESORTS · EXPERIENCES</small></span>
+      </a>
+
+      <div class="nav-tools order-xl-3">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme"><i class="bi bi-sun-fill"></i></button>
+        <button class="icon-btn" id="directionToggle" aria-label="Toggle text direction">LTR</button>
+        <div class="dropdown">
+          <button class="icon-btn" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Profile">
+            <i class="bi bi-person"></i><i class="bi bi-chevron-down tiny-chevron"></i>
+          </button>
+          <ul class="dropdown-menu dropdown-menu-end profile-menu">
+            <li><a class="dropdown-item" href="login.html"><i class="bi bi-box-arrow-in-right me-2"></i>Login</a></li>
+            <li><a class="dropdown-item" href="register.html"><i class="bi bi-person-plus me-2"></i>Register</a></li>
+          </ul>
+        </div>
+        <a class="btn btn-gold nav-cta d-none d-sm-inline-flex align-items-center gap-2" href="reservations.html">Discover Stays <i class="bi bi-arrow-right"></i></a>
+      </div>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse order-xl-2" id="mainNav">
+        <ul class="navbar-nav mx-auto align-items-xl-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="home2.html">Home 2</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="properties.html">Properties</a></li>
+          <li class="nav-item"><a class="nav-link" href="rooms.html">Rooms</a></li>
+          <li class="nav-item"><a class="nav-link" href="facilities.html">Facilities</a></li>
+          <li class="nav-item"><a class="nav-link" href="service.html">Service</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="auth-section">
+      <svg class="auth-palm auth-palm-right" viewBox="0 0 220 260" fill="currentColor" aria-hidden="true">
+        <path d="M210,15 C155,45 125,85 110,145 C140,115 170,95 215,82 C175,112 142,140 124,185 C155,165 186,154 218,150 C178,175 148,198 132,245 C118,200 105,165 125,115 C88,128 52,155 24,195 C46,145 84,112 130,95 C88,92 48,104 12,128 C48,88 94,72 145,74 C112,52 72,42 30,48 C78,28 132,30 175,54 C162,34 150,18 135,5 C165,12 190,15 210,15 Z" />
+      </svg>
+
+      <div class="container">
+        <div class="auth-shell reveal">
+          <div class="row g-0">
+            <div class="col-lg-5">
+              <div class="auth-visual auth-visual-alt">
+                <div class="auth-visual-copy">
+                  <div class="auth-eyebrow"><span></span> JOIN STAYSCAPE</div>
+                  <h2>Begin Your Next Journey With Privileges</h2>
+                  <p>Create your guest profile in seconds to bookmark preferred rooms, unlock seasonal codes, and receive instant concierge attention.</p>
+                  <div class="auth-perk-list">
+                    <span><i class="bi bi-check2-circle"></i> Complimentary Welcome Upgrades</span>
+                    <span><i class="bi bi-check2-circle"></i> Flexible 48-Hour Stay Changes</span>
+                    <span><i class="bi bi-check2-circle"></i> Curated Experiences Invitations</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-7">
+              <div class="auth-panel">
+                <div id="authFormWrap">
+                  <div class="auth-tabs" role="tablist">
+                    <button type="button" class="auth-tab-btn" data-mode="login">Login</button>
+                    <button type="button" class="auth-tab-btn active" data-mode="register">Sign Up</button>
+                  </div>
+
+                  <h1 id="authTitle">Create Your StayScape Account</h1>
+                  <p class="auth-subtitle" id="authSubtitle">Join to save favorite sanctuaries, manage reservations, and access seasonal offers.</p>
+
+                  <div class="auth-social-stack">
+                    <button type="button" class="auth-social-btn auth-google-btn" id="btnGoogleAuth">
+                      <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+                        <path fill="#EA4335" d="M12 5c1.6 0 3 .6 4.1 1.6l3.1-3.1C17.3 1.7 14.8 1 12 1 7.4 1 3.5 3.6 1.6 7.4l3.7 2.8C6.2 7.2 8.9 5 12 5z" />
+                        <path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.5c-.3 1.5-1.1 2.8-2.4 3.6l3.7 2.9c2.2-2 3.7-5 3.7-8.7z" />
+                        <path fill="#FBBC05" d="M5.3 14.8c-.2-.8-.4-1.6-.4-2.5s.2-1.7.4-2.5L1.6 7C.6 8.9 0 11 0 12.3s.6 3.4 1.6 5.3l3.7-2.8z" />
+                        <path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-3l-3.7-2.9c-1.1.7-2.5 1.2-4.3 1.2-3.1 0-5.8-2.1-6.7-5l-3.7 2.8C3.5 21.4 7.4 24 12 24z" />
+                      </svg>
+                      <span>Continue with Google</span>
+                    </button>
+                    <button type="button" class="auth-social-btn auth-apple-btn" id="btnAppleAuth">
+                      <i class="bi bi-apple"></i>
+                      <span>Continue with Apple</span>
+                    </button>
+                  </div>
+
+                  <div class="auth-divider">or sign up with password</div>
+
+                  <form id="authForm">
+                    <div class="auth-field" id="authNameGroup">
+                      <label for="authFullName">FULL NAME</label>
+                      <input type="text" id="authFullName" placeholder="Your full name" required>
+                    </div>
+
+                    <div class="auth-field">
+                      <label for="authEmail">EMAIL ADDRESS</label>
+                      <input type="email" id="authEmail" placeholder="you@stayscape.example" required>
+                    </div>
+
+                    <div class="auth-field">
+                      <label for="authPassword">PASSWORD</label>
+                      <div class="auth-input-wrap">
+                        <input type="password" id="authPassword" placeholder="Create a password" required>
+                        <button type="button" class="auth-pw-toggle" data-target="authPassword" aria-label="Toggle password visibility"><i class="bi bi-eye"></i></button>
+                      </div>
+                    </div>
+
+                    <div class="auth-field" id="authConfirmGroup">
+                      <label for="authConfirmPassword">CONFIRM PASSWORD</label>
+                      <div class="auth-input-wrap">
+                        <input type="password" id="authConfirmPassword" placeholder="Repeat password">
+                        <button type="button" class="auth-pw-toggle" data-target="authConfirmPassword" aria-label="Toggle password visibility"><i class="bi bi-eye"></i></button>
+                      </div>
+                    </div>
+
+                    <div class="auth-meta-row">
+                      <label class="auth-remember"><input type="checkbox" checked> <span>Send seasonal offers</span></label>
+                      <a href="login.html" class="auth-link">Already a member? Login</a>
+                    </div>
+
+                    <button type="submit" class="btn btn-gold w-100 py-3" id="authSubmitBtn">Create Account <i class="bi bi-arrow-right ms-1"></i></button>
+                  </form>
+                </div>
+
+                <div class="auth-success-state d-none" id="authSuccessWrap">
+                  <div class="auth-success-icon"><i class="bi bi-check-lg"></i></div>
+                  <h2 id="authSuccessTitle">Welcome to StayScape</h2>
+                  <p id="authSuccessText">Your account is ready. Taking you to the Home page...</p>
+                  <a href="index.html" class="btn btn-gold">Go to Home Now <i class="bi bi-arrow-right ms-1"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Unified Footer -->
+  <div class="auth-footer-shell">
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row g-4 g-lg-5 footer-main">
+          <div class="col-lg-3 col-md-12">
+            <a class="navbar-brand brand-lockup footer-brand" href="index.html">
+              <span class="brand-mark-svg" aria-hidden="true">
+                <svg viewBox="0 0 36 36" width="38" height="38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M18 5C14.8 10.2 14.2 16.4 18 22.5C21.8 16.4 21.2 10.2 18 5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+                  <path d="M18 22.5C12.2 21.6 7.8 17.5 6.5 11.8C11.4 12.1 15.6 15.6 18 22.5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+                  <path d="M18 22.5C23.8 21.6 28.2 17.5 29.5 11.8C24.6 12.1 20.4 15.6 18 22.5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+                  <path d="M10 25.5C14.8 27.6 21.2 27.6 26 25.5" stroke="#dfb66f" stroke-width="1.6" stroke-linecap="round" />
+                </svg>
+              </span>
+              <span><strong>StayScape</strong><small>HOTELS · RESORTS · EXPERIENCES</small></span>
+            </a>
+            <p class="footer-about">A thoughtful collection of places to pause, explore and feel at home wherever the journey takes you.</p>
+            <div class="social-links">
+              <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+              <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+              <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+              <a href="#" aria-label="X"><i class="bi bi-twitter-x"></i></a>
+            </div>
+          </div>
+
+          <div class="col-6 col-sm-4 col-lg-2">
+            <h6>Explore</h6>
+            <ul class="footer-link-list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="home2.html">Home 2</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="properties.html">Properties</a></li>
+              <li><a href="rooms.html">Rooms</a></li>
+              <li><a href="facilities.html">Facilities</a></li>
+              <li><a href="service.html">Service</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-sm-8 col-lg-4">
+            <h6>Support &amp; Sub Pages</h6>
+            <ul class="footer-link-list footer-subgrid">
+              <li><a href="special-offers.html">Special Offers</a></li>
+              <li><a href="experiences.html">Experiences</a></li>
+              <li><a href="reservations.html">Reservations</a></li>
+              <li><a href="contact.html#faq">FAQs</a></li>
+              <li><a href="terms.html">Terms &amp; Conditions</a></li>
+              <li><a href="privacy.html">Privacy Policy</a></li>
+              <li><a href="login.html">Guest Login</a></li>
+              <li><a href="register.html">Create Account</a></li>
+            </ul>
+          </div>
+
+          <div class="col-12 col-lg-3">
+            <h6>Get in Touch</h6>
+            <p class="footer-contact"><i class="bi bi-geo-alt"></i> Chennai, India</p>
+            <p class="footer-contact"><i class="bi bi-envelope"></i> hello@stayscape.example</p>
+            <p class="footer-contact"><i class="bi bi-telephone"></i> +91 98765 43210</p>
+            <a href="reservations.html" class="footer-contact-link">Reserve a Sanctuary <i class="bi bi-arrow-up-right"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 StayScape. All rights reserved.</span>
+          <div class="footer-bottom-links">
+            <a href="special-offers.html">Special Offers</a>
+            <a href="reservations.html">Reservations</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms &amp; Conditions</a>
+            <a href="contact.html">Support</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <div class="toast-message" id="toastMessage" role="status"></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us | StayScape</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <meta name="description" content="Connect with StayScape's 24/7 concierge team for sanctuary bookings, bespoke dining, private events, and travel assistance.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <link href="css/contact.css" rel="stylesheet">
+</head>
+<body class="contact-page">
+  <!-- Navbar (Matching Home) -->
+  <nav class="navbar navbar-expand-xl navbar-dark site-nav fixed-top">
+    <div class="container-fluid px-lg-5">
+      <a class="navbar-brand brand-lockup" href="index.html">
+        <span class="brand-mark-svg" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="32" height="32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 5C14.8 10.2 14.2 16.4 18 22.5C21.8 16.4 21.2 10.2 18 5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+            <path d="M18 22.5C12.2 21.6 7.8 17.5 6.5 11.8C11.4 12.1 15.6 15.6 18 22.5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+            <path d="M18 22.5C23.8 21.6 28.2 17.5 29.5 11.8C24.6 12.1 20.4 15.6 18 22.5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+            <path d="M10 25.5C14.8 27.6 21.2 27.6 26 25.5" stroke="#dfb66f" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span><strong>StayScape</strong><small>HOTELS · RESORTS · EXPERIENCES</small></span>
+      </a>
+
+      <div class="nav-tools order-xl-3">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme"><i class="bi bi-sun-fill"></i></button>
+        <button class="icon-btn" id="directionToggle" aria-label="Toggle text direction">LTR</button>
+        <div class="dropdown">
+          <button class="icon-btn" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Profile">
+            <i class="bi bi-person"></i><i class="bi bi-chevron-down tiny-chevron"></i>
+          </button>
+          <ul class="dropdown-menu dropdown-menu-end profile-menu">
+            <li><a class="dropdown-item" href="login.html"><i class="bi bi-box-arrow-in-right me-2"></i>Login</a></li>
+            <li><a class="dropdown-item" href="register.html"><i class="bi bi-person-plus me-2"></i>Register</a></li>
+          </ul>
+        </div>
+        <a href="reservations.html" class="btn btn-gold nav-cta d-none d-sm-inline-flex align-items-center gap-2">Discover Stays <i class="bi bi-arrow-right"></i></a>
+      </div>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse order-xl-2" id="mainNav">
+        <ul class="navbar-nav mx-auto align-items-xl-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="home2.html">Home 2</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="properties.html">Properties</a></li>
+          <li class="nav-item"><a class="nav-link" href="rooms.html">Rooms</a></li>
+          <li class="nav-item"><a class="nav-link" href="facilities.html">Facilities</a></li>
+          <li class="nav-item"><a class="nav-link" href="service.html">Service</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section (Unique Quick-Connect Bar + Home Wave) -->
+  <header class="contact-hero">
+    <div class="contact-hero-bg"></div>
+    <div class="contact-hero-shade"></div>
+
+    <div class="container contact-hero-content">
+      <div class="cnt-eyebrow"><span></span> 24/7 STAYSCAPE CONCIERGE <span></span></div>
+      <h1>We Would Love to Help<br>Plan Your Next Escape</h1>
+      <p>Whether arranging a coastal villa retreat, twilight celebration, or airport chauffeur, our personal hospitality desk is always one message away.</p>
+      <div class="d-flex flex-wrap align-items-center gap-3 hero-actions">
+        <a href="#inquiry-desk" class="btn btn-gold d-inline-flex align-items-center gap-2">Send an Inquiry <i class="bi bi-arrow-right"></i></a>
+        <a href="#regional-desks" class="btn cnt-btn-glass d-inline-flex align-items-center gap-2"><i class="bi bi-globe2"></i> Regional Desks</a>
+      </div>
+    </div>
+
+    <div class="cnt-hero-wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 116" preserveAspectRatio="none">
+        <path class="cnt-wave-stroke-gold" d="M0,46 C290,104 600,6 950,36 C1180,55 1330,100 1440,66" />
+        <path class="cnt-wave-fill-paper" d="M0,54 C290,112 600,14 950,44 C1180,63 1330,106 1440,72 L1440,116 L0,116 Z" />
+      </svg>
+    </div>
+
+    <!-- Floating Quick-Connect Strip -->
+    <div class="container contact-strip-wrap">
+      <div class="contact-quick-strip row g-0 align-items-center">
+        <a href="tel:+919876543210" class="quick-channel col-md-4">
+          <i class="bi bi-telephone"></i>
+          <span><small>RESERVATIONS LINE</small><strong>+91 98765 43210</strong></span>
+        </a>
+        <div class="quick-channel col-md-4">
+          <i class="bi bi-envelope"></i>
+          <span><small>CONCIERGE EMAIL</small><strong>hello@stayscape.example</strong></span>
+          <button type="button" class="copy-chip" id="copyEmailBtn" aria-label="Copy email address"><i class="bi bi-copy"></i></button>
+        </div>
+        <div class="quick-channel col-md-4">
+          <i class="bi bi-clock-history"></i>
+          <span><small>LIVE RESPONSE PROMISE</small><strong>Under 15 Mins · 24/7</strong></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section 1: Interactive Concierge Inquiry Builder & 3-Circle Collage -->
+    <section class="contact-desk organic-section" id="inquiry-desk">
+      <svg class="cnt-palm cnt-palm-right" viewBox="0 0 220 260" fill="currentColor" aria-hidden="true">
+        <path d="M210,15 C155,45 125,85 110,145 C140,115 170,95 215,82 C175,112 142,140 124,185 C155,165 186,154 218,150 C178,175 148,198 132,245 C118,200 105,165 125,115 C88,128 52,155 24,195 C46,145 84,112 130,95 C88,92 48,104 12,128 C48,88 94,72 145,74 C112,52 72,42 30,48 C78,28 132,30 175,54 C162,34 150,18 135,5 C165,12 190,15 210,15 Z" />
+      </svg>
+
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <!-- Left: Sanctuary Collage & Live Desk Status -->
+          <div class="col-lg-5 reveal">
+            <div class="cnt-collage mb-4">
+              <div class="cnt-circle cnt-main">
+                <img src="assets/Luxury Tropical Resort at Sunset.png" alt="StayScape tropical resort sunset pool">
+              </div>
+              <div class="cnt-circle cnt-top">
+                <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=500&q=85" alt="Warm resort lounge" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+              </div>
+              <div class="cnt-circle cnt-bottom">
+                <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=500&q=85" alt="Coastal gourmet hospitality" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+              </div>
+            </div>
+
+            <div class="live-status-card">
+              <div class="status-dot-row">
+                <span class="status-pulse" aria-hidden="true"></span>
+                <span>CONCIERGE DESK ONLINE · CHENNAI HQ</span>
+              </div>
+              <h3>Personal Attention Before You Even Pack</h3>
+              <p>From private villa holds to custom dietary welcomes, a real hospitality specialist handles every inquiry directly.</p>
+              <div class="status-meta-grid">
+                <div><strong>18</strong><small>Destinations</small></div>
+                <div><strong>4.9★</strong><small>Guest Care</small></div>
+                <div><strong>24/7</strong><small>Availability</small></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Purpose-Driven Inquiry Builder -->
+          <div class="col-lg-7 reveal">
+            <div class="inquiry-card">
+              <div class="eyebrow"><span></span> PERSONALIZED MESSAGE</div>
+              <h2 class="section-title mb-2">Start a Conversation</h2>
+              <p class="section-copy mb-4">Choose the nature of your inquiry so we can connect you directly with the right specialist.</p>
+
+              <div class="inquiry-pills" role="group" aria-label="Select inquiry type">
+                <button type="button" class="inquiry-pill active" data-topic="Room & Villa Booking"><i class="bi bi-door-open"></i> Room &amp; Villa Booking</button>
+                <button type="button" class="inquiry-pill" data-topic="Private Event / Wedding"><i class="bi bi-stars"></i> Private Event / Wedding</button>
+                <button type="button" class="inquiry-pill" data-topic="Spa & Dining"><i class="bi bi-cup-hot"></i> Spa &amp; Dining</button>
+                <button type="button" class="inquiry-pill" data-topic="Press & Partnerships"><i class="bi bi-briefcase"></i> Press &amp; Partnerships</button>
+              </div>
+
+              <div class="sla-banner" id="inquirySla">
+                Average response: Under 15 minutes · 24/7 Reservations Desk
+              </div>
+
+              <div class="alert alert-success d-none contact-success" id="contactSuccessBox" role="status">
+                <strong>Message Received</strong>
+                <p class="mb-0 small">Our concierge team will reply shortly.</p>
+              </div>
+
+              <form id="contactForm" class="row g-3 mt-1">
+                <input type="hidden" id="inquiryType" value="Room & Villa Booking">
+                <div class="col-md-6">
+                  <label for="contactName">FULL NAME</label>
+                  <input type="text" id="contactName" placeholder="e.g. Sarah Mitchell" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="contactEmail">EMAIL ADDRESS</label>
+                  <input type="email" id="contactEmail" placeholder="you@example.com" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="contactPhone">PHONE / WHATSAPP</label>
+                  <input type="tel" id="contactPhone" placeholder="+91 98765 43210">
+                </div>
+                <div class="col-md-6">
+                  <label for="contactSanctuary">DESTINATION SANCTUARY</label>
+                  <select id="contactSanctuary">
+                    <option value="General / Undecided">Help me choose a sanctuary</option>
+                    <option value="Azure Bay Retreat · Maldives">Azure Bay Retreat · Maldives</option>
+                    <option value="The Royal Courtyard · Udaipur">The Royal Courtyard · Udaipur</option>
+                    <option value="Verdant Valley Resort · Bali">Verdant Valley Resort · Bali</option>
+                    <option value="Palm Cove Sunset Villas · Goa">Palm Cove Sunset Villas · Goa</option>
+                    <option value="Mistwood Hideaway · Coorg">Mistwood Hideaway · Coorg</option>
+                    <option value="Azure Cliff House · Santorini">Azure Cliff House · Santorini</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label for="contactMessage">HOW CAN WE ASSIST YOU?</label>
+                  <textarea id="contactMessage" rows="4" placeholder="Share your preferred dates, number of guests, or villa preferences..." required></textarea>
+                </div>
+                <div class="col-12 d-flex flex-wrap align-items-center justify-content-between gap-3 pt-2">
+                  <span class="form-privacy-note"><i class="bi bi-lock"></i> Your details stay private with StayScape Concierge.</span>
+                  <button type="submit" class="btn btn-gold px-4 py-3 d-inline-flex align-items-center gap-2">Send to Concierge <i class="bi bi-arrow-right"></i></button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Regional Sanctuary Desks (Deep Forest Band with Organic Waves) -->
+    <section class="contact-offices" id="regional-desks">
+      <div class="cnt-wave-top" aria-hidden="true">
+        <svg viewBox="0 0 1440 58" preserveAspectRatio="none">
+          <path class="cnt-wave-fill-paper" d="M0,0 L1440,0 L1440,26 C1120,62 760,-8 410,36 C210,60 80,44 0,24 Z" />
+        </svg>
+      </div>
+
+      <div class="container cnt-band-inner">
+        <div class="d-flex justify-content-between align-items-end flex-wrap gap-3 mb-4 reveal">
+          <div>
+            <div class="eyebrow light-eyebrow"><span></span> GLOBAL HOSPITALITY DESKS</div>
+            <h2 class="section-title text-white">Regional Concierge Hubs</h2>
+          </div>
+          <p class="text-white-50 mb-0" style="max-width: 400px; font-size: 13.5px;">Select any regional desk below to prefill your preferred destination in the inquiry form above.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3 reveal">
+            <div class="office-card">
+              <span class="office-region">SOUTH ASIA HQ</span>
+              <h3>Chennai Promenade</h3>
+              <p>14 East Coast Promenade, Neelankarai, Chennai 600115</p>
+              <div class="office-meta">
+                <span><i class="bi bi-telephone"></i> +91 98765 43210</span>
+                <span><i class="bi bi-clock"></i> Open 24 Hours</span>
+              </div>
+              <button type="button" class="office-select-btn" data-sanctuary="Palm Cove Sunset Villas · Goa">Message India Desk <i class="bi bi-arrow-right"></i></button>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3 reveal">
+            <div class="office-card">
+              <span class="office-region">INDIAN OCEAN</span>
+              <h3>Maldives Lagoon Desk</h3>
+              <p>South Malé Atoll Hospitality Pier, Republic of Maldives</p>
+              <div class="office-meta">
+                <span><i class="bi bi-telephone"></i> +960 330 4821</span>
+                <span><i class="bi bi-clock"></i> 06:00 – 23:30 MVT</span>
+              </div>
+              <button type="button" class="office-select-btn" data-sanctuary="Azure Bay Retreat · Maldives">Message Maldives Desk <i class="bi bi-arrow-right"></i></button>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3 reveal">
+            <div class="office-card">
+              <span class="office-region">SOUTHEAST ASIA</span>
+              <h3>Ubud &amp; Singapore</h3>
+              <p>Jalan Raya Sayan Ridge, Ubud, Bali 80571, Indonesia</p>
+              <div class="office-meta">
+                <span><i class="bi bi-telephone"></i> +62 361 974 510</span>
+                <span><i class="bi bi-clock"></i> 07:00 – 23:00 WITA</span>
+              </div>
+              <button type="button" class="office-select-btn" data-sanctuary="Verdant Valley Resort · Bali">Message Bali Desk <i class="bi bi-arrow-right"></i></button>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3 reveal">
+            <div class="office-card">
+              <span class="office-region">MEDITERRANEAN</span>
+              <h3>Santorini Cliff House</h3>
+              <p>Caldera Scenic Walk, Oia 84702, Santorini, Greece</p>
+              <div class="office-meta">
+                <span><i class="bi bi-telephone"></i> +30 2286 071 420</span>
+                <span><i class="bi bi-clock"></i> 08:00 – 22:00 EET</span>
+              </div>
+              <button type="button" class="office-select-btn" data-sanctuary="Azure Cliff House · Santorini">Message Aegean Desk <i class="bi bi-arrow-right"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cnt-wave-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1440 58" preserveAspectRatio="none">
+          <path class="cnt-wave-fill-paper" d="M0,26 C320,-8 680,62 1060,22 C1240,4 1360,18 1440,36 L1440,58 L0,58 Z" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- Section 3: Interactive Arrival & Sanctuary Locator -->
+    <section class="contact-map-section organic-section">
+      <svg class="cnt-palm cnt-palm-left" viewBox="0 0 220 260" fill="currentColor" aria-hidden="true">
+        <path d="M210,15 C155,45 125,85 110,145 C140,115 170,95 215,82 C175,112 142,140 124,185 C155,165 186,154 218,150 C178,175 148,198 132,245 C118,200 105,165 125,115 C88,128 52,155 24,195 C46,145 84,112 130,95 C88,92 48,104 12,128 C48,88 94,72 145,74 C112,52 72,42 30,48 C78,28 132,30 175,54 C162,34 150,18 135,5 C165,12 190,15 210,15 Z" />
+      </svg>
+
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 reveal">
+            <div class="eyebrow"><span></span> ARRIVAL &amp; DIRECTIONS</div>
+            <h2 class="section-title">Seamless Airport Transfers<br>and Sanctuary Arrivals</h2>
+            <p class="section-copy mb-4">Preview arrival details, transfer times, and concierge lounge hours for our flagship hubs.</p>
+
+            <div class="arrival-tabs" role="tablist">
+              <button type="button" class="arrival-tab-btn active" data-loc="chennai">Chennai HQ</button>
+              <button type="button" class="arrival-tab-btn" data-loc="maldives">Maldives</button>
+              <button type="button" class="arrival-tab-btn" data-loc="bali">Bali</button>
+              <button type="button" class="arrival-tab-btn" data-loc="coorg">Coorg</button>
+            </div>
+
+            <div class="arrival-detail-box">
+              <h3 id="arrivalTitle">Chennai Flagship House</h3>
+              <div class="arrival-row"><i class="bi bi-geo-alt"></i><span id="arrivalAddress">14 East Coast Promenade, Neelankarai, Chennai 600115</span></div>
+              <div class="arrival-row"><i class="bi bi-airplane"></i><span id="arrivalTransfer">35 mins from Chennai International Airport (MAA)</span></div>
+              <div class="arrival-row"><i class="bi bi-clock"></i><span id="arrivalHours">24/7 Flagship Concierge · Valet &amp; EV Charging</span></div>
+            </div>
+          </div>
+
+          <div class="col-lg-6 reveal">
+            <div class="map-frame-card">
+              <iframe
+                id="sanctuaryMap"
+                title="StayScape Sanctuary Map"
+                src="https://maps.google.com/maps?q=12.9489,80.2588&z=13&output=embed"
+                loading="lazy"
+                allowfullscreen
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+              <div class="map-frame-bar">
+                <span><i class="bi bi-pin-map"></i> <b id="mapCoords">12.9489° N, 80.2588° E</b></span>
+                <a id="openMapLink" href="https://maps.google.com/?q=12.9489,80.2588" target="_blank" rel="noopener noreferrer">
+                  Open in Google Maps <i class="bi bi-arrow-up-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Specialist Departments -->
+    <section class="contact-departments organic-section">
+      <div class="container">
+        <div class="text-center dept-heading reveal">
+          <div class="eyebrow justify-content-center"><span></span> SPECIALIST TEAMS <span></span></div>
+          <h2 class="section-title">Direct Department Contacts</h2>
+          <p class="section-copy mx-auto">Reach our dedicated specialists directly for weddings, retreats, or travel trade partnerships.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4 reveal">
+            <div class="dept-card">
+              <div class="dept-icon"><i class="bi bi-stars"></i></div>
+              <h3>Weddings &amp; Celebrations</h3>
+              <p>Intimate beachfront vows, anniversary dinners, and bespoke family buyouts.</p>
+              <a href="mailto:events@stayscape.example">events@stayscape.example <i class="bi bi-arrow-up-right"></i></a>
+            </div>
+          </div>
+          <div class="col-md-4 reveal">
+            <div class="dept-card">
+              <div class="dept-icon"><i class="bi bi-briefcase"></i></div>
+              <h3>Executive Retreats</h3>
+              <p>Leadership offsites, sunlit boardrooms, and wellness-led team itineraries.</p>
+              <a href="mailto:retreats@stayscape.example">retreats@stayscape.example <i class="bi bi-arrow-up-right"></i></a>
+            </div>
+          </div>
+          <div class="col-md-4 reveal">
+            <div class="dept-card">
+              <div class="dept-icon"><i class="bi bi-globe2"></i></div>
+              <h3>Travel Advisors &amp; Press</h3>
+              <p>Trade bookings, editorial media visits, and brand collaborations.</p>
+              <a href="mailto:partners@stayscape.example">partners@stayscape.example <i class="bi bi-arrow-up-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Frequently Asked Questions (#faq) -->
+    <section class="contact-faq organic-section" id="faq">
+      <svg class="cnt-palm cnt-palm-right" viewBox="0 0 220 260" fill="currentColor" aria-hidden="true">
+        <path d="M210,15 C155,45 125,85 110,145 C140,115 170,95 215,82 C175,112 142,140 124,185 C155,165 186,154 218,150 C178,175 148,198 132,245 C118,200 105,165 125,115 C88,128 52,155 24,195 C46,145 84,112 130,95 C88,92 48,104 12,128 C48,88 94,72 145,74 C112,52 72,42 30,48 C78,28 132,30 175,54 C162,34 150,18 135,5 C165,12 190,15 210,15 Z" />
+      </svg>
+
+      <div class="container">
+        <div class="row align-items-start g-5">
+          <div class="col-lg-5 reveal">
+            <div class="eyebrow"><span></span> HELPFUL ANSWERS</div>
+            <h2 class="section-title">Frequently Asked<br>Questions</h2>
+            <p class="section-copy">Quick answers about check-in times, private transfers, flexible rescheduling, and group stays.</p>
+          </div>
+          <div class="col-lg-7 reveal">
+            <div class="accordion cnt-accordion" id="contactFaqAccordion">
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#cFaqOne" aria-expanded="true" aria-controls="cFaqOne">
+                    What is your cancellation and rescheduling policy?
+                  </button>
+                </h3>
+                <div id="cFaqOne" class="accordion-collapse collapse show" data-bs-parent="#contactFaqAccordion">
+                  <div class="accordion-body">
+                    Direct bookings enjoy complimentary date rescheduling or full cancellation up to 48 hours prior to arrival across standard seasonal stays.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cFaqTwo" aria-expanded="false" aria-controls="cFaqTwo">
+                    Can StayScape arrange private airport or boat transfers?
+                  </button>
+                </h3>
+                <div id="cFaqTwo" class="accordion-collapse collapse" data-bs-parent="#contactFaqAccordion">
+                  <div class="accordion-body">
+                    Yes—share your flight number in the inquiry form above and our regional concierge desk will arrange chauffeur cars or island speedboats.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cFaqThree" aria-expanded="false" aria-controls="cFaqThree">
+                    Do you host multi-villa family gatherings or destination weddings?
+                  </button>
+                </h3>
+                <div id="cFaqThree" class="accordion-collapse collapse" data-bs-parent="#contactFaqAccordion">
+                  <div class="accordion-body">
+                    Absolutely. Select "Private Event / Wedding" above or email events@stayscape.example for full buyouts and curated multi-day celebration plans.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Concierge Promise CTA -->
+    <section class="contact-cta">
+      <div class="cnt-wave-top" aria-hidden="true">
+        <svg viewBox="0 0 1440 58" preserveAspectRatio="none">
+          <path class="cnt-wave-fill-paper" d="M0,0 L1440,0 L1440,34 C1110,-6 740,58 370,18 C190,-2 75,18 0,32 Z" />
+        </svg>
+      </div>
+
+      <div class="container text-center cnt-cta-inner reveal">
+        <div class="eyebrow light-eyebrow justify-content-center"><span></span> READY TO RESERVE <span></span></div>
+        <h2>Your Next Sanctuary Is<br>Waiting for You</h2>
+        <p>Browse our curated residences or jump straight to booking dates with our direct-rate guarantee.</p>
+        <div class="d-flex flex-wrap justify-content-center gap-3">
+          <a href="reservations.html" class="btn btn-gold d-inline-flex align-items-center gap-2">Reserve Your Stay <i class="bi bi-arrow-right"></i></a>
+          <a href="properties.html" class="btn cnt-btn-glass">Browse All Properties</a>
+        </div>
+      </div>
+
+      <div class="cnt-wave-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1440 58" preserveAspectRatio="none">
+          <path class="cnt-wave-fill-footer" d="M0,32 C340,-4 760,56 1140,18 C1280,4 1380,12 1440,24 L1440,58 L0,58 Z" />
+        </svg>
+      </div>
+    </section>
+  </main>
+
+  <!-- Enlarged Footer (Matching Home) -->
+  <div class="cnt-footer-shell">
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row g-4 g-lg-5 footer-main">
+          <div class="col-lg-3 col-md-12">
+            <a class="navbar-brand brand-lockup footer-brand" href="index.html">
+              <span class="brand-mark-svg" aria-hidden="true">
+                <svg viewBox="0 0 36 36" width="38" height="38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M18 5C14.8 10.2 14.2 16.4 18 22.5C21.8 16.4 21.2 10.2 18 5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+                  <path d="M18 22.5C12.2 21.6 7.8 17.5 6.5 11.8C11.4 12.1 15.6 15.6 18 22.5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+                  <path d="M18 22.5C23.8 21.6 28.2 17.5 29.5 11.8C24.6 12.1 20.4 15.6 18 22.5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+                  <path d="M10 25.5C14.8 27.6 21.2 27.6 26 25.5" stroke="#dfb66f" stroke-width="1.6" stroke-linecap="round" />
+                </svg>
+              </span>
+              <span><strong>StayScape</strong><small>HOTELS · RESORTS · EXPERIENCES</small></span>
+            </a>
+            <p class="footer-about">A thoughtful collection of places to pause, explore and feel at home wherever the journey takes you.</p>
+            <div class="social-links">
+              <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+              <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+              <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+              <a href="#" aria-label="X"><i class="bi bi-twitter-x"></i></a>
+            </div>
+          </div>
+
+          <div class="col-6 col-sm-4 col-lg-2">
+            <h6>Explore</h6>
+            <ul class="footer-link-list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="home2.html">Home 2</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="properties.html">Properties</a></li>
+              <li><a href="rooms.html">Rooms</a></li>
+              <li><a href="facilities.html">Facilities</a></li>
+              <li><a href="service.html">Service</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-sm-8 col-lg-4">
+            <h6>Support &amp; Sub Pages</h6>
+            <ul class="footer-link-list footer-subgrid">
+              <li><a href="special-offers.html">Special Offers</a></li>
+              <li><a href="experiences.html">Experiences</a></li>
+              <li><a href="reservations.html">Reservations</a></li>
+              <li><a href="contact.html#faq">FAQs</a></li>
+              <li><a href="terms.html">Terms &amp; Conditions</a></li>
+              <li><a href="privacy.html">Privacy Policy</a></li>
+              <li><a href="login.html">Guest Login</a></li>
+              <li><a href="register.html">Create Account</a></li>
+            </ul>
+          </div>
+
+          <div class="col-12 col-lg-3">
+            <h6>Get in Touch</h6>
+            <p class="footer-contact"><i class="bi bi-geo-alt"></i> Chennai, India</p>
+            <p class="footer-contact"><i class="bi bi-envelope"></i> hello@stayscape.example</p>
+            <p class="footer-contact"><i class="bi bi-telephone"></i> +91 98765 43210</p>
+            <a href="reservations.html" class="footer-contact-link">Reserve a Sanctuary <i class="bi bi-arrow-up-right"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 StayScape. All rights reserved.</span>
+          <div class="footer-bottom-links">
+            <a href="special-offers.html">Special Offers</a>
+            <a href="reservations.html">Reservations</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms &amp; Conditions</a>
+            <a href="contact.html">Support</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <div class="toast-message" id="toastMessage" role="status"></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

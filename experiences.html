@@ -1,0 +1,633 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore StayScape guest activities, local attractions, heritage trails, ocean expeditions, and curated culinary journeys.">
+  <title>Experiences &amp; Local Attractions | StayScape</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <link href="css/experiences.css" rel="stylesheet">
+</head>
+
+<body class="experiences-page">
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-xl navbar-dark site-nav fixed-top">
+    <div class="container-fluid px-lg-5">
+      <a class="navbar-brand brand-lockup" href="index.html">
+        <span class="brand-mark-svg" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="32" height="32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 5C14.8 10.2 14.2 16.4 18 22.5C21.8 16.4 21.2 10.2 18 5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+            <path d="M18 22.5C12.2 21.6 7.8 17.5 6.5 11.8C11.4 12.1 15.6 15.6 18 22.5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+            <path d="M18 22.5C23.8 21.6 28.2 17.5 29.5 11.8C24.6 12.1 20.4 15.6 18 22.5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+            <path d="M10 25.5C14.8 27.6 21.2 27.6 26 25.5" stroke="#dfb66f" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span><strong>StayScape</strong><small>HOTELS · RESORTS · EXPERIENCES</small></span>
+      </a>
+
+      <div class="nav-tools order-xl-3">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme"><i class="bi bi-sun-fill"></i></button>
+        <button class="icon-btn" id="directionToggle" aria-label="Toggle text direction">LTR</button>
+        <div class="dropdown">
+          <button class="icon-btn" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Profile">
+            <i class="bi bi-person"></i><i class="bi bi-chevron-down tiny-chevron"></i>
+          </button>
+          <ul class="dropdown-menu dropdown-menu-end profile-menu">
+            <li><a class="dropdown-item" href="login.html"><i class="bi bi-box-arrow-in-right me-2"></i>Login</a></li>
+            <li><a class="dropdown-item" href="register.html"><i class="bi bi-person-plus me-2"></i>Register</a></li>
+          </ul>
+        </div>
+        <a class="btn btn-gold nav-cta d-none d-sm-inline-flex align-items-center gap-2" href="reservations.html">Reserve Now <i class="bi bi-arrow-right"></i></a>
+      </div>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse order-xl-2" id="mainNav">
+        <ul class="navbar-nav mx-auto align-items-xl-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="home2.html">Home 2</a></li>
+          <li class="nav-item"><a class="nav-link active" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="properties.html">Properties</a></li>
+          <li class="nav-item"><a class="nav-link" href="rooms.html">Rooms</a></li>
+          <li class="nav-item"><a class="nav-link" href="facilities.html">Facilities</a></li>
+          <li class="nav-item"><a class="nav-link" href="service.html">Service</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="exp-hero">
+    <div class="exp-hero-bg"></div>
+    <div class="exp-hero-overlay"></div>
+
+    <div class="container exp-hero-content">
+      <div class="exp-eyebrow"><span></span> EXPERIENCES &amp; LOCAL ATTRACTIONS</div>
+      <h1>Make Every Day<br>Worth Remembering</h1>
+      <p>Immerse yourself in coral lagoon expeditions, ancient spice-route walks, sunset sails, and restorative sanctuary rituals guided by local storytellers.</p>
+      <div class="d-flex flex-wrap align-items-center gap-3">
+        <a href="#activities" class="btn btn-gold d-inline-flex align-items-center gap-2">Explore Activities <i class="bi bi-arrow-right"></i></a>
+        <a href="#attractions" class="btn exp-btn-glass d-inline-flex align-items-center gap-2"><i class="bi bi-geo-alt"></i> Local Attractions</a>
+      </div>
+    </div>
+
+    <div class="exp-hero-wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 110" preserveAspectRatio="none">
+        <path class="exp-stroke-gold" d="M0,42 C290,98 610,6 960,34 C1180,52 1330,94 1440,60" />
+        <path class="exp-fill-paper" d="M0,50 C290,106 610,14 960,42 C1180,60 1330,100 1440,66 L1440,110 L0,110 Z" />
+      </svg>
+    </div>
+
+    <div class="container exp-jump-wrap">
+      <div class="exp-jump-bar">
+        <a href="#overview"><i class="bi bi-compass"></i> Discovery Philosophy</a>
+        <a href="#activities"><i class="bi bi-water"></i> Guest Activities</a>
+        <a href="#attractions"><i class="bi bi-geo-alt"></i> Local Attractions</a>
+        <a href="#itinerary"><i class="bi bi-clock"></i> Daily Rhythm</a>
+        <a href="reservations.html?type=experience" class="exp-jump-cta">Book Experience <i class="bi bi-arrow-right"></i></a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section 1: Experience Intro & 3-Circle Collage -->
+    <section class="exp-intro organic-section" id="overview">
+      <svg class="exp-palm exp-palm-right" viewBox="0 0 220 260" fill="currentColor" aria-hidden="true">
+        <path d="M210,15 C155,45 125,85 110,145 C140,115 170,95 215,82 C175,112 142,140 124,185 C155,165 186,154 218,150 C178,175 148,198 132,245 C118,200 105,165 125,115 C88,128 52,155 24,195 C46,145 84,112 130,95 C88,92 48,104 12,128 C48,88 94,72 145,74 C112,52 72,42 30,48 C78,28 132,30 175,54 C162,34 150,18 135,5 C165,12 190,15 210,15 Z" />
+      </svg>
+
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5 reveal">
+            <div class="exp-collage">
+              <div class="exp-circle exp-circle-main">
+                <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=900&q=85" alt="Clear turquoise lagoon snorkeling tour" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+              </div>
+              <div class="exp-circle exp-circle-top">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=500&q=85" alt="Sunlit shoreline trail" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+              </div>
+              <div class="exp-circle exp-circle-bottom">
+                <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=500&q=85" alt="Botanical spa ritual" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7 reveal">
+            <div class="eyebrow"><span></span> DEEPLY ROOTED IN PLACE</div>
+            <h2 class="section-title">Designed to Connect You<br>With Every Horizon</h2>
+            <p class="section-copy mb-4">Born directly out of our commitment in <a href="about.html" class="exp-inline-link">About Us</a>, StayScape Experiences invites guests beyond the suite to taste, sail, hike, and restore in rhythm with each sanctuary's surrounding landscape.</p>
+            <div class="row g-3">
+              <div class="col-sm-4">
+                <div class="exp-metric-box">
+                  <strong>40+</strong>
+                  <span>Curated Excursions Across 6 Sanctuaries</span>
+                </div>
+              </div>
+              <div class="col-sm-4">
+                <div class="exp-metric-box">
+                  <strong>100%</strong>
+                  <span>Local Naturalists &amp; Artisan Hosts</span>
+                </div>
+              </div>
+              <div class="col-sm-4">
+                <div class="exp-metric-box">
+                  <strong>Private</strong>
+                  <span>Small-Group &amp; Tailored Bookings</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Guest Activities Grid -->
+    <section class="exp-activities organic-section" id="activities">
+      <svg class="exp-palm exp-palm-left" viewBox="0 0 220 260" fill="currentColor" aria-hidden="true">
+        <path d="M210,15 C155,45 125,85 110,145 C140,115 170,95 215,82 C175,112 142,140 124,185 C155,165 186,154 218,150 C178,175 148,198 132,245 C118,200 105,165 125,115 C88,128 52,155 24,195 C46,145 84,112 130,95 C88,92 48,104 12,128 C48,88 94,72 145,74 C112,52 72,42 30,48 C78,28 132,30 175,54 C162,34 150,18 135,5 C165,12 190,15 210,15 Z" />
+      </svg>
+
+      <div class="container">
+        <div class="d-flex justify-content-between align-items-end flex-wrap gap-3 mb-4 reveal">
+          <div>
+            <div class="eyebrow"><span></span> SIGNATURE GUEST ACTIVITIES</div>
+            <h2 class="section-title">Curated Ways to Spend Your Stay</h2>
+          </div>
+          <div class="exp-filter-pills" id="expFilterPills">
+            <button type="button" class="exp-filter-btn active" data-filter="all">All</button>
+            <button type="button" class="exp-filter-btn" data-filter="ocean">Ocean &amp; Water</button>
+            <button type="button" class="exp-filter-btn" data-filter="culinary">Culinary</button>
+            <button type="button" class="exp-filter-btn" data-filter="wellness">Wellness</button>
+            <button type="button" class="exp-filter-btn" data-filter="adventure">Heritage &amp; Trails</button>
+          </div>
+        </div>
+
+        <div class="row g-4" id="expGrid">
+          <div class="col-lg-3 col-md-6 exp-item" data-cat="ocean">
+            <article class="exp-card reveal">
+              <div class="exp-card-media">
+                <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=700&q=85" alt="Coral Atoll Reef Safari" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+                <span class="exp-card-tag">OCEAN · 3 HRS</span>
+              </div>
+              <div class="exp-card-body">
+                <h3>Coral Atoll Reef Safari</h3>
+                <p>Guided marine biologist snorkel through protected lagoon reefs with underwater photography.</p>
+                <div class="exp-card-foot">
+                  <span><strong>₹4,500</strong> / guest</span>
+                  <a href="reservations.html?type=experience&activity=Coral+Atoll+Reef+Safari&price=4500&location=Azure+Bay+Retreat,+Maldives" class="exp-book-btn">Reserve <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-3 col-md-6 exp-item" data-cat="ocean">
+            <article class="exp-card reveal">
+              <div class="exp-card-media">
+                <img src="https://images.unsplash.com/photo-1500514966906-fe245eea9344?auto=format&fit=crop&w=700&q=85" alt="Twilight Catamaran Voyage" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+                <span class="exp-card-tag">SAIL · 2.5 HRS</span>
+              </div>
+              <div class="exp-card-body">
+                <h3>Twilight Catamaran Sail</h3>
+                <p>Glide past sunset cliffs with artisanal botanical mocktails and acoustic coastal melodies.</p>
+                <div class="exp-card-foot">
+                  <span><strong>₹6,200</strong> / guest</span>
+                  <a href="reservations.html?type=experience&activity=Twilight+Catamaran+Sail&price=6200&location=Palm+Cove+Sunset+Villas,+Goa" class="exp-book-btn">Reserve <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-3 col-md-6 exp-item" data-cat="culinary">
+            <article class="exp-card reveal">
+              <div class="exp-card-media">
+                <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=700&q=85" alt="Spice Market and Kitchen Studio" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+                <span class="exp-card-tag">CULINARY · 4 HRS</span>
+              </div>
+              <div class="exp-card-body">
+                <h3>Market Tour &amp; Coastal Kitchen</h3>
+                <p>Shop heritage spice stalls at dawn, then cook a five-course regional feast with our Executive Chef.</p>
+                <div class="exp-card-foot">
+                  <span><strong>₹3,800</strong> / guest</span>
+                  <a href="reservations.html?type=experience&activity=Market+Tour+%26+Coastal+Kitchen&price=3800&location=The+Royal+Courtyard,+Udaipur" class="exp-book-btn">Reserve <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-3 col-md-6 exp-item" data-cat="wellness">
+            <article class="exp-card reveal">
+              <div class="exp-card-media">
+                <img src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=700&q=85" alt="Sunrise Pavilion Sound Bath" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+                <span class="exp-card-tag">WELLNESS · 90 MIN</span>
+              </div>
+              <div class="exp-card-body">
+                <h3>Sunrise Sound Bath &amp; Yoga</h3>
+                <p>Breathe with Himalayan singing bowls and open-air vinyasa overlooking emerald canopy mist.</p>
+                <div class="exp-card-foot">
+                  <span><strong>₹2,400</strong> / guest</span>
+                  <a href="reservations.html?type=experience&activity=Sunrise+Sound+Bath+%26+Yoga&price=2400&location=Verdant+Valley+Resort,+Bali" class="exp-book-btn">Reserve <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-3 col-md-6 exp-item" data-cat="adventure">
+            <article class="exp-card reveal">
+              <div class="exp-card-media">
+                <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=700&q=85" alt="Misty Ridge Ridge Hike" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+                <span class="exp-card-tag">TRAIL · 5 HRS</span>
+              </div>
+              <div class="exp-card-body">
+                <h3>Emerald Ridge Waterfall Trek</h3>
+                <p>Hike terraced emerald valleys to hidden cascades with a gourmet cedar-box picnic lunch.</p>
+                <div class="exp-card-foot">
+                  <span><strong>₹3,200</strong> / guest</span>
+                  <a href="reservations.html?type=experience&activity=Emerald+Ridge+Waterfall+Trek&price=3200&location=Verdant+Valley+Resort,+Bali" class="exp-book-btn">Reserve <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-3 col-md-6 exp-item" data-cat="culinary">
+            <article class="exp-card reveal">
+              <div class="exp-card-media">
+                <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=700&q=85" alt="Cliffside Sommelier Cellar Tasting" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+                <span class="exp-card-tag">CELLAR · 2 HRS</span>
+              </div>
+              <div class="exp-card-body">
+                <h3>Caldera Volcanic Wine Tasting</h3>
+                <p>Curated flight of rare seaside and volcanic vintages paired with aged artisanal cheeses.</p>
+                <div class="exp-card-foot">
+                  <span><strong>₹5,400</strong> / guest</span>
+                  <a href="reservations.html?type=experience&activity=Caldera+Volcanic+Wine+Tasting&price=5400&location=Azure+Cliff+House,+Santorini" class="exp-book-btn">Reserve <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-3 col-md-6 exp-item" data-cat="wellness">
+            <article class="exp-card reveal">
+              <div class="exp-card-media">
+                <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=700&q=85" alt="Botanical Apothecary Blending" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+                <span class="exp-card-tag">APOTHECARY · 2 HRS</span>
+              </div>
+              <div class="exp-card-body">
+                <h3>Botanical Oil &amp; Hinoki Blending</h3>
+                <p>Harvest wild garden herbs and cold-press bespoke bath elixirs with our resident herbalist.</p>
+                <div class="exp-card-foot">
+                  <span><strong>₹2,900</strong> / guest</span>
+                  <a href="reservations.html?type=experience&activity=Botanical+Oil+%26+Hinoki+Blending&price=2900&location=Serene+Zen+Sanctuary,+Kyoto" class="exp-book-btn">Reserve <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-3 col-md-6 exp-item" data-cat="adventure">
+            <article class="exp-card reveal">
+              <div class="exp-card-media">
+                <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=700&q=85" alt="Sunset Heritage Walk" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+                <span class="exp-card-tag">HERITAGE · 3 HRS</span>
+              </div>
+              <div class="exp-card-body">
+                <h3>Lantern-Lit Old Quarter Walk</h3>
+                <p>Explore marble courtyards, artisan fresco studios, and lakeside palaces with a historian.</p>
+                <div class="exp-card-foot">
+                  <span><strong>₹2,600</strong> / guest</span>
+                  <a href="reservations.html?type=experience&activity=Lantern-Lit+Old+Quarter+Walk&price=2600&location=The+Royal+Courtyard,+Udaipur" class="exp-book-btn">Reserve <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Local Attractions (Dark Organic Wave Band) -->
+    <section class="exp-attractions" id="attractions">
+      <div class="exp-wave-top" aria-hidden="true">
+        <svg viewBox="0 0 1440 58" preserveAspectRatio="none">
+          <path class="exp-fill-paper" d="M0,0 L1440,0 L1440,26 C1120,62 760,-8 410,36 C210,60 80,44 0,24 Z" />
+        </svg>
+      </div>
+
+      <div class="container exp-attractions-inner">
+        <div class="d-flex justify-content-between align-items-end flex-wrap gap-3 mb-5 reveal">
+          <div>
+            <div class="eyebrow light-eyebrow"><span></span> DESTINATION LANDMARKS</div>
+            <h2 class="section-title text-white">Iconic Local Attractions Minutes Away</h2>
+          </div>
+          <p class="exp-dark-copy mb-0">Each StayScape property opens directly onto cultural wonders, marine preserves, and scenic natural landmarks.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6">
+            <article class="exp-attr-card reveal">
+              <span class="exp-attr-dist"><i class="bi bi-geo-alt"></i> 10 MIN BOAT · MALDIVES</span>
+              <h3>South Atoll Manta Sanctuary</h3>
+              <p>Protected biosphere lagoon famed for gentle manta rays, turquoise sandbars, and crystalline snorkeling drift channels.</p>
+            </article>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <article class="exp-attr-card reveal">
+              <span class="exp-attr-dist"><i class="bi bi-geo-alt"></i> 12 MIN WALK · UDAIPUR</span>
+              <h3>Lake Pichola Marble Ghats</h3>
+              <p>Sixteenth-century sandstone arches, floating island palaces, and evening brass-lamp ceremonies reflecting on still water.</p>
+            </article>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <article class="exp-attr-card reveal">
+              <span class="exp-attr-dist"><i class="bi bi-geo-alt"></i> 15 MIN DRIVE · BALI</span>
+              <h3>Tegallalang Emerald Terraces</h3>
+              <p>UNESCO-recognized rice paddies woven into volcanic valley ridges with spring temples and artisanal wood-carving villages.</p>
+            </article>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <article class="exp-attr-card reveal">
+              <span class="exp-attr-dist"><i class="bi bi-geo-alt"></i> 8 MIN WALK · GOA</span>
+              <h3>Aguada Sandstone Coastal Fort</h3>
+              <p>Seventeenth-century lighthouse headland offering panoramic Arabian Sea views, hidden coves, and spice heritage estates.</p>
+            </article>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <article class="exp-attr-card reveal">
+              <span class="exp-attr-dist"><i class="bi bi-geo-alt"></i> 18 MIN SAIL · SANTORINI</span>
+              <h3>Aegean Volcanic Hot Springs</h3>
+              <p>Dramatic basalt cliffs and therapeutic mineral coves accessible by private wooden kaiki charter at golden hour.</p>
+            </article>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <article class="exp-attr-card reveal">
+              <span class="exp-attr-dist"><i class="bi bi-geo-alt"></i> 10 MIN WALK · KYOTO</span>
+              <h3>Arashiyama Bamboo &amp; Moss Temples</h3>
+              <p>Whispering cedar groves, stepping-stone Koi streams, and quiet matcha tearooms preserved across centuries.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <div class="exp-wave-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1440 58" preserveAspectRatio="none">
+          <path class="exp-fill-paper" d="M0,26 C320,-8 680,62 1060,22 C1240,4 1360,18 1440,36 L1440,58 L0,58 Z" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- Section 4: Dawn to Midnight Daily Rhythm -->
+    <section class="exp-itinerary organic-section" id="itinerary">
+      <div class="container">
+        <div class="text-center mb-5 reveal">
+          <div class="eyebrow justify-content-center"><span></span> A DAY AT STAYSCAPE <span></span></div>
+          <h2 class="section-title">From First Light to Starlight</h2>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-3 col-md-6">
+            <div class="exp-step-card reveal">
+              <span class="exp-time">06:30 AM</span>
+              <h3>Dawn Paddle &amp; Stretch</h3>
+              <p>Slip across mirror-calm lagoon water on silent paddleboards followed by fresh ginger-turmeric infusions.</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="exp-step-card reveal">
+              <span class="exp-time">10:30 AM</span>
+              <h3>Artisan Trail &amp; Harvest</h3>
+              <p>Visit coastal fishermen, pottery kilns, or tea gardens alongside your dedicated destination host.</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="exp-step-card reveal">
+              <span class="exp-time">04:45 PM</span>
+              <h3>Golden Hour Deck Sail</h3>
+              <p>Board a private teak catamaran as the sun dips into the horizon with chilled citrus elixirs.</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="exp-step-card reveal">
+              <span class="exp-time">08:00 PM</span>
+              <h3>Torchlit Coastal Feast</h3>
+              <p>End beneath coastal stars with wood-fired regional plates and acoustic sitar or string quartet notes.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Local Guides & Concierge Naturalists -->
+    <section class="exp-guides organic-section">
+      <svg class="exp-palm exp-palm-right" viewBox="0 0 220 260" fill="currentColor" aria-hidden="true">
+        <path d="M210,15 C155,45 125,85 110,145 C140,115 170,95 215,82 C175,112 142,140 124,185 C155,165 186,154 218,150 C178,175 148,198 132,245 C118,200 105,165 125,115 C88,128 52,155 24,195 C46,145 84,112 130,95 C88,92 48,104 12,128 C48,88 94,72 145,74 C112,52 72,42 30,48 C78,28 132,30 175,54 C162,34 150,18 135,5 C165,12 190,15 210,15 Z" />
+      </svg>
+
+      <div class="container">
+        <div class="row align-items-end g-4 mb-4 reveal">
+          <div class="col-lg-7">
+            <div class="eyebrow"><span></span> EXPERIENCE HOSTS</div>
+            <h2 class="section-title">Led by Marine Naturalists,<br>Historians &amp; Chefs</h2>
+          </div>
+          <div class="col-lg-5 text-lg-end">
+            <a href="reservations.html?type=experience" class="btn btn-gold">Arrange a Private Host <i class="bi bi-arrow-right ms-1"></i></a>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6">
+            <article class="exp-guide-card reveal">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=85" alt="Arjun Nair, Lead Marine Naturalist" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+              <div class="exp-guide-body">
+                <span>MARINE BIOLOGIST</span>
+                <h3>Arjun Nair</h3>
+                <p>Guides private reef restoration dives, bioluminescent night swims, and dolphin conservation sails.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <article class="exp-guide-card reveal">
+              <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=700&q=85" alt="Meera Kapoor, Culinary Historian" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+              <div class="exp-guide-body">
+                <span>CULINARY HISTORIAN</span>
+                <h3>Meera Kapoor</h3>
+                <p>Curates dawn spice-market walks, heirloom family recipes, and regional coastal fermentation classes.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-4 col-md-12">
+            <article class="exp-guide-card reveal">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=85" alt="Claire Laurent, Trail and Heritage Guide" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+              <div class="exp-guide-body">
+                <span>HERITAGE NATURALIST</span>
+                <h3>Claire Laurent</h3>
+                <p>Leads caldera sunset trails, fort architecture walks, and serene tea-garden meditation mornings.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Guest Activity Stories (Dark Band) -->
+    <section class="exp-stories" id="stories">
+      <div class="exp-wave-top" aria-hidden="true">
+        <svg viewBox="0 0 1440 58" preserveAspectRatio="none">
+          <path class="exp-fill-paper" d="M0,0 L1440,0 L1440,26 C1120,62 760,-8 410,36 C210,60 80,44 0,24 Z" />
+        </svg>
+      </div>
+
+      <div class="container exp-stories-inner">
+        <div class="text-center mb-5 reveal">
+          <div class="eyebrow light-eyebrow justify-content-center"><span></span> GUEST STORIES <span></span></div>
+          <h2 class="section-title text-white">Moments Guests Talk About Long After Checkout</h2>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <article class="exp-story-card reveal">
+              <div class="exp-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+              <p>"Snorkeling beside sea turtles with Arjun before breakfast—and having freshly pressed cardamom coffee waiting on deck—made this our favorite trip ever."</p>
+              <strong>Rohan &amp; Maya · Maldives</strong>
+            </article>
+          </div>
+          <div class="col-lg-4">
+            <article class="exp-story-card reveal">
+              <div class="exp-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+              <p>"The spice market tour and sandstone ghats at twilight revealed layers of Udaipur we never would have discovered on our own."</p>
+              <strong>Sophia Bennett · London</strong>
+            </article>
+          </div>
+          <div class="col-lg-4">
+            <article class="exp-story-card reveal">
+              <div class="exp-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+              <p>"Waking up for cedar sound baths above the mist and ending on a private sunset boat felt completely unhurried."</p>
+              <strong>Daniel Park · Seoul</strong>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <div class="exp-wave-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1440 58" preserveAspectRatio="none">
+          <path class="exp-fill-paper" d="M0,26 C320,-8 680,62 1060,22 C1240,4 1360,18 1440,36 L1440,58 L0,58 Z" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- Section 7: Booking CTA -->
+    <section class="exp-cta">
+      <div class="exp-cta-bg"></div>
+      <div class="exp-cta-overlay"></div>
+
+      <div class="container exp-cta-content reveal">
+        <div class="eyebrow light-eyebrow justify-content-center"><span></span> TAILORED ITINERARY <span></span></div>
+        <h2>Pair Your Room Stay With<br>Unforgettable Local Journeys</h2>
+        <p>Add excursions, private sunset charters, or seasonal celebration packages directly to your stay reservation.</p>
+        <div class="d-flex flex-wrap justify-content-center gap-3">
+          <a href="reservations.html?type=experience" class="btn btn-gold d-inline-flex align-items-center gap-2">Plan Your Reservation <i class="bi bi-arrow-right"></i></a>
+          <a href="special-offers.html" class="btn exp-btn-glass d-inline-flex align-items-center gap-2">View Seasonal Offers <i class="bi bi-tag"></i></a>
+        </div>
+      </div>
+
+      <div class="exp-wave-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1440 58" preserveAspectRatio="none">
+          <path class="exp-fill-footer" d="M0,26 C320,-8 680,62 1060,22 C1240,4 1360,18 1440,36 L1440,58 L0,58 Z" />
+        </svg>
+      </div>
+    </section>
+  </main>
+
+  <!-- Unified Enlarged Footer -->
+  <div class="exp-footer-shell">
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row g-4 g-lg-5 footer-main">
+          <div class="col-lg-3 col-md-12">
+            <a class="navbar-brand brand-lockup footer-brand" href="index.html">
+              <span class="brand-mark-svg" aria-hidden="true">
+                <svg viewBox="0 0 36 36" width="38" height="38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M18 5C14.8 10.2 14.2 16.4 18 22.5C21.8 16.4 21.2 10.2 18 5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+                  <path d="M18 22.5C12.2 21.6 7.8 17.5 6.5 11.8C11.4 12.1 15.6 15.6 18 22.5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+                  <path d="M18 22.5C23.8 21.6 28.2 17.5 29.5 11.8C24.6 12.1 20.4 15.6 18 22.5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+                  <path d="M10 25.5C14.8 27.6 21.2 27.6 26 25.5" stroke="#dfb66f" stroke-width="1.6" stroke-linecap="round" />
+                </svg>
+              </span>
+              <span><strong>StayScape</strong><small>HOTELS · RESORTS · EXPERIENCES</small></span>
+            </a>
+            <p class="footer-about">A thoughtful collection of places to pause, explore and feel at home wherever the journey takes you.</p>
+            <div class="social-links">
+              <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+              <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+              <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+              <a href="#" aria-label="X"><i class="bi bi-twitter-x"></i></a>
+            </div>
+          </div>
+
+          <div class="col-6 col-sm-4 col-lg-2">
+            <h6>Explore</h6>
+            <ul class="footer-link-list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="home2.html">Home 2</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="properties.html">Properties</a></li>
+              <li><a href="rooms.html">Rooms</a></li>
+              <li><a href="facilities.html">Facilities</a></li>
+              <li><a href="service.html">Service</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-sm-8 col-lg-4">
+            <h6>Support &amp; Sub Pages</h6>
+            <ul class="footer-link-list footer-subgrid">
+              <li><a href="special-offers.html">Special Offers</a></li>
+              <li><a href="experiences.html">Experiences</a></li>
+              <li><a href="reservations.html">Reservations</a></li>
+              <li><a href="contact.html#faq">FAQs</a></li>
+              <li><a href="terms.html">Terms &amp; Conditions</a></li>
+              <li><a href="privacy.html">Privacy Policy</a></li>
+              <li><a href="login.html">Guest Login</a></li>
+              <li><a href="register.html">Create Account</a></li>
+            </ul>
+          </div>
+
+          <div class="col-12 col-lg-3">
+            <h6>Get in Touch</h6>
+            <p class="footer-contact"><i class="bi bi-geo-alt"></i> Chennai, India</p>
+            <p class="footer-contact"><i class="bi bi-envelope"></i> hello@stayscape.example</p>
+            <p class="footer-contact"><i class="bi bi-telephone"></i> +91 98765 43210</p>
+            <a href="reservations.html" class="footer-contact-link">Reserve a Sanctuary <i class="bi bi-arrow-up-right"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 StayScape. All rights reserved.</span>
+          <div class="footer-bottom-links">
+            <a href="special-offers.html">Special Offers</a>
+            <a href="reservations.html">Reservations</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms &amp; Conditions</a>
+            <a href="contact.html">Support</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <div class="toast-message" id="toastMessage" role="status"></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/experiences.js"></script>
+</body>
+
+</html>

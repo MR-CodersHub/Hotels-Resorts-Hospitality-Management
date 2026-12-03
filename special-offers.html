@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore StayScape seasonal packages, extended-stay privileges, spa bundles, and direct reservation promotions.">
+  <title>Special Offers &amp; Seasonal Packages | StayScape</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <link href="css/special-offers.css" rel="stylesheet">
+</head>
+
+<body class="offers-page">
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-xl navbar-dark site-nav fixed-top">
+    <div class="container-fluid px-lg-5">
+      <a class="navbar-brand brand-lockup" href="index.html">
+        <span class="brand-mark-svg" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="32" height="32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 5C14.8 10.2 14.2 16.4 18 22.5C21.8 16.4 21.2 10.2 18 5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+            <path d="M18 22.5C12.2 21.6 7.8 17.5 6.5 11.8C11.4 12.1 15.6 15.6 18 22.5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+            <path d="M18 22.5C23.8 21.6 28.2 17.5 29.5 11.8C24.6 12.1 20.4 15.6 18 22.5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+            <path d="M10 25.5C14.8 27.6 21.2 27.6 26 25.5" stroke="#dfb66f" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span><strong>StayScape</strong><small>HOTELS · RESORTS · EXPERIENCES</small></span>
+      </a>
+
+      <div class="nav-tools order-xl-3">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme"><i class="bi bi-sun-fill"></i></button>
+        <button class="icon-btn" id="directionToggle" aria-label="Toggle text direction">LTR</button>
+        <div class="dropdown">
+          <button class="icon-btn" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Profile">
+            <i class="bi bi-person"></i><i class="bi bi-chevron-down tiny-chevron"></i>
+          </button>
+          <ul class="dropdown-menu dropdown-menu-end profile-menu">
+            <li><a class="dropdown-item" href="login.html"><i class="bi bi-box-arrow-in-right me-2"></i>Login</a></li>
+            <li><a class="dropdown-item" href="register.html"><i class="bi bi-person-plus me-2"></i>Register</a></li>
+          </ul>
+        </div>
+        <a class="btn btn-gold nav-cta d-none d-sm-inline-flex align-items-center gap-2" href="reservations.html">Reserve Now <i class="bi bi-arrow-right"></i></a>
+      </div>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse order-xl-2" id="mainNav">
+        <ul class="navbar-nav mx-auto align-items-xl-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="home2.html">Home 2</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="properties.html">Properties</a></li>
+          <li class="nav-item"><a class="nav-link" href="rooms.html">Rooms</a></li>
+          <li class="nav-item"><a class="nav-link" href="facilities.html">Facilities</a></li>
+          <li class="nav-item"><a class="nav-link" href="service.html">Service</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="offer-hero">
+    <div class="offer-hero-bg"></div>
+    <div class="offer-hero-overlay"></div>
+
+    <div class="container offer-hero-content">
+      <div class="offer-eyebrow"><span></span> SPECIAL OFFERS &amp; SEASONAL PACKAGES</div>
+      <h1>Thoughtful Privileges<br>For Unhurried Escapes</h1>
+      <p>Unlock direct-booking seasonal savings, complimentary extra nights, spa credits, and private dining inclusions across every StayScape sanctuary.</p>
+      <div class="d-flex flex-wrap align-items-center gap-3">
+        <a href="#packages" class="btn btn-gold d-inline-flex align-items-center gap-2">Browse All Packages <i class="bi bi-arrow-right"></i></a>
+        <a href="reservations.html" class="btn offer-btn-glass d-inline-flex align-items-center gap-2"><i class="bi bi-calendar-check"></i> Redeem Promo Code</a>
+      </div>
+    </div>
+
+    <div class="offer-hero-wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 110" preserveAspectRatio="none">
+        <path class="offer-stroke-gold" d="M0,42 C290,98 610,6 960,34 C1180,52 1330,94 1440,60" />
+        <path class="offer-fill-paper" d="M0,50 C290,106 610,14 960,42 C1180,60 1330,100 1440,66 L1440,110 L0,110 Z" />
+      </svg>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section 1: Signature Seasonal Spotlight -->
+    <section class="offer-spotlight organic-section">
+      <svg class="offer-palm offer-palm-right" viewBox="0 0 220 260" fill="currentColor" aria-hidden="true">
+        <path d="M210,15 C155,45 125,85 110,145 C140,115 170,95 215,82 C175,112 142,140 124,185 C155,165 186,154 218,150 C178,175 148,198 132,245 C118,200 105,165 125,115 C88,128 52,155 24,195 C46,145 84,112 130,95 C88,92 48,104 12,128 C48,88 94,72 145,74 C112,52 72,42 30,48 C78,28 132,30 175,54 C162,34 150,18 135,5 C165,12 190,15 210,15 Z" />
+      </svg>
+
+      <div class="container">
+        <div class="offer-feature-banner reveal">
+          <div class="row g-0 align-items-stretch">
+            <div class="col-lg-6">
+              <div class="offer-banner-media">
+                <img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1000&q=85" alt="Tropical resort infinity pool at golden sunset" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+                <span class="offer-badge-lg">SEASONAL FLAGSHIP · UP TO 40% OFF</span>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="offer-banner-body">
+                <div class="eyebrow"><span></span> LIMITED SEASONAL RELEASE</div>
+                <h2>Weekend Getaway Package: Stay 2 Nights, Enjoy Your 3rd Night Free</h2>
+                <p>Available across Azure Bay Retreat, The Royal Courtyard, and Verdant Valley Resort with complimentary coastal breakfast and a welcome sunset elixir flight.</p>
+                <div class="offer-perk-row">
+                  <span><i class="bi bi-cup-hot"></i> Daily Breakfast Included</span>
+                  <span><i class="bi bi-clock-history"></i> 2 PM Late Checkout</span>
+                  <span><i class="bi bi-car-front"></i> Priority Transfer</span>
+                </div>
+                <div class="offer-code-row">
+                  <button type="button" class="offer-copy-btn" data-code="SUNSET3X2"><i class="bi bi-clipboard"></i> Code: <strong>SUNSET3X2</strong></button>
+                  <a href="reservations.html?type=offer&offer=Weekend+Getaway+Package&code=SUNSET3X2&discount=40%25+OFF&location=Azure+Bay+Retreat,+Maldives" class="btn btn-gold">Claim Offer &amp; Reserve <i class="bi bi-arrow-right ms-1"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Filterable Seasonal Offers Grid -->
+    <section class="offer-catalog organic-section" id="packages">
+      <svg class="offer-palm offer-palm-left" viewBox="0 0 220 260" fill="currentColor" aria-hidden="true">
+        <path d="M210,15 C155,45 125,85 110,145 C140,115 170,95 215,82 C175,112 142,140 124,185 C155,165 186,154 218,150 C178,175 148,198 132,245 C118,200 105,165 125,115 C88,128 52,155 24,195 C46,145 84,112 130,95 C88,92 48,104 12,128 C48,88 94,72 145,74 C112,52 72,42 30,48 C78,28 132,30 175,54 C162,34 150,18 135,5 C165,12 190,15 210,15 Z" />
+      </svg>
+
+      <div class="container">
+        <div class="d-flex justify-content-between align-items-end flex-wrap gap-3 mb-4 reveal">
+          <div>
+            <div class="eyebrow"><span></span> CURATED PROMOTIONS</div>
+            <h2 class="section-title">Seasonal Packages &amp; Direct Savings</h2>
+          </div>
+          <div class="offer-filter-pills" id="offerFilterPills">
+            <button type="button" class="offer-filter-btn active" data-filter="all">All Offers</button>
+            <button type="button" class="offer-filter-btn" data-filter="seasonal">Seasonal Escapes</button>
+            <button type="button" class="offer-filter-btn" data-filter="romance">Romance</button>
+            <button type="button" class="offer-filter-btn" data-filter="extended">Extended Stays</button>
+            <button type="button" class="offer-filter-btn" data-filter="wellness">Wellness &amp; Dining</button>
+          </div>
+        </div>
+
+        <div class="row g-4" id="offersGrid">
+          <div class="col-lg-4 col-md-6 offer-item" data-cat="seasonal">
+            <article class="offer-card reveal">
+              <div class="offer-card-media">
+                <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=85" alt="Early-Bird Island Villa Retreat" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+                <span class="offer-pill-tag">SAVE 25% · ADVANCE BOOKING</span>
+              </div>
+              <div class="offer-card-body">
+                <h3>Early-Bird Coastal Privilege</h3>
+                <p>Reserve 30 days ahead across Ocean Horizon Suites and receive 25% savings plus complimentary breakfast.</p>
+                <div class="offer-card-meta">
+                  <button type="button" class="offer-copy-btn" data-code="EARLY25"><i class="bi bi-clipboard"></i> EARLY25</button>
+                  <a href="reservations.html?type=offer&offer=Early-Bird+Coastal+Privilege&code=EARLY25&discount=25%25+OFF" class="offer-go-btn">Book Offer <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-4 col-md-6 offer-item" data-cat="romance">
+            <article class="offer-card reveal">
+              <div class="offer-card-media">
+                <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=800&q=85" alt="Candlelit Oceanfront Honeymoon" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+                <span class="offer-pill-tag">ROMANCE · PRIVATE DINNER</span>
+              </div>
+              <div class="offer-card-body">
+                <h3>Caldera Honeymoon Horizon</h3>
+                <p>Four-night private plunge suite stay with a starlight deck dinner, couples massage, and sunset sail.</p>
+                <div class="offer-card-meta">
+                  <button type="button" class="offer-copy-btn" data-code="ROMANCE26"><i class="bi bi-clipboard"></i> ROMANCE26</button>
+                  <a href="reservations.html?type=offer&offer=Caldera+Honeymoon+Horizon&code=ROMANCE26&discount=30%25+OFF+COUPLE+SPA" class="offer-go-btn">Book Offer <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-4 col-md-6 offer-item" data-cat="extended">
+            <article class="offer-card reveal">
+              <div class="offer-card-media">
+                <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=85" alt="Extended Stay Conservatory Loft" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+                <span class="offer-pill-tag">7+ NIGHTS · 35% OFF</span>
+              </div>
+              <div class="offer-card-body">
+                <h3>Slow Living Sabbatical Week</h3>
+                <p>Designed for 7-night conservatory loft and atelier stays with private workspace setups and laundry privileges.</p>
+                <div class="offer-card-meta">
+                  <button type="button" class="offer-copy-btn" data-code="SLOWSTAY35"><i class="bi bi-clipboard"></i> SLOWSTAY35</button>
+                  <a href="reservations.html?type=offer&offer=Slow+Living+Sabbatical+Week&code=SLOWSTAY35&discount=35%25+OFF" class="offer-go-btn">Book Offer <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-4 col-md-6 offer-item" data-cat="wellness">
+            <article class="offer-card reveal">
+              <div class="offer-card-media">
+                <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=85" alt="Botanical Spa and Culinary Bundle" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+                <span class="offer-pill-tag">₹8,000 SPA &amp; DINING CREDIT</span>
+              </div>
+              <div class="offer-card-body">
+                <h3>Botanical Renewal &amp; Tasting</h3>
+                <p>Pair any two-night sanctuary stay with ₹8,000 daily wellness spa and coastal tasting menu credits.</p>
+                <div class="offer-card-meta">
+                  <button type="button" class="offer-copy-btn" data-code="WELLNESS8K"><i class="bi bi-clipboard"></i> WELLNESS8K</button>
+                  <a href="reservations.html?type=offer&offer=Botanical+Renewal+%26+Tasting&code=WELLNESS8K&discount=%E2%82%B98%2C000+CREDIT" class="offer-go-btn">Book Offer <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-4 col-md-6 offer-item" data-cat="seasonal">
+            <article class="offer-card reveal">
+              <div class="offer-card-media">
+                <img src="https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?auto=format&fit=crop&w=800&q=85" alt="Family Two Bedroom Sanctuary Villa" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+                <span class="offer-pill-tag">FAMILY · KIDS STAY FREE</span>
+              </div>
+              <div class="offer-card-body">
+                <h3>Family Villa Gathering</h3>
+                <p>Two-bedroom villas include complimentary meals for children under 12 and guided reef discovery workshops.</p>
+                <div class="offer-card-meta">
+                  <button type="button" class="offer-copy-btn" data-code="FAMILYVILLA"><i class="bi bi-clipboard"></i> FAMILYVILLA</button>
+                  <a href="reservations.html?type=offer&offer=Family+Villa+Gathering&code=FAMILYVILLA&discount=KIDS+FREE+%2B+20%25" class="offer-go-btn">Book Offer <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-4 col-md-6 offer-item" data-cat="wellness">
+            <article class="offer-card reveal">
+              <div class="offer-card-media">
+                <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=85" alt="Culinary Sommelier Getaway" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+                <span class="offer-pill-tag">GASTRONOMY · WINE PAIRING</span>
+              </div>
+              <div class="offer-card-body">
+                <h3>Chef's Table &amp; Heritage Stay</h3>
+                <p>Includes a private seven-course regional tasting dinner paired with sommelier vintages at The Royal Courtyard.</p>
+                <div class="offer-card-meta">
+                  <button type="button" class="offer-copy-btn" data-code="CHEFSTABLE"><i class="bi bi-clipboard"></i> CHEFSTABLE</button>
+                  <a href="reservations.html?type=offer&offer=Chef%27s+Table+%26+Heritage+Stay&code=CHEFSTABLE&discount=COMPLIMENTARY+TASTING" class="offer-go-btn">Book Offer <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Direct Booking Member Perks (Dark Organic Band) -->
+    <section class="offer-perks">
+      <div class="offer-wave-top" aria-hidden="true">
+        <svg viewBox="0 0 1440 58" preserveAspectRatio="none">
+          <path class="offer-fill-paper" d="M0,0 L1440,0 L1440,26 C1120,62 760,-8 410,36 C210,60 80,44 0,24 Z" />
+        </svg>
+      </div>
+
+      <div class="container offer-perks-inner">
+        <div class="text-center mb-5 reveal">
+          <div class="eyebrow light-eyebrow justify-content-center"><span></span> ALWAYS INCLUDED DIRECT <span></span></div>
+          <h2 class="section-title text-white">Direct Reservation Privileges</h2>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-3 col-md-6">
+            <div class="offer-perk-card reveal">
+              <i class="bi bi-award"></i>
+              <h3>Best Rate Guarantee</h3>
+              <p>Reserve directly with StayScape for lowest transparent nightly pricing with zero hidden fees.</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="offer-perk-card reveal">
+              <i class="bi bi-arrow-up-circle"></i>
+              <h3>Priority Suite Upgrade</h3>
+              <p>Complimentary category upgrade upon arrival based on seasonal suite availability.</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="offer-perk-card reveal">
+              <i class="bi bi-clock"></i>
+              <h3>Flexible Arrival Windows</h3>
+              <p>Enjoy early 11 AM check-in and unhurried 2 PM checkout on direct seasonal bookings.</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="offer-perk-card reveal">
+              <i class="bi bi-shield-check"></i>
+              <h3>48-Hour Free Changes</h3>
+              <p>Modify travel dates seamlessly up to 48 hours prior to arrival without penalty.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="offer-wave-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1440 58" preserveAspectRatio="none">
+          <path class="offer-fill-paper" d="M0,26 C320,-8 680,62 1060,22 C1240,4 1360,18 1440,36 L1440,58 L0,58 Z" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- Section 4: Seasonal Travel Calendar -->
+    <section class="offer-seasons organic-section">
+      <div class="container">
+        <div class="text-center mb-5 reveal">
+          <div class="eyebrow justify-content-center"><span></span> SEASONAL CALENDAR <span></span></div>
+          <h2 class="section-title">Best Times to Redeem Each Package</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="offer-season-box reveal">
+              <small>NOV – MAR · GOLDEN SUN</small>
+              <h3>Coastal Winter Season</h3>
+              <p>Calm turquoise lagoons, crisp Udaipur courtyards, and open-air sunset dining sails with SUNSET3X2.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="offer-season-box reveal">
+              <small>APR – JUN · BLOSSOM &amp; CALDERA</small>
+              <h3>Spring &amp; Cliffside Escapes</h3>
+              <p>Warm Aegean cliff evenings, Kyoto cherry cedar baths, and romance honeymoon inclusions with ROMANCE26.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="offer-season-box reveal">
+              <small>JUL – OCT · EMERALD RETREAT</small>
+              <h3>Monsoon Botanical Renewal</h3>
+              <p>Lush rainforest mists, warm hinoki soaking rituals, and 35% off sabbatical retreats with SLOWSTAY35.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Offer CTA -->
+    <section class="offer-cta">
+      <div class="offer-cta-bg"></div>
+      <div class="offer-cta-overlay"></div>
+      <div class="container offer-cta-content reveal">
+        <div class="eyebrow light-eyebrow justify-content-center"><span></span> READY TO RESERVE <span></span></div>
+        <h2>Lock In Your Preferred Dates<br>Before This Season Closes</h2>
+        <p>Select any seasonal promotion right inside our Reservations desk and our concierge team will finalize your stay.</p>
+        <div class="d-flex flex-wrap justify-content-center gap-3">
+          <a href="reservations.html" class="btn btn-gold d-inline-flex align-items-center gap-2">Proceed to Reservations <i class="bi bi-arrow-right"></i></a>
+          <a href="rooms.html" class="btn offer-btn-glass d-inline-flex align-items-center gap-2">Browse Rooms &amp; Rates <i class="bi bi-door-open"></i></a>
+        </div>
+      </div>
+      <div class="offer-wave-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1440 58" preserveAspectRatio="none">
+          <path class="offer-fill-footer" d="M0,26 C320,-8 680,62 1060,22 C1240,4 1360,18 1440,36 L1440,58 L0,58 Z" />
+        </svg>
+      </div>
+    </section>
+  </main>
+
+  <!-- Unified Enlarged Footer -->
+  <div class="offer-footer-shell">
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row g-4 g-lg-5 footer-main">
+          <div class="col-lg-3 col-md-12">
+            <a class="navbar-brand brand-lockup footer-brand" href="index.html">
+              <span class="brand-mark-svg" aria-hidden="true">
+                <svg viewBox="0 0 36 36" width="38" height="38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M18 5C14.8 10.2 14.2 16.4 18 22.5C21.8 16.4 21.2 10.2 18 5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+                  <path d="M18 22.5C12.2 21.6 7.8 17.5 6.5 11.8C11.4 12.1 15.6 15.6 18 22.5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+                  <path d="M18 22.5C23.8 21.6 28.2 17.5 29.5 11.8C24.6 12.1 20.4 15.6 18 22.5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+                  <path d="M10 25.5C14.8 27.6 21.2 27.6 26 25.5" stroke="#dfb66f" stroke-width="1.6" stroke-linecap="round" />
+                </svg>
+              </span>
+              <span><strong>StayScape</strong><small>HOTELS · RESORTS · EXPERIENCES</small></span>
+            </a>
+            <p class="footer-about">A thoughtful collection of places to pause, explore and feel at home wherever the journey takes you.</p>
+            <div class="social-links">
+              <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+              <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+              <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+              <a href="#" aria-label="X"><i class="bi bi-twitter-x"></i></a>
+            </div>
+          </div>
+
+          <div class="col-6 col-sm-4 col-lg-2">
+            <h6>Explore</h6>
+            <ul class="footer-link-list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="home2.html">Home 2</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="properties.html">Properties</a></li>
+              <li><a href="rooms.html">Rooms</a></li>
+              <li><a href="facilities.html">Facilities</a></li>
+              <li><a href="service.html">Service</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-sm-8 col-lg-4">
+            <h6>Support &amp; Sub Pages</h6>
+            <ul class="footer-link-list footer-subgrid">
+              <li><a href="special-offers.html">Special Offers</a></li>
+              <li><a href="experiences.html">Experiences</a></li>
+              <li><a href="reservations.html">Reservations</a></li>
+              <li><a href="contact.html#faq">FAQs</a></li>
+              <li><a href="terms.html">Terms &amp; Conditions</a></li>
+              <li><a href="privacy.html">Privacy Policy</a></li>
+              <li><a href="login.html">Guest Login</a></li>
+              <li><a href="register.html">Create Account</a></li>
+            </ul>
+          </div>
+
+          <div class="col-12 col-lg-3">
+            <h6>Get in Touch</h6>
+            <p class="footer-contact"><i class="bi bi-geo-alt"></i> Chennai, India</p>
+            <p class="footer-contact"><i class="bi bi-envelope"></i> hello@stayscape.example</p>
+            <p class="footer-contact"><i class="bi bi-telephone"></i> +91 98765 43210</p>
+            <a href="reservations.html" class="footer-contact-link">Reserve a Sanctuary <i class="bi bi-arrow-up-right"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 StayScape. All rights reserved.</span>
+          <div class="footer-bottom-links">
+            <a href="special-offers.html">Special Offers</a>
+            <a href="reservations.html">Reservations</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms &amp; Conditions</a>
+            <a href="contact.html">Support</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <div class="toast-message" id="toastMessage" role="status"></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/special-offers.js"></script>
+</body>
+
+</html>

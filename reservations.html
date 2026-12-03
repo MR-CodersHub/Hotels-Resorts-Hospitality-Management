@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Complete your StayScape accommodation, room, experience, or seasonal package reservation request directly with best-rate privileges.">
+  <title>Reservations | StayScape</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <link href="css/reservations.css" rel="stylesheet">
+</head>
+
+<body class="reservations-page">
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-xl navbar-dark site-nav fixed-top">
+    <div class="container-fluid px-lg-5">
+      <a class="navbar-brand brand-lockup" href="index.html">
+        <span class="brand-mark-svg" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="32" height="32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 5C14.8 10.2 14.2 16.4 18 22.5C21.8 16.4 21.2 10.2 18 5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+            <path d="M18 22.5C12.2 21.6 7.8 17.5 6.5 11.8C11.4 12.1 15.6 15.6 18 22.5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+            <path d="M18 22.5C23.8 21.6 28.2 17.5 29.5 11.8C24.6 12.1 20.4 15.6 18 22.5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+            <path d="M10 25.5C14.8 27.6 21.2 27.6 26 25.5" stroke="#dfb66f" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span><strong>StayScape</strong><small>HOTELS · RESORTS · EXPERIENCES</small></span>
+      </a>
+
+      <div class="nav-tools order-xl-3">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme"><i class="bi bi-sun-fill"></i></button>
+        <button class="icon-btn" id="directionToggle" aria-label="Toggle text direction">LTR</button>
+        <div class="dropdown">
+          <button class="icon-btn" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Profile">
+            <i class="bi bi-person"></i><i class="bi bi-chevron-down tiny-chevron"></i>
+          </button>
+          <ul class="dropdown-menu dropdown-menu-end profile-menu">
+            <li><a class="dropdown-item" href="login.html"><i class="bi bi-box-arrow-in-right me-2"></i>Login</a></li>
+            <li><a class="dropdown-item" href="register.html"><i class="bi bi-person-plus me-2"></i>Register</a></li>
+          </ul>
+        </div>
+        <a class="btn btn-gold nav-cta d-none d-sm-inline-flex align-items-center gap-2" href="rooms.html">Explore Rooms <i class="bi bi-arrow-right"></i></a>
+      </div>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse order-xl-2" id="mainNav">
+        <ul class="navbar-nav mx-auto align-items-xl-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="home2.html">Home 2</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="properties.html">Properties</a></li>
+          <li class="nav-item"><a class="nav-link" href="rooms.html">Rooms</a></li>
+          <li class="nav-item"><a class="nav-link" href="facilities.html">Facilities</a></li>
+          <li class="nav-item"><a class="nav-link" href="service.html">Service</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="res-hero">
+    <div class="res-hero-bg"></div>
+    <div class="res-hero-overlay"></div>
+
+    <div class="container res-hero-content">
+      <div class="res-eyebrow"><span></span> DIRECT RESERVATIONS DESK</div>
+      <h1>Your Next Stay<br>Begins Right Here</h1>
+      <p>Finalize your accommodation request, review real-time rate breakdowns, apply seasonal privileges, and let our 24/7 concierge prepare your sanctuary.</p>
+    </div>
+
+    <div class="res-hero-wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+        <path class="res-stroke-gold" d="M0,40 C290,94 610,6 960,34 C1180,52 1330,90 1440,58" />
+        <path class="res-fill-paper" d="M0,48 C290,102 610,14 960,42 C1180,60 1330,98 1440,66 L1440,100 L0,100 Z" />
+      </svg>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section 1: Reservation Studio + Live Booking Summary -->
+    <section class="res-studio organic-section">
+      <svg class="res-palm res-palm-right" viewBox="0 0 220 260" fill="currentColor" aria-hidden="true">
+        <path d="M210,15 C155,45 125,85 110,145 C140,115 170,95 215,82 C175,112 142,140 124,185 C155,165 186,154 218,150 C178,175 148,198 132,245 C118,200 105,165 125,115 C88,128 52,155 24,195 C46,145 84,112 130,95 C88,92 48,104 12,128 C48,88 94,72 145,74 C112,52 72,42 30,48 C78,28 132,30 175,54 C162,34 150,18 135,5 C165,12 190,15 210,15 Z" />
+      </svg>
+
+      <div class="container">
+        <!-- Pre-filled Selection Banner (Hidden unless navigated from Room/Property/Service/Offer/Experience) -->
+        <div class="res-prefill-banner d-none mb-4" id="resPrefillBanner">
+          <div class="d-flex align-items-center gap-3 flex-wrap justify-content-between">
+            <div class="d-flex align-items-center gap-3">
+              <div class="res-prefill-icon"><i class="bi bi-check2-circle"></i></div>
+              <div>
+                <small id="resPrefillSource">BOOKING DETAILS CARRIED OVER</small>
+                <h2 id="resPrefillTitle">Ocean Horizon Suite</h2>
+              </div>
+            </div>
+            <button type="button" class="btn btn-outline-forest btn-sm" id="resClearPrefill">Reset Selection</button>
+          </div>
+        </div>
+
+        <div class="row g-5 align-items-start">
+          <!-- Left: Interactive Booking Request Form -->
+          <div class="col-lg-7">
+            <div class="res-form-panel reveal" id="resFormPanel">
+              <div class="eyebrow"><span></span> ACCOMMODATION REQUEST</div>
+              <h2 class="section-title mb-2">Configure Your Sanctuary Stay</h2>
+              <p class="section-copy mb-4">Complete your dates, room selection, and preferences below. No upfront charge is captured until our concierge confirms availability.</p>
+
+              <form id="resBookingForm">
+                <h3 class="res-step-heading"><span>01</span> Stay &amp; Room Selection</h3>
+                <div class="row g-3 mb-4">
+                  <div class="col-md-6">
+                    <label for="resProperty">DESTINATION SANCTUARY</label>
+                    <select id="resProperty">
+                      <option value="Azure Bay Retreat, Maldives">Azure Bay Retreat · Maldives</option>
+                      <option value="The Royal Courtyard, Udaipur">The Royal Courtyard · Udaipur</option>
+                      <option value="Verdant Valley Resort, Bali">Verdant Valley Resort · Bali</option>
+                      <option value="Palm Cove Sunset Villas, Goa">Palm Cove Sunset Villas · Goa</option>
+                      <option value="Azure Cliff House, Santorini">Azure Cliff House · Santorini</option>
+                      <option value="Serene Zen Sanctuary, Kyoto">Serene Zen Sanctuary · Kyoto</option>
+                    </select>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="resRoom">ROOM OR SUITE CATEGORY</label>
+                    <select id="resRoom">
+                      <option value="ocean-horizon-suite" data-price="18500">Ocean Horizon Suite (₹18,500/nt)</option>
+                      <option value="courtyard-heritage-room" data-price="12000">Courtyard Heritage Room (₹12,000/nt)</option>
+                      <option value="canopy-pool-villa" data-price="16500">Canopy Infinity Pool Villa (₹16,500/nt)</option>
+                      <option value="skyline-atelier-king" data-price="14200">Skyline Atelier King (₹14,200/nt)</option>
+                      <option value="garden-conservatory-loft" data-price="19800">Garden Conservatory Loft (₹19,800/nt)</option>
+                      <option value="mist-peak-timber-chalet" data-price="13800">Mist Peak Timber Chalet (₹13,800/nt)</option>
+                      <option value="caldera-plunge-suite" data-price="21500">Caldera Plunge Suite (₹21,500/nt)</option>
+                      <option value="hinoki-cedar-suite" data-price="22800">Hinoki Cedar Onsen Suite (₹22,800/nt)</option>
+                      <option value="sunset-two-bedroom-villa" data-price="28500">Two-Bedroom Sunset Villa (₹28,500/nt)</option>
+                    </select>
+                  </div>
+                  <div class="col-md-4">
+                    <label for="resCheckIn">CHECK-IN DATE</label>
+                    <input type="date" id="resCheckIn" required>
+                  </div>
+                  <div class="col-md-4">
+                    <label for="resNights">LENGTH OF STAY</label>
+                    <select id="resNights">
+                      <option value="1">1 Night</option>
+                      <option value="2" selected>2 Nights</option>
+                      <option value="3">3 Nights</option>
+                      <option value="4">4 Nights</option>
+                      <option value="5">5 Nights</option>
+                      <option value="7">7 Nights</option>
+                      <option value="10">10 Nights</option>
+                    </select>
+                  </div>
+                  <div class="col-md-4">
+                    <label for="resGuests">GUESTS</label>
+                    <select id="resGuests">
+                      <option value="1 Adult">1 Adult</option>
+                      <option value="2 Adults" selected>2 Adults</option>
+                      <option value="3 Adults">3 Adults</option>
+                      <option value="4 Adults">4 Adults</option>
+                      <option value="2 Adults · 2 Children">2 Adults · 2 Children</option>
+                    </select>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="resRatePlan">BOARD &amp; DINING PLAN</label>
+                    <select id="resRatePlan">
+                      <option value="base">Sanctuary Base (Room Only)</option>
+                      <option value="breakfast">Bed &amp; Coastal Breakfast (+₹1,500/nt)</option>
+                      <option value="all">All-Inclusive Sanctuary (+₹4,500/nt)</option>
+                    </select>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="resPromoCode">SEASONAL OFFER CODE (OPTIONAL)</label>
+                    <div class="res-promo-group">
+                      <input type="text" id="resPromoCode" placeholder="e.g. SUNSET3X2, EARLY25">
+                      <button type="button" id="applyPromoBtn">Apply</button>
+                    </div>
+                  </div>
+                </div>
+
+                <h3 class="res-step-heading"><span>02</span> Optional Concierge &amp; Experience Add-ons</h3>
+                <div class="row g-2 mb-4">
+                  <div class="col-md-4">
+                    <label class="res-addon-check">
+                      <input type="checkbox" class="res-addon" data-name="Private Airport Transfer" data-price="3200">
+                      <span><strong>Airport Chauffeur</strong><small>+₹3,200 one-way</small></span>
+                    </label>
+                  </div>
+                  <div class="col-md-4">
+                    <label class="res-addon-check">
+                      <input type="checkbox" class="res-addon" data-name="Sunset Catamaran Sail" data-price="6200">
+                      <span><strong>Twilight Sail</strong><small>+₹6,200 total</small></span>
+                    </label>
+                  </div>
+                  <div class="col-md-4">
+                    <label class="res-addon-check">
+                      <input type="checkbox" class="res-addon" data-name="Botanical Couples Spa" data-price="5500">
+                      <span><strong>Couples Spa Ritual</strong><small>+₹5,500 session</small></span>
+                    </label>
+                  </div>
+                </div>
+
+                <h3 class="res-step-heading"><span>03</span> Primary Guest Contact Details</h3>
+                <div class="row g-3 mb-4">
+                  <div class="col-md-6">
+                    <label for="resFullName">FULL NAME</label>
+                    <input type="text" id="resFullName" placeholder="Your full name" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="resEmail">EMAIL ADDRESS</label>
+                    <input type="email" id="resEmail" placeholder="you@example.com" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="resPhone">PHONE / WHATSAPP</label>
+                    <input type="tel" id="resPhone" placeholder="+91 98765 43210" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="resArrivalTime">ESTIMATED ARRIVAL</label>
+                    <select id="resArrivalTime">
+                      <option>Standard Check-In (2:00 PM)</option>
+                      <option>Early Priority Arrival (11:00 AM)</option>
+                      <option>Evening Arrival (After 6:00 PM)</option>
+                    </select>
+                  </div>
+                  <div class="col-12">
+                    <label for="resNotes">SPECIAL REQUESTS OR SERVICE NOTES</label>
+                    <textarea id="resNotes" rows="3" placeholder="Dietary preferences, milestone celebration, pillow choice, or excursion requests..."></textarea>
+                  </div>
+                </div>
+
+                <button type="submit" class="btn btn-gold w-100 py-3">Submit Reservation Request <i class="bi bi-arrow-right ms-1"></i></button>
+              </form>
+            </div>
+
+            <!-- Confirmed Request Receipt (Shown on Submit) -->
+            <div class="res-confirmed-card d-none" id="resConfirmedCard">
+              <div class="res-confirm-badge"><i class="bi bi-patch-check-fill"></i> RESERVATION REQUEST CONFIRMED</div>
+              <h2>Thank You, <span id="confGuestName">Guest</span></h2>
+              <p>Our dedicated reservations desk has received your itinerary request and will confirm suite allocation via email within 15 minutes.</p>
+              <div class="res-receipt-box" id="resReceiptDetails"></div>
+              <div class="d-flex flex-wrap gap-3 mt-4">
+                <button type="button" class="btn btn-gold" id="resNewRequestBtn">Modify / New Reservation</button>
+                <a href="experiences.html" class="btn btn-outline-forest">Browse Experiences</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Live Booking Breakdown Sidebar -->
+          <div class="col-lg-5">
+            <aside class="res-summary-card">
+              <div class="res-summary-head">
+                <span class="res-tag" id="sumTypeBadge">DIRECT BOOKING</span>
+                <h3 id="sumRoomName">Ocean Horizon Suite</h3>
+                <p id="sumLocation"><i class="bi bi-geo-alt"></i> Azure Bay Retreat, Maldives</p>
+              </div>
+
+              <div class="res-summary-meta">
+                <div><span>Check-In</span><strong id="sumCheckIn">Flexible Dates</strong></div>
+                <div><span>Stay Duration</span><strong id="sumNights">2 Nights</strong></div>
+                <div><span>Guests</span><strong id="sumGuests">2 Adults</strong></div>
+                <div><span>Rate Plan</span><strong id="sumPlanLabel">Sanctuary Base</strong></div>
+              </div>
+
+              <div class="res-price-list">
+                <div><span>Accommodation Base</span><strong id="sumRoomTotal">₹37,000</strong></div>
+                <div><span>Dining Plan Upgrade</span><strong id="sumPlanTotal">₹0</strong></div>
+                <div><span>Experiences &amp; Transfers</span><strong id="sumAddonsTotal">₹0</strong></div>
+                <div class="res-discount-line d-none" id="sumDiscountRow"><span>Promo Savings (<b id="sumCodeText"></b>)</span><strong id="sumDiscountTotal">-₹0</strong></div>
+                <div><span>Taxes &amp; Resort Fee (12%)</span><strong id="sumTaxTotal">₹4,440</strong></div>
+                <div class="res-grand-total"><span>Estimated Total</span><strong id="sumGrandTotal">₹41,440</strong></div>
+              </div>
+
+              <div class="res-summary-perks">
+                <p><i class="bi bi-shield-check"></i> Free modifications up to 48h prior to check-in</p>
+                <p><i class="bi bi-award"></i> Direct best-rate guarantee — zero booking fees</p>
+                <p><i class="bi bi-tag"></i> Need a seasonal promo code? <a href="special-offers.html">View Special Offers</a></p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Direct Privileges & Arrival Guide (Dark Wave Band) -->
+    <section class="res-privileges">
+      <div class="res-wave-top" aria-hidden="true">
+        <svg viewBox="0 0 1440 58" preserveAspectRatio="none">
+          <path class="res-fill-paper" d="M0,0 L1440,0 L1440,26 C1120,62 760,-8 410,36 C210,60 80,44 0,24 Z" />
+        </svg>
+      </div>
+
+      <div class="container res-priv-inner">
+        <div class="text-center mb-5 reveal">
+          <div class="eyebrow light-eyebrow justify-content-center"><span></span> SEAMLESS RESERVATION FLOW <span></span></div>
+          <h2 class="section-title text-white">What Happens After You Request</h2>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="res-step-pill reveal">
+              <span>01</span>
+              <h3>Instant Allocation Check</h3>
+              <p>Our property desk verifies exact suite, villa orientation, and transfer windows in under 15 minutes.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="res-step-pill reveal">
+              <span>02</span>
+              <h3>Pre-Arrival Concierge</h3>
+              <p>Receive a personalized link to select pillows, private dining tables, and island excursions before departure.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="res-step-pill reveal">
+              <span>03</span>
+              <h3>Unhurried Sanctuary Arrival</h3>
+              <p>Step off private transfers directly to chilled botanical welcome infusions with seamless digital check-in.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="res-wave-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1440 58" preserveAspectRatio="none">
+          <path class="res-fill-footer" d="M0,26 C320,-8 680,62 1060,22 C1240,4 1360,18 1440,36 L1440,58 L0,58 Z" />
+        </svg>
+      </div>
+    </section>
+  </main>
+
+  <!-- Unified Enlarged Footer -->
+  <div class="res-footer-shell">
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row g-4 g-lg-5 footer-main">
+          <div class="col-lg-3 col-md-12">
+            <a class="navbar-brand brand-lockup footer-brand" href="index.html">
+              <span class="brand-mark-svg" aria-hidden="true">
+                <svg viewBox="0 0 36 36" width="38" height="38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M18 5C14.8 10.2 14.2 16.4 18 22.5C21.8 16.4 21.2 10.2 18 5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+                  <path d="M18 22.5C12.2 21.6 7.8 17.5 6.5 11.8C11.4 12.1 15.6 15.6 18 22.5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+                  <path d="M18 22.5C23.8 21.6 28.2 17.5 29.5 11.8C24.6 12.1 20.4 15.6 18 22.5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+                  <path d="M10 25.5C14.8 27.6 21.2 27.6 26 25.5" stroke="#dfb66f" stroke-width="1.6" stroke-linecap="round" />
+                </svg>
+              </span>
+              <span><strong>StayScape</strong><small>HOTELS · RESORTS · EXPERIENCES</small></span>
+            </a>
+            <p class="footer-about">A thoughtful collection of places to pause, explore and feel at home wherever the journey takes you.</p>
+            <div class="social-links">
+              <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+              <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+              <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+              <a href="#" aria-label="X"><i class="bi bi-twitter-x"></i></a>
+            </div>
+          </div>
+
+          <div class="col-6 col-sm-4 col-lg-2">
+            <h6>Explore</h6>
+            <ul class="footer-link-list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="home2.html">Home 2</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="properties.html">Properties</a></li>
+              <li><a href="rooms.html">Rooms</a></li>
+              <li><a href="facilities.html">Facilities</a></li>
+              <li><a href="service.html">Service</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-sm-8 col-lg-4">
+            <h6>Support &amp; Sub Pages</h6>
+            <ul class="footer-link-list footer-subgrid">
+              <li><a href="special-offers.html">Special Offers</a></li>
+              <li><a href="experiences.html">Experiences</a></li>
+              <li><a href="reservations.html">Reservations</a></li>
+              <li><a href="contact.html#faq">FAQs</a></li>
+              <li><a href="terms.html">Terms &amp; Conditions</a></li>
+              <li><a href="privacy.html">Privacy Policy</a></li>
+              <li><a href="login.html">Guest Login</a></li>
+              <li><a href="register.html">Create Account</a></li>
+            </ul>
+          </div>
+
+          <div class="col-12 col-lg-3">
+            <h6>Get in Touch</h6>
+            <p class="footer-contact"><i class="bi bi-geo-alt"></i> Chennai, India</p>
+            <p class="footer-contact"><i class="bi bi-envelope"></i> hello@stayscape.example</p>
+            <p class="footer-contact"><i class="bi bi-telephone"></i> +91 98765 43210</p>
+            <a href="reservations.html" class="footer-contact-link">Reserve a Sanctuary <i class="bi bi-arrow-up-right"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 StayScape. All rights reserved.</span>
+          <div class="footer-bottom-links">
+            <a href="special-offers.html">Special Offers</a>
+            <a href="reservations.html">Reservations</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms &amp; Conditions</a>
+            <a href="contact.html">Support</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <div class="toast-message" id="toastMessage" role="status"></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/rooms-data.js"></script>
+  <script src="js/reservations.js"></script>
+</body>
+
+</html>

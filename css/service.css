@@ -1,0 +1,1132 @@
+/* StayScape Services Page — Harmonized with Home Concept 01 Styling */
+
+.service-page {
+  background: var(--paper);
+  overflow-x: hidden;
+}
+
+/* Navbar matching Home */
+.service-page .site-nav {
+  padding: 16px 0;
+  background: linear-gradient(180deg, rgba(6, 24, 19, 0.84) 0%, rgba(6, 24, 19, 0.3) 68%, transparent 100%);
+}
+
+.service-page .site-nav.scrolled {
+  background: rgba(12, 39, 32, 0.96);
+  backdrop-filter: blur(14px);
+  padding: 10px 0;
+  box-shadow: 0 10px 28px rgba(5, 20, 16, 0.28);
+}
+
+.service-page .site-nav .navbar-nav {
+  gap: 2px;
+}
+
+.service-page .site-nav .nav-link {
+  padding: 12px 9px !important;
+  white-space: nowrap;
+}
+
+.service-page .brand-mark-svg {
+  width: 34px;
+  height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.service-page .nav-tools .icon-btn {
+  border-color: rgba(255, 255, 255, 0.42);
+  background: rgba(8, 28, 22, 0.36);
+  backdrop-filter: blur(6px);
+}
+
+.service-page .nav-tools .icon-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Hero Section (Elongated Height + Seamless Pavilion Twilight Backdrop) */
+.service-hero {
+  min-height: 760px;
+  height: min(860px, 94vh);
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: #102a22;
+  overflow: hidden;
+  padding-bottom: 74px;
+}
+
+.service-hero-bg {
+  position: absolute;
+  inset: 0;
+  background-color: #102a22;
+  background-image:
+    url("../assets/service-hero-pavilion.jpg"),
+    url("../assets/Luxury Tropical Resort at Sunset.png");
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  animation: serviceHeroZoom 16s ease-in-out infinite alternate;
+}
+
+@keyframes serviceHeroZoom {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.06);
+  }
+}
+
+.service-hero-shade {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(6, 26, 21, 0.88) 0%, rgba(7, 30, 24, 0.68) 40%, rgba(9, 34, 28, 0.22) 76%, rgba(9, 34, 28, 0.1) 100%),
+    linear-gradient(180deg, rgba(5, 22, 18, 0.42) 0%, transparent 28%, transparent 74%, rgba(6, 24, 19, 0.48) 100%);
+}
+
+.service-hero-content {
+  position: relative;
+  z-index: 3;
+  color: #fff;
+  padding-top: 64px;
+}
+
+.svc-eyebrow {
+  font-size: 10px;
+  letter-spacing: 3.2px;
+  font-weight: 700;
+  color: #e9c98d;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.svc-eyebrow span {
+  width: 30px;
+  height: 1px;
+  background: rgba(233, 201, 141, 0.78);
+}
+
+.service-hero h1 {
+  font: 400 clamp(44px, 5.6vw, 76px) / 1.04 var(--serif);
+  letter-spacing: -1.4px;
+  color: #fff;
+  max-width: 720px;
+  margin: 0 0 18px;
+  text-shadow: 0 8px 30px rgba(4, 18, 14, 0.35);
+}
+
+.service-hero-content > p {
+  max-width: 480px;
+  color: rgba(246, 243, 236, 0.92);
+  font-size: 15px;
+  line-height: 1.72;
+  margin-bottom: 28px;
+}
+
+.svc-btn-glass {
+  border: 1px solid rgba(255, 255, 255, 0.62);
+  background: rgba(9, 30, 24, 0.46);
+  backdrop-filter: blur(8px);
+  color: #fff;
+  padding: 12px 22px;
+}
+
+.svc-btn-glass:hover {
+  background: rgba(255, 255, 255, 0.16);
+  color: #fff;
+  border-color: #fff;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .service-hero-content > * {
+    animation: rise 0.8s both;
+  }
+  .service-hero h1 {
+    animation-delay: 0.12s;
+  }
+  .service-hero-content > p {
+    animation-delay: 0.22s;
+  }
+  .service-hero .hero-actions {
+    animation-delay: 0.32s;
+  }
+}
+
+.svc-hero-wave {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  width: 100%;
+  height: 104px;
+  z-index: 2;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.svc-hero-wave svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.svc-wave-fill-paper {
+  fill: var(--paper);
+}
+
+.svc-wave-fill-footer {
+  fill: #0a221a;
+}
+
+.svc-wave-stroke-gold {
+  fill: none;
+  stroke: rgba(223, 182, 111, 0.34);
+  stroke-width: 1.5;
+}
+
+/* Shared Section Styling & Side Palm Watermarks */
+.service-page .organic-section {
+  padding: 76px 0;
+  background: var(--paper);
+  position: relative;
+  overflow: hidden;
+}
+
+.service-page .organic-section > .container {
+  position: relative;
+  z-index: 2;
+}
+
+.service-page .eyebrow {
+  font-size: 10px;
+  letter-spacing: 2.6px;
+  color: #8f6b3e;
+  margin-bottom: 12px;
+}
+
+.service-page .light-eyebrow {
+  color: #e4c180;
+}
+
+.service-page .section-title {
+  font: 400 clamp(30px, 3.4vw, 44px) / 1.12 var(--serif);
+  letter-spacing: -0.6px;
+  color: var(--forest);
+}
+
+.service-page .section-copy {
+  font-size: 13.5px;
+  line-height: 1.8;
+  color: #62685e;
+}
+
+.svc-palm {
+  position: absolute;
+  pointer-events: none;
+  width: 240px;
+  height: auto;
+  color: #5b6d5e;
+  opacity: 0.12;
+  z-index: 0;
+}
+
+.svc-palm-right {
+  right: -46px;
+  top: 26px;
+}
+
+.svc-palm-left {
+  left: -46px;
+  top: 30px;
+  transform: scaleX(-1);
+}
+
+/* Intro Section */
+.service-intro {
+  padding-top: 62px !important;
+}
+
+.service-intro-visual {
+  position: relative;
+  padding: 0 18px 24px 0;
+}
+
+.service-arch-frame {
+  height: 410px;
+  border-radius: 210px 210px 180px 180px / 150px 150px 140px 140px;
+  overflow: hidden;
+  box-shadow: 0 22px 46px rgba(18, 46, 36, 0.14);
+  background: #e9dfd0;
+}
+
+.service-arch-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.service-intro-visual:hover img {
+  transform: scale(1.04);
+}
+
+.intro-image-label {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  background: #102e24;
+  border: 1px solid rgba(223, 182, 111, 0.35);
+  color: #fff;
+  padding: 18px 24px;
+  border-radius: 16px;
+  box-shadow: 0 14px 32px rgba(10, 26, 20, 0.22);
+}
+
+.intro-image-label span {
+  display: block;
+  color: var(--gold);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+  margin-bottom: 4px;
+}
+
+.intro-image-label strong {
+  font: 500 20px var(--serif);
+}
+
+.intro-stat-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  margin-top: 26px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(28, 48, 39, 0.12);
+}
+
+.intro-stat-row strong {
+  display: block;
+  font: 500 24px var(--serif);
+  color: var(--forest);
+}
+
+.intro-stat-row span {
+  font-size: 12px;
+  color: #62685e;
+}
+
+/* NEW SECTION 1: Quick Service Directory Tiles */
+.service-categories {
+  padding-top: 20px !important;
+}
+
+.services-heading-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 30px;
+  margin-bottom: 36px;
+}
+
+.services-heading-row .section-copy {
+  max-width: 400px;
+}
+
+.service-tile-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 14px;
+}
+
+.svc-tile {
+  background: #f2e7d4;
+  border: 1px solid rgba(206, 184, 146, 0.5);
+  border-radius: 16px;
+  padding: 24px 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--forest);
+  transition: transform 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+}
+
+.svc-tile i {
+  font-size: 26px;
+  color: #8f6b3e;
+}
+
+.svc-tile:hover {
+  background: #e9d7b8;
+  transform: translateY(-4px);
+  box-shadow: 0 14px 26px rgba(18, 46, 36, 0.1);
+}
+
+/* Signature Services Cards */
+.signature-services {
+  padding-top: 24px !important;
+}
+
+.signature-service-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #f5ecdc;
+  border: 1px solid rgba(211, 189, 150, 0.55);
+  border-radius: 22px;
+  overflow: hidden;
+  margin-bottom: 34px;
+  box-shadow: 0 18px 38px rgba(18, 46, 36, 0.08);
+}
+
+.signature-service-card:last-child {
+  margin-bottom: 0;
+}
+
+.signature-service-card.reverse .signature-service-image {
+  order: 2;
+}
+
+.signature-service-image {
+  position: relative;
+  min-height: 360px;
+  overflow: hidden;
+  background: #102e24;
+}
+
+.signature-service-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.65s ease;
+}
+
+.signature-service-card:hover .signature-service-image img {
+  transform: scale(1.05);
+}
+
+.image-number {
+  position: absolute;
+  left: 20px;
+  top: 20px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--gold);
+  color: #1c261e;
+  font: 600 15px var(--serif);
+  display: grid;
+  place-items: center;
+}
+
+.signature-service-content {
+  padding: 40px 44px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.signature-service-content h3 {
+  font: 500 30px / 1.18 var(--serif);
+  color: var(--forest);
+  margin: 0 0 14px;
+}
+
+.signature-service-content p {
+  font-size: 13.5px;
+  line-height: 1.75;
+  color: #5f655c;
+  margin: 0 0 18px;
+}
+
+.signature-service-content ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.signature-service-content li {
+  font-size: 13px;
+  color: var(--forest);
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.signature-service-content li i {
+  color: #8f6b3e;
+  font-size: 15px;
+}
+
+/* Deep Forest Bands with Organic Waves */
+.dining-feature,
+.service-journey,
+.service-cta {
+  position: relative;
+  background: #102e24;
+  color: #fff;
+  overflow: hidden;
+}
+
+.svc-wave-top,
+.svc-wave-bottom {
+  line-height: 0;
+  width: 100%;
+  pointer-events: none;
+  position: relative;
+  z-index: 3;
+}
+
+.svc-wave-top svg,
+.svc-wave-bottom svg {
+  width: 100%;
+  height: 54px;
+  display: block;
+}
+
+.dining-feature-image {
+  position: absolute;
+  inset: 0;
+  background-image:
+    url("https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?auto=format&fit=crop&w=1800&q=85"),
+    url("../assets/Luxury Tropical Resort at Sunset.png");
+  background-position: center center;
+  background-size: cover;
+}
+
+.dining-feature-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(8, 30, 23, 0.92) 0%, rgba(8, 30, 23, 0.62) 55%, rgba(8, 30, 23, 0.25) 100%);
+}
+
+.dining-feature-content {
+  position: relative;
+  z-index: 2;
+  padding: 68px 15px 76px;
+}
+
+.dining-feature-content h2 {
+  font: 400 clamp(34px, 4.5vw, 54px) / 1.1 var(--serif);
+  color: #fff;
+  margin-bottom: 16px;
+}
+
+.dining-feature-content p {
+  max-width: 440px;
+  font-size: 14px;
+  line-height: 1.8;
+  color: rgba(240, 238, 232, 0.86);
+  margin-bottom: 26px;
+}
+
+/* Experience Cards (Clickable -> Service Detail Page) */
+.experience-heading {
+  max-width: 580px;
+  margin: 0 auto 40px;
+}
+
+.experience-card {
+  display: flex;
+  flex-direction: column;
+  background: #f5ecdc;
+  border: 1px solid rgba(211, 189, 150, 0.55);
+  border-radius: 18px;
+  overflow: hidden;
+  height: 100%;
+  box-shadow: 0 14px 30px rgba(18, 46, 36, 0.08);
+  transition: transform 0.28s ease, box-shadow 0.28s ease;
+}
+
+.experience-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 22px 42px rgba(18, 46, 36, 0.14);
+}
+
+.experience-card-image {
+  height: 230px;
+  overflow: hidden;
+  background: #102e24;
+}
+
+.experience-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.experience-card:hover .experience-card-image img {
+  transform: scale(1.06);
+}
+
+.experience-card-info {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.experience-card-info span {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: #8f6b3e;
+  margin-bottom: 8px;
+}
+
+.experience-card-info h3 {
+  font: 500 22px var(--serif);
+  color: var(--forest);
+  margin: 0 0 8px;
+}
+
+.experience-card-info p {
+  font-size: 13px;
+  line-height: 1.65;
+  color: #62685e;
+  margin: 0 0 16px;
+  flex: 1;
+}
+
+.exp-explore-link {
+  font-style: normal;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--forest);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.experience-card:hover .exp-explore-link {
+  color: #8f6b3e;
+}
+
+/* NEW SECTION 2: Signature Service Packages */
+.service-packages {
+  padding-top: 16px !important;
+}
+
+.svc-pkg-card {
+  background: #f5ecdc;
+  border: 1px solid rgba(211, 189, 150, 0.55);
+  border-radius: 18px;
+  padding: 28px 26px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.svc-pkg-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 34px rgba(18, 46, 36, 0.1);
+}
+
+.svc-pkg-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.svc-pkg-badge {
+  background: var(--gold);
+  color: #1c261e;
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  padding: 6px 12px;
+  border-radius: 30px;
+}
+
+.svc-pkg-top strong {
+  font: 600 20px var(--serif);
+  color: var(--forest);
+}
+
+.svc-pkg-card h3 {
+  font: 500 22px / 1.25 var(--serif);
+  color: var(--forest);
+  margin: 0 0 10px;
+}
+
+.svc-pkg-card p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: #62685e;
+  margin: 0 0 20px;
+  flex: 1;
+}
+
+.svc-pkg-card a {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--forest);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.svc-pkg-card a:hover {
+  color: #8f6b3e;
+}
+
+/* Service Journey */
+.svc-journey-inner {
+  padding: 54px 15px 64px;
+}
+
+.journey-heading {
+  max-width: 600px;
+  margin: 0 auto 44px;
+}
+
+.journey-heading p {
+  color: rgba(235, 232, 224, 0.8);
+  font-size: 14px;
+  margin-top: 12px;
+}
+
+.journey-timeline {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.journey-step {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(223, 182, 111, 0.28);
+  border-radius: 18px;
+  padding: 28px 24px;
+}
+
+.journey-number {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--gold);
+  color: #1c261e;
+  font: 600 14px var(--serif);
+  display: grid;
+  place-items: center;
+  margin-bottom: 18px;
+}
+
+.journey-step h3 {
+  font: 500 21px var(--serif);
+  color: #fff;
+  margin: 0 0 8px;
+}
+
+.journey-step p {
+  font-size: 13px;
+  line-height: 1.65;
+  color: rgba(235, 232, 224, 0.8);
+  margin: 0;
+}
+
+/* NEW SECTION 3: Concierge FAQ */
+.svc-accordion .accordion-item {
+  background: #f5ecdc;
+  border: 1px solid rgba(211, 189, 150, 0.52);
+  border-radius: 14px !important;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.svc-accordion .accordion-button {
+  background: #f5ecdc;
+  color: var(--forest);
+  font: 500 17px var(--serif);
+  box-shadow: none;
+  padding: 18px 22px;
+}
+
+.svc-accordion .accordion-button:not(.collapsed) {
+  background: #efe1c8;
+  color: var(--forest);
+}
+
+.svc-accordion .accordion-body {
+  background: #fffcf6;
+  font-size: 13.5px;
+  line-height: 1.75;
+  color: #5f655c;
+  padding: 18px 22px;
+}
+
+/* CTA */
+.svc-cta-inner {
+  padding: 66px 15px 76px;
+  position: relative;
+  z-index: 2;
+}
+
+.service-cta h2 {
+  font: 400 clamp(34px, 4.6vw, 54px) / 1.12 var(--serif);
+  color: #fff;
+  margin: 14px 0 16px;
+}
+
+.service-cta p {
+  max-width: 470px;
+  margin: 0 auto 26px;
+  font-size: 14px;
+  color: rgba(240, 238, 232, 0.84);
+}
+
+/* Footer matching Home */
+.svc-footer-shell {
+  background: #0a221a;
+  color: #fff;
+}
+
+.service-page .site-footer {
+  background: #0a221a;
+  padding: 54px 0 32px;
+}
+
+.service-page .footer-brand strong {
+  font-size: 30px;
+}
+
+.service-page .footer-brand small {
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+
+.service-page .footer-about {
+  max-width: 340px;
+  font-size: 14px;
+  line-height: 1.8;
+  color: rgba(214, 224, 217, 0.84);
+  margin: 18px 0 24px;
+}
+
+.service-page .site-footer .social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.service-page .site-footer .social-links a {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(223, 182, 111, 0.25);
+  color: #f3ece0;
+  display: grid;
+  place-items: center;
+  font-size: 16px;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.service-page .site-footer .social-links a:hover {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--forest);
+  transform: translateY(-2px);
+}
+
+.service-page .site-footer h6 {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: #e6c58a;
+  margin: 6px 0 20px;
+}
+
+.svc-footer-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.svc-footer-list a {
+  font-size: 14.5px;
+  color: rgba(226, 234, 228, 0.88);
+  transition: color 0.2s ease, transform 0.2s ease;
+  display: inline-block;
+}
+
+.svc-footer-list a:hover {
+  color: var(--gold);
+  transform: translateX(3px);
+}
+
+.service-page .footer-contact {
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: rgba(226, 234, 228, 0.88);
+  margin-bottom: 14px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.service-page .footer-contact i {
+  color: var(--gold);
+  font-size: 16px;
+  margin-right: 0;
+  margin-top: 2px;
+}
+
+.service-page .footer-contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--gold);
+  margin-top: 6px;
+}
+
+.service-page .footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  margin-top: 46px;
+  padding-top: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 13px;
+  color: rgba(196, 210, 201, 0.82);
+}
+
+.svc-footer-bottom-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+/* Reveal Animation */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.75s ease, transform 0.75s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Dark Mode */
+body.dark-mode.service-page {
+  --paper: #16241e;
+  --ink: #f2ebdf;
+  background: #16241e;
+}
+
+body.dark-mode.service-page .svc-wave-fill-paper {
+  fill: #16241e;
+}
+
+body.dark-mode.service-page .svc-palm {
+  color: #c8d6be;
+  opacity: 0.08;
+}
+
+body.dark-mode.service-page .eyebrow {
+  color: #e4c180;
+}
+
+body.dark-mode.service-page .section-title,
+body.dark-mode.service-page .intro-stat-row strong,
+body.dark-mode.service-page .signature-service-content h3,
+body.dark-mode.service-page .signature-service-content li,
+body.dark-mode.service-page .experience-card-info h3,
+body.dark-mode.service-page .exp-explore-link,
+body.dark-mode.service-page .svc-pkg-top strong,
+body.dark-mode.service-page .svc-pkg-card h3,
+body.dark-mode.service-page .svc-pkg-card a,
+body.dark-mode.service-page .svc-accordion .accordion-button {
+  color: #f4ecde;
+}
+
+body.dark-mode.service-page .section-copy,
+body.dark-mode.service-page .intro-stat-row span,
+body.dark-mode.service-page .signature-service-content p,
+body.dark-mode.service-page .experience-card-info p,
+body.dark-mode.service-page .svc-pkg-card p,
+body.dark-mode.service-page .svc-accordion .accordion-body {
+  color: #c2c6b9;
+}
+
+body.dark-mode.service-page .svc-tile,
+body.dark-mode.service-page .signature-service-card,
+body.dark-mode.service-page .experience-card,
+body.dark-mode.service-page .svc-pkg-card,
+body.dark-mode.service-page .svc-accordion .accordion-item,
+body.dark-mode.service-page .svc-accordion .accordion-button {
+  background: #1e3129;
+  border-color: rgba(223, 182, 111, 0.28);
+  color: #f4ecde;
+}
+
+body.dark-mode.service-page .svc-tile i,
+body.dark-mode.service-page .signature-service-content li i {
+  color: var(--gold);
+}
+
+body.dark-mode.service-page .svc-accordion .accordion-body {
+  background: #182821;
+}
+
+/* RTL Support */
+html[dir="rtl"] .service-page .service-hero-overlay,
+html[dir="rtl"] .service-page .service-hero-shade {
+  background:
+    linear-gradient(270deg, rgba(6, 26, 21, 0.88) 0%, rgba(7, 30, 24, 0.68) 40%, rgba(9, 34, 28, 0.22) 76%, rgba(9, 34, 28, 0.1) 100%),
+    linear-gradient(180deg, rgba(5, 22, 18, 0.42) 0%, transparent 28%, transparent 74%, rgba(6, 24, 19, 0.48) 100%);
+}
+
+html[dir="rtl"] .svc-footer-list a:hover {
+  transform: translateX(-3px);
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1199px) {
+  .service-page .site-nav,
+  .service-page .site-nav.scrolled {
+    background: rgba(11, 37, 29, 0.98) !important;
+    backdrop-filter: blur(14px);
+    box-shadow: 0 10px 26px rgba(4, 18, 14, 0.3);
+  }
+
+  .service-page .site-nav .nav-link {
+    padding: 10px 4px !important;
+  }
+
+  .service-tile-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .journey-timeline {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 991px) {
+  .service-hero {
+    min-height: 680px;
+    height: auto;
+    padding: 136px 0 120px;
+  }
+
+  .service-page .organic-section {
+    padding: 64px 0;
+  }
+
+  .services-heading-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .signature-service-card {
+    grid-template-columns: 1fr;
+  }
+
+  .signature-service-card.reverse .signature-service-image {
+    order: 0;
+  }
+
+  .signature-service-image {
+    min-height: 280px;
+  }
+
+  .signature-service-content {
+    padding: 32px 26px;
+  }
+}
+
+@media (max-width: 767px) {
+  .service-hero {
+    min-height: 580px;
+    padding: 115px 0 95px;
+    background-position: 62% center;
+  }
+
+  .svc-hero-wave {
+    height: 64px;
+  }
+
+  .service-arch-frame {
+    height: 310px;
+  }
+
+  .service-tile-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .journey-timeline {
+    grid-template-columns: 1fr;
+  }
+
+  .service-page .site-footer {
+    padding: 42px 0 26px;
+  }
+
+  .service-page .footer-brand strong {
+    font-size: 26px;
+  }
+
+  .service-page .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .service-page *,
+  .service-page *::before,
+  .service-page *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Solid Mobile & Tablet Navbar Override */
+@media (max-width: 1199px) {
+  .site-nav,
+  body .site-nav,
+  .site-nav.scrolled,
+  body .site-nav.scrolled {
+    background: rgba(11, 37, 29, 0.98) !important;
+    backdrop-filter: blur(14px);
+    box-shadow: 0 10px 26px rgba(4, 18, 14, 0.3);
+  }
+  .site-nav .navbar-collapse {
+    background: #0b261d !important;
+    border: 1px solid rgba(223, 182, 111, 0.24);
+    border-radius: 16px;
+    margin-top: 12px;
+    padding: 14px 18px 18px;
+    box-shadow: 0 18px 38px rgba(4, 18, 14, 0.42);
+  }
+}

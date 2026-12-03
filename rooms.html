@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rooms &amp; Suites | StayScape</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <meta name="description" content="Explore StayScape room categories, in-room amenities, sunset pool villas, and transparent nightly pricing.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <link href="css/rooms.css" rel="stylesheet">
+</head>
+<body class="rooms-page">
+  <!-- Navbar (Matching Home) -->
+  <nav class="navbar navbar-expand-xl navbar-dark site-nav fixed-top">
+    <div class="container-fluid px-lg-5">
+      <a class="navbar-brand brand-lockup" href="index.html">
+        <span class="brand-mark-svg" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="32" height="32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 5C14.8 10.2 14.2 16.4 18 22.5C21.8 16.4 21.2 10.2 18 5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+            <path d="M18 22.5C12.2 21.6 7.8 17.5 6.5 11.8C11.4 12.1 15.6 15.6 18 22.5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+            <path d="M18 22.5C23.8 21.6 28.2 17.5 29.5 11.8C24.6 12.1 20.4 15.6 18 22.5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+            <path d="M10 25.5C14.8 27.6 21.2 27.6 26 25.5" stroke="#dfb66f" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span><strong>StayScape</strong><small>HOTELS · RESORTS · EXPERIENCES</small></span>
+      </a>
+
+      <div class="nav-tools order-xl-3">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme"><i class="bi bi-sun-fill"></i></button>
+        <button class="icon-btn" id="directionToggle" aria-label="Toggle text direction">LTR</button>
+        <div class="dropdown">
+          <button class="icon-btn" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Profile">
+            <i class="bi bi-person"></i><i class="bi bi-chevron-down tiny-chevron"></i>
+          </button>
+          <ul class="dropdown-menu dropdown-menu-end profile-menu">
+            <li><a class="dropdown-item" href="login.html"><i class="bi bi-box-arrow-in-right me-2"></i>Login</a></li>
+            <li><a class="dropdown-item" href="register.html"><i class="bi bi-person-plus me-2"></i>Register</a></li>
+          </ul>
+        </div>
+        <a href="reservations.html" class="btn btn-gold nav-cta d-none d-sm-inline-flex align-items-center gap-2">Discover Stays <i class="bi bi-arrow-right"></i></a>
+      </div>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse order-xl-2" id="mainNav">
+        <ul class="navbar-nav mx-auto align-items-xl-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="home2.html">Home 2</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="properties.html">Properties</a></li>
+          <li class="nav-item"><a class="nav-link active" href="rooms.html">Rooms</a></li>
+          <li class="nav-item"><a class="nav-link" href="facilities.html">Facilities</a></li>
+          <li class="nav-item"><a class="nav-link" href="service.html">Service</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="rooms-hero">
+    <div class="rooms-hero-bg"></div>
+    <div class="rooms-hero-shade"></div>
+
+    <div class="container rooms-hero-content">
+      <div class="rm-eyebrow"><span></span> ROOMS · SUITES · VILLAS <span></span></div>
+      <h1>Spaces Crafted for<br>Calm and Comfort</h1>
+      <p>Explore thoughtfully appointed deluxe rooms, oceanfront suites, and private pool villas with transparent nightly rates.</p>
+      <div class="d-flex flex-wrap align-items-center gap-3 hero-actions">
+        <a href="#rooms-grid" class="btn btn-gold d-inline-flex align-items-center gap-2">Explore Rooms &amp; Rates <i class="bi bi-arrow-right"></i></a>
+        <a href="#rate-plans" class="btn rm-btn-glass d-inline-flex align-items-center gap-2"><i class="bi bi-tag"></i> View Rate Plans</a>
+      </div>
+    </div>
+
+    <div class="rm-hero-wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 116" preserveAspectRatio="none">
+        <path class="rm-wave-stroke-gold" d="M0,46 C290,104 600,6 950,36 C1180,55 1330,100 1440,66" />
+        <path class="rm-wave-fill-paper" d="M0,54 C290,112 600,14 950,44 C1180,63 1330,106 1440,72 L1440,116 L0,116 Z" />
+      </svg>
+    </div>
+
+    <!-- Floating Room Finder Bar -->
+    <div class="container rm-search-wrap">
+      <form class="rm-search-bar row g-0 align-items-center" id="roomSearchForm">
+        <label class="rm-field col-md">
+          <i class="bi bi-door-open"></i>
+          <span>
+            <small>Room Category</small>
+            <select id="roomCategorySelect" aria-label="Room Category">
+              <option value="all">All Categories</option>
+              <option value="deluxe">Deluxe Rooms</option>
+              <option value="suite">Oceanfront &amp; Hill Suites</option>
+              <option value="villa">Private Pool Villas</option>
+              <option value="residence">Family Residences</option>
+            </select>
+          </span>
+        </label>
+        <label class="rm-field col-md">
+          <i class="bi bi-people"></i>
+          <span>
+            <small>Guests</small>
+            <select id="roomGuestsSelect" aria-label="Guests">
+              <option value="">Any Capacity</option>
+              <option value="2">2+ Guests</option>
+              <option value="3">3+ Guests</option>
+              <option value="4">4 Guests</option>
+            </select>
+          </span>
+        </label>
+        <label class="rm-field col-md">
+          <i class="bi bi-calendar3"></i>
+          <span><small>Check In</small><input type="text" placeholder="Select Date" onfocus="this.type='date'" onblur="if(!this.value)this.type='text'" aria-label="Check In"></span>
+        </label>
+        <div class="rm-submit-wrap col-md-auto">
+          <button type="submit" class="btn btn-forest w-100">Find Rooms <i class="bi bi-arrow-right"></i></button>
+        </div>
+      </form>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECTION 1: Room Categories Overview -->
+    <section class="rm-categories organic-section">
+      <svg class="rm-palm rm-palm-right" viewBox="0 0 220 260" fill="currentColor" aria-hidden="true">
+        <path d="M210,15 C155,45 125,85 110,145 C140,115 170,95 215,82 C175,112 142,140 124,185 C155,165 186,154 218,150 C178,175 148,198 132,245 C118,200 105,165 125,115 C88,128 52,155 24,195 C46,145 84,112 130,95 C88,92 48,104 12,128 C48,88 94,72 145,74 C112,52 72,42 30,48 C78,28 132,30 175,54 C162,34 150,18 135,5 C165,12 190,15 210,15 Z" />
+      </svg>
+
+      <div class="container">
+        <div class="rm-heading-row reveal">
+          <div>
+            <div class="eyebrow"><span></span> ACCOMMODATION TIERS</div>
+            <h2 class="section-title">Choose Your Room Category</h2>
+          </div>
+          <p class="section-copy">Select a room tier below to filter by architectural layout, capacity, and nightly starting rate.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3 reveal">
+            <a href="#rooms-grid" class="rm-cat-card rm-cat-jump" data-filter="deluxe">
+              <div class="rm-cat-icon"><i class="bi bi-door-closed"></i></div>
+              <h3>Deluxe Rooms</h3>
+              <p>Sunlit heritage and city retreats from ₹9,800 / night.</p>
+              <span>Filter Deluxe <i class="bi bi-arrow-right"></i></span>
+            </a>
+          </div>
+          <div class="col-md-6 col-lg-3 reveal">
+            <a href="#rooms-grid" class="rm-cat-card rm-cat-jump" data-filter="suite">
+              <div class="rm-cat-icon"><i class="bi bi-water"></i></div>
+              <h3>Oceanfront Suites</h3>
+              <p>Lagoon terraces and caldera plunge decks from ₹8,900 / night.</p>
+              <span>Filter Suites <i class="bi bi-arrow-right"></i></span>
+            </a>
+          </div>
+          <div class="col-md-6 col-lg-3 reveal">
+            <a href="#rooms-grid" class="rm-cat-card rm-cat-jump" data-filter="villa">
+              <div class="rm-cat-icon"><i class="bi bi-sun"></i></div>
+              <h3>Private Pool Villas</h3>
+              <p>Heated private infinity pools and butler care from ₹21,000 / night.</p>
+              <span>Filter Villas <i class="bi bi-arrow-right"></i></span>
+            </a>
+          </div>
+          <div class="col-md-6 col-lg-3 reveal">
+            <a href="#rooms-grid" class="rm-cat-card rm-cat-jump" data-filter="residence">
+              <div class="rm-cat-icon"><i class="bi bi-house-heart"></i></div>
+              <h3>Family Residences</h3>
+              <p>Multi-bedroom lofts with chef kitchens from ₹11,200 / night.</p>
+              <span>Filter Residences <i class="bi bi-arrow-right"></i></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: Curated Rooms & Suites Collection (All Link to Room Detail Page) -->
+    <section class="rm-collection organic-section" id="rooms-grid">
+      <svg class="rm-palm rm-palm-left" viewBox="0 0 220 260" fill="currentColor" aria-hidden="true">
+        <path d="M210,15 C155,45 125,85 110,145 C140,115 170,95 215,82 C175,112 142,140 124,185 C155,165 186,154 218,150 C178,175 148,198 132,245 C118,200 105,165 125,115 C88,128 52,155 24,195 C46,145 84,112 130,95 C88,92 48,104 12,128 C48,88 94,72 145,74 C112,52 72,42 30,48 C78,28 132,30 175,54 C162,34 150,18 135,5 C165,12 190,15 210,15 Z" />
+      </svg>
+
+      <div class="container">
+        <div class="rm-filter-bar">
+          <div class="rm-filters" role="group" aria-label="Filter rooms">
+            <button type="button" class="room-filter-btn active" data-filter="all">All Rooms</button>
+            <button type="button" class="room-filter-btn" data-filter="deluxe">Deluxe Rooms</button>
+            <button type="button" class="room-filter-btn" data-filter="suite">Suites</button>
+            <button type="button" class="room-filter-btn" data-filter="villa">Pool Villas</button>
+            <button type="button" class="room-filter-btn" data-filter="residence">Residences</button>
+          </div>
+          <div class="rm-count"><span id="roomCount">09</span> SANCTUARIES AVAILABLE</div>
+        </div>
+
+        <div class="row g-4">
+          <!-- Room 1 -->
+          <div class="col-lg-4 col-md-6 room-item" data-category="suite" data-guests="2">
+            <article class="room-card reveal">
+              <div class="room-img">
+                <a href="room-details.html?id=ocean-horizon-suite" class="d-block h-100">
+                  <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1000&q=85" alt="Ocean Horizon Suite" loading="lazy" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+                </a>
+                <span class="room-badge">SIGNATURE SUITE</span>
+                <button type="button" class="room-fav-btn" aria-label="Save Ocean Horizon Suite"><i class="bi bi-heart"></i></button>
+              </div>
+              <div class="room-body">
+                <div class="room-meta"><span>OCEANFRONT SUITE</span><span>115 m² · 2 Adults</span></div>
+                <h3><a href="room-details.html?id=ocean-horizon-suite">Ocean Horizon Suite</a></h3>
+                <p>Sunlit teak suite opening directly onto a private sun terrace above turquoise lagoon waters.</p>
+                <div class="room-tags"><span>Sun Deck</span><span>Lagoon Access</span><span>Soaking Tub</span></div>
+                <div class="room-foot">
+                  <div><small>PER NIGHT</small><strong>₹14,500</strong></div>
+                  <a href="room-details.html?id=ocean-horizon-suite" class="room-arrow" aria-label="View Ocean Horizon Suite details"><i class="bi bi-arrow-up-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Room 2 -->
+          <div class="col-lg-4 col-md-6 room-item" data-category="deluxe" data-guests="2">
+            <article class="room-card reveal">
+              <div class="room-img">
+                <a href="room-details.html?id=courtyard-heritage-room" class="d-block h-100">
+                  <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1000&q=85" alt="Courtyard Heritage Deluxe" loading="lazy" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+                </a>
+                <span class="room-badge">GUEST FAVOURITE</span>
+                <button type="button" class="room-fav-btn" aria-label="Save Courtyard Heritage Deluxe"><i class="bi bi-heart"></i></button>
+              </div>
+              <div class="room-body">
+                <div class="room-meta"><span>DELUXE ROOM</span><span>64 m² · 2 Adults</span></div>
+                <h3><a href="room-details.html?id=courtyard-heritage-room">Courtyard Heritage Deluxe</a></h3>
+                <p>Carved sandstone arches framing a serene balcony above fragrant lotus water courts.</p>
+                <div class="room-tags"><span>Balcony</span><span>Rain Shower</span><span>Pillow Menu</span></div>
+                <div class="room-foot">
+                  <div><small>PER NIGHT</small><strong>₹9,800</strong></div>
+                  <a href="room-details.html?id=courtyard-heritage-room" class="room-arrow" aria-label="View Courtyard Heritage Deluxe details"><i class="bi bi-arrow-up-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Room 3 -->
+          <div class="col-lg-4 col-md-6 room-item" data-category="villa" data-guests="3">
+            <article class="room-card reveal">
+              <div class="room-img">
+                <a href="room-details.html?id=canopy-pool-villa" class="d-block h-100">
+                  <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1000&q=85" alt="Canopy Private Pool Villa" loading="lazy" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+                </a>
+                <span class="room-badge">PRIVATE POOL</span>
+                <button type="button" class="room-fav-btn" aria-label="Save Canopy Private Pool Villa"><i class="bi bi-heart"></i></button>
+              </div>
+              <div class="room-body">
+                <div class="room-meta"><span>PRIVATE POOL VILLA</span><span>165 m² · 3 Guests</span></div>
+                <h3><a href="room-details.html?id=canopy-pool-villa">Canopy Private Pool Villa</a></h3>
+                <p>Heated private infinity plunge pool suspended above emerald tropical river canopies.</p>
+                <div class="room-tags"><span>Heated Pool</span><span>Garden Bath</span><span>Butler</span></div>
+                <div class="room-foot">
+                  <div><small>PER NIGHT</small><strong>₹21,000</strong></div>
+                  <a href="room-details.html?id=canopy-pool-villa" class="room-arrow" aria-label="View Canopy Private Pool Villa details"><i class="bi bi-arrow-up-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Room 4 -->
+          <div class="col-lg-4 col-md-6 room-item" data-category="deluxe" data-guests="2">
+            <article class="room-card reveal">
+              <div class="room-img">
+                <a href="room-details.html?id=skyline-atelier-king" class="d-block h-100">
+                  <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85" alt="Skyline Atelier King Room" loading="lazy" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+                </a>
+                <span class="room-badge">CITY SANCTUARY</span>
+                <button type="button" class="room-fav-btn" aria-label="Save Skyline Atelier King Room"><i class="bi bi-heart"></i></button>
+              </div>
+              <div class="room-body">
+                <div class="room-meta"><span>DELUXE ROOM</span><span>58 m² · 2 Adults</span></div>
+                <h3><a href="room-details.html?id=skyline-atelier-king">Skyline Atelier King Room</a></h3>
+                <p>Floor-to-ceiling architectural glass paired with travertine stone and bespoke acoustic calm.</p>
+                <div class="room-tags"><span>City View</span><span>Marble Bath</span><span>Work Lounge</span></div>
+                <div class="room-foot">
+                  <div><small>PER NIGHT</small><strong>₹12,400</strong></div>
+                  <a href="room-details.html?id=skyline-atelier-king" class="room-arrow" aria-label="View Skyline Atelier King Room details"><i class="bi bi-arrow-up-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Room 5 -->
+          <div class="col-lg-4 col-md-6 room-item" data-category="residence" data-guests="4">
+            <article class="room-card reveal">
+              <div class="room-img">
+                <a href="room-details.html?id=garden-conservatory-loft" class="d-block h-100">
+                  <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85" alt="Garden Conservatory Loft" loading="lazy" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+                </a>
+                <span class="room-badge">EXTENDED STAY</span>
+                <button type="button" class="room-fav-btn" aria-label="Save Garden Conservatory Loft"><i class="bi bi-heart"></i></button>
+              </div>
+              <div class="room-body">
+                <div class="room-meta"><span>FAMILY RESIDENCE</span><span>132 m² · 4 Guests</span></div>
+                <h3><a href="room-details.html?id=garden-conservatory-loft">Garden Conservatory Loft</a></h3>
+                <p>Two-bedroom residential loft with chef kitchen, dining conservatory, and leafy terrace.</p>
+                <div class="room-tags"><span>Full Kitchen</span><span>2 Bedrooms</span><span>Terrace</span></div>
+                <div class="room-foot">
+                  <div><small>PER NIGHT</small><strong>₹11,200</strong></div>
+                  <a href="room-details.html?id=garden-conservatory-loft" class="room-arrow" aria-label="View Garden Conservatory Loft details"><i class="bi bi-arrow-up-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Room 6 -->
+          <div class="col-lg-4 col-md-6 room-item" data-category="suite" data-guests="3">
+            <article class="room-card reveal">
+              <div class="room-img">
+                <a href="room-details.html?id=mist-peak-timber-chalet" class="d-block h-100">
+                  <img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?auto=format&fit=crop&w=1000&q=85" alt="Mist Peak Timber Chalet" loading="lazy" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+                </a>
+                <span class="room-badge">MOUNTAIN RETREAT</span>
+                <button type="button" class="room-fav-btn" aria-label="Save Mist Peak Timber Chalet"><i class="bi bi-heart"></i></button>
+              </div>
+              <div class="room-body">
+                <div class="room-meta"><span>HILL SUITE</span><span>92 m² · 3 Guests</span></div>
+                <h3><a href="room-details.html?id=mist-peak-timber-chalet">Mist Peak Timber Chalet</a></h3>
+                <p>Handcrafted rosewood chalet featuring an outdoor veranda and wood-burning hearth.</p>
+                <div class="room-tags"><span>Fireplace</span><span>Veranda</span><span>Coffee Bar</span></div>
+                <div class="room-foot">
+                  <div><small>PER NIGHT</small><strong>₹8,900</strong></div>
+                  <a href="room-details.html?id=mist-peak-timber-chalet" class="room-arrow" aria-label="View Mist Peak Timber Chalet details"><i class="bi bi-arrow-up-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Room 7 -->
+          <div class="col-lg-4 col-md-6 room-item" data-category="suite" data-guests="2">
+            <article class="room-card reveal">
+              <div class="room-img">
+                <a href="room-details.html?id=caldera-plunge-suite" class="d-block h-100">
+                  <img src="https://images.unsplash.com/photo-1533104816931-20fa691ff6ca?auto=format&fit=crop&w=1000&q=85" alt="Caldera Plunge Pool Suite" loading="lazy" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+                </a>
+                <span class="room-badge">AEGEAN ICON</span>
+                <button type="button" class="room-fav-btn" aria-label="Save Caldera Plunge Pool Suite"><i class="bi bi-heart"></i></button>
+              </div>
+              <div class="room-body">
+                <div class="room-meta"><span>COASTAL SUITE</span><span>105 m² · 2 Adults</span></div>
+                <h3><a href="room-details.html?id=caldera-plunge-suite">Caldera Plunge Pool Suite</a></h3>
+                <p>Whitewashed vaulted cave suite opening onto a cliffside heated sunset plunge pool.</p>
+                <div class="room-tags"><span>Plunge Pool</span><span>Caldera</span><span>Terrace</span></div>
+                <div class="room-foot">
+                  <div><small>PER NIGHT</small><strong>₹24,500</strong></div>
+                  <a href="room-details.html?id=caldera-plunge-suite" class="room-arrow" aria-label="View Caldera Plunge Pool Suite details"><i class="bi bi-arrow-up-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Room 8 -->
+          <div class="col-lg-4 col-md-6 room-item" data-category="residence" data-guests="3">
+            <article class="room-card reveal">
+              <div class="room-img">
+                <a href="room-details.html?id=hinoki-cedar-suite" class="d-block h-100">
+                  <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85" alt="Hinoki Cedar Garden Suite" loading="lazy" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+                </a>
+                <span class="room-badge">DESIGN ESCAPE</span>
+                <button type="button" class="room-fav-btn" aria-label="Save Hinoki Cedar Garden Suite"><i class="bi bi-heart"></i></button>
+              </div>
+              <div class="room-body">
+                <div class="room-meta"><span>CULTURAL RESIDENCE</span><span>88 m² · 3 Guests</span></div>
+                <h3><a href="room-details.html?id=hinoki-cedar-suite">Hinoki Cedar Garden Suite</a></h3>
+                <p>Fragrant Japanese cypress soaking bath overlooking a tranquil walled maple garden.</p>
+                <div class="room-tags"><span>Hinoki Tub</span><span>Tea Room</span><span>Garden</span></div>
+                <div class="room-foot">
+                  <div><small>PER NIGHT</small><strong>₹13,600</strong></div>
+                  <a href="room-details.html?id=hinoki-cedar-suite" class="room-arrow" aria-label="View Hinoki Cedar Garden Suite details"><i class="bi bi-arrow-up-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Room 9 -->
+          <div class="col-lg-4 col-md-6 room-item" data-category="villa" data-guests="4">
+            <article class="room-card reveal">
+              <div class="room-img">
+                <a href="room-details.html?id=sunset-two-bedroom-villa" class="d-block h-100">
+                  <img src="assets/Luxury Tropical Resort at Sunset.png" alt="Two-Bedroom Sunset Villa" loading="lazy">
+                </a>
+                <span class="room-badge">FLAGSHIP VILLA</span>
+                <button type="button" class="room-fav-btn" aria-label="Save Two-Bedroom Sunset Villa"><i class="bi bi-heart"></i></button>
+              </div>
+              <div class="room-body">
+                <div class="room-meta"><span>FLAGSHIP POOL VILLA</span><span>240 m² · 4 Guests</span></div>
+                <h3><a href="room-details.html?id=sunset-two-bedroom-villa">Two-Bedroom Sunset Villa</a></h3>
+                <p>Our flagship oceanfront sanctuary with wraparound infinity pool and private dining pavilion.</p>
+                <div class="room-tags"><span>Infinity Pool</span><span>2 Suites</span><span>Butler</span></div>
+                <div class="room-foot">
+                  <div><small>PER NIGHT</small><strong>₹29,800</strong></div>
+                  <a href="room-details.html?id=sunset-two-bedroom-villa" class="room-arrow" aria-label="View Two-Bedroom Sunset Villa details"><i class="bi bi-arrow-up-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="no-rooms" id="noRooms">
+          <i class="bi bi-door-closed"></i>
+          <h3>No matching rooms found</h3>
+          <p>Try resetting your guest count or room category filter.</p>
+          <button type="button" class="btn btn-gold mt-2" id="resetRoomFilters">Show All Rooms</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: Signature Villa Spotlight (Deep Forest Band with Organic Waves) -->
+    <section class="rm-spotlight">
+      <div class="rm-wave-top" aria-hidden="true">
+        <svg viewBox="0 0 1440 58" preserveAspectRatio="none">
+          <path class="rm-wave-fill-paper" d="M0,0 L1440,0 L1440,26 C1120,62 760,-8 410,36 C210,60 80,44 0,24 Z" />
+        </svg>
+      </div>
+
+      <div class="container rm-band-inner">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 reveal">
+            <div class="eyebrow light-eyebrow"><span></span> FLAGSHIP SUITE</div>
+            <h2 class="section-title text-white">Two-Bedroom Sunset Villa</h2>
+            <p class="text-white-50 mb-4">240 m² of serene oceanfront living—complete with twin master suites, private saltwater infinity pool, twilight dining pergola, and dedicated butler service.</p>
+            <div class="rm-spot-metrics">
+              <div><strong>240 m²</strong><small>Total Area</small></div>
+              <div><strong>4 Guests</strong><small>2 King Suites</small></div>
+              <div><strong>₹29,800</strong><small>Starting Rate</small></div>
+            </div>
+            <a href="room-details.html?id=sunset-two-bedroom-villa" class="btn btn-gold mt-4 d-inline-flex align-items-center gap-2">Inspect Villa &amp; Pricing <i class="bi bi-arrow-right"></i></a>
+          </div>
+          <div class="col-lg-6 reveal">
+            <div class="rm-spot-photo">
+              <img src="assets/Luxury Tropical Resort at Sunset.png" alt="Two-Bedroom Sunset Villa pool at twilight">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rm-wave-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1440 58" preserveAspectRatio="none">
+          <path class="rm-wave-fill-paper" d="M0,26 C320,-8 680,62 1060,22 C1240,4 1360,18 1440,36 L1440,58 L0,58 Z" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- SECTION 4: In-Room Amenities & Sleep Craft (3-Circle Collage) -->
+    <section class="rm-amenities organic-section">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5 reveal">
+            <div class="rm-collage">
+              <div class="rm-circle rm-main">
+                <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=900&q=85" alt="Plush suite bedding" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+              </div>
+              <div class="rm-circle rm-top">
+                <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=500&q=85" alt="Botanical bath amenities" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+              </div>
+              <div class="rm-circle rm-bottom">
+                <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=500&q=85" alt="In-suite morning breakfast" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7 reveal">
+            <div class="eyebrow"><span></span> THOUGHTFUL COMFORTS</div>
+            <h2 class="section-title">Standard In-Room Amenities</h2>
+            <p class="section-copy mb-4">Every StayScape room and villa comes appointed with tactile, restorative amenities included in your nightly rate.</p>
+            <div class="rm-amenity-grid">
+              <div class="rm-am-tile"><i class="bi bi-cloud-moon"></i><span>Organic Linen &amp; Pillow Menu</span></div>
+              <div class="rm-am-tile"><i class="bi bi-droplet"></i><span>Botanical Rain Showers</span></div>
+              <div class="rm-am-tile"><i class="bi bi-cup-hot"></i><span>Artisanal Coffee &amp; Tea Bar</span></div>
+              <div class="rm-am-tile"><i class="bi bi-wifi"></i><span>Dedicated Fiber Wi-Fi</span></div>
+              <div class="rm-am-tile"><i class="bi bi-bell"></i><span>24/7 In-Suite Dining</span></div>
+              <div class="rm-am-tile"><i class="bi bi-shield-check"></i><span>Electronic In-Room Safe</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: Transparent Pricing & Rate Plans -->
+    <section class="rm-pricing organic-section" id="rate-plans">
+      <svg class="rm-palm rm-palm-right" viewBox="0 0 220 260" fill="currentColor" aria-hidden="true">
+        <path d="M210,15 C155,45 125,85 110,145 C140,115 170,95 215,82 C175,112 142,140 124,185 C155,165 186,154 218,150 C178,175 148,198 132,245 C118,200 105,165 125,115 C88,128 52,155 24,195 C46,145 84,112 130,95 C88,92 48,104 12,128 C48,88 94,72 145,74 C112,52 72,42 30,48 C78,28 132,30 175,54 C162,34 150,18 135,5 C165,12 190,15 210,15 Z" />
+      </svg>
+
+      <div class="container">
+        <div class="rm-heading-row reveal">
+          <div>
+            <div class="eyebrow"><span></span> RATE STRUCTURE</div>
+            <h2 class="section-title">Transparent Pricing Tiers</h2>
+          </div>
+          <p class="section-copy">Pick your preferred dining and wellness plan on any Room Detail page for an instant total estimate.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-4 reveal">
+            <div class="rate-plan-card">
+              <span class="rate-tag">SANCTUARY BASE</span>
+              <h3>Room &amp; Welcome Ritual</h3>
+              <div class="rate-price">Base Nightly Rate</div>
+              <ul>
+                <li><i class="bi bi-check2"></i> Suite or villa accommodation</li>
+                <li><i class="bi bi-check2"></i> Welcome botanical refreshments</li>
+                <li><i class="bi bi-check2"></i> Pool, fitness &amp; beach access</li>
+                <li><i class="bi bi-check2"></i> 48-hour flexible cancellation</li>
+              </ul>
+              <a href="room-details.html?id=ocean-horizon-suite" class="btn btn-outline-forest w-100">Calculate Stay Rate</a>
+            </div>
+          </div>
+          <div class="col-lg-4 reveal">
+            <div class="rate-plan-card rate-plan-featured">
+              <span class="rate-tag">MOST POPULAR</span>
+              <h3>Bed &amp; Coastal Breakfast</h3>
+              <div class="rate-price">+₹1,200 – ₹2,400 / night</div>
+              <ul>
+                <li><i class="bi bi-check2"></i> All Sanctuary Base inclusions</li>
+                <li><i class="bi bi-check2"></i> Daily à la carte coastal breakfast</li>
+                <li><i class="bi bi-check2"></i> Floating pool breakfast option</li>
+                <li><i class="bi bi-check2"></i> Priority early check-in</li>
+              </ul>
+              <a href="room-details.html?id=canopy-pool-villa" class="btn btn-gold w-100">Explore With Breakfast</a>
+            </div>
+          </div>
+          <div class="col-lg-4 reveal">
+            <div class="rate-plan-card">
+              <span class="rate-tag">COMPLETE ESCAPE</span>
+              <h3>All-Inclusive Sanctuary</h3>
+              <div class="rate-price">+₹3,500 – ₹6,800 / night</div>
+              <ul>
+                <li><i class="bi bi-check2"></i> Breakfast, coastal lunch &amp; dinner</li>
+                <li><i class="bi bi-check2"></i> Daily 60-min spa or yoga session</li>
+                <li><i class="bi bi-check2"></i> Sunset botanical bar pairings</li>
+                <li><i class="bi bi-check2"></i> Roundtrip airport chauffeur</li>
+              </ul>
+              <a href="room-details.html?id=sunset-two-bedroom-villa" class="btn btn-outline-forest w-100">Explore All-Inclusive</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: Extended Stays & Family Connecting Suites -->
+    <section class="rm-extended organic-section">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-4 reveal">
+            <div class="eyebrow"><span></span> LONGER ESCAPES</div>
+            <h2 class="section-title">Connecting Suites &amp; Extended Stays</h2>
+            <p class="section-copy">Travelling with family or settling in for a two-week coastal sabbatical? Enjoy adjoining doors and tailored monthly rates.</p>
+          </div>
+          <div class="col-lg-4 reveal">
+            <div class="ext-card">
+              <i class="bi bi-people"></i>
+              <h3>Adjoining Family Suites</h3>
+              <p>Connect two Deluxe or Courtyard suites with a private foyer and complimentary kids bedding setup.</p>
+            </div>
+          </div>
+          <div class="col-lg-4 reveal">
+            <div class="ext-card">
+              <i class="bi bi-calendar2-week"></i>
+              <h3>Stay 7+ Nights Privilege</h3>
+              <p>Save 18% automatically on weekly residence stays with complimentary laundry and kitchen stocking.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: Direct Booking Perks (Deep Forest Wave Band) -->
+    <section class="rm-upgrades">
+      <div class="rm-wave-top" aria-hidden="true">
+        <svg viewBox="0 0 1440 58" preserveAspectRatio="none">
+          <path class="rm-wave-fill-paper" d="M0,0 L1440,0 L1440,34 C1110,-6 740,58 370,18 C190,-2 75,18 0,32 Z" />
+        </svg>
+      </div>
+
+      <div class="container rm-band-inner">
+        <div class="text-center mb-4 reveal">
+          <div class="eyebrow light-eyebrow justify-content-center"><span></span> DIRECT BOOKING PRIVILEGES <span></span></div>
+          <h2 class="section-title text-white">Every Room Booked Direct Includes More</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4 reveal">
+            <div class="upg-card"><span>01</span><h3>Early Check-In Priority</h3><p>Complimentary 11:00 AM suite entry and 2:00 PM late sunset checkout upon availability.</p></div>
+          </div>
+          <div class="col-md-4 reveal">
+            <div class="upg-card"><span>02</span><h3>Complimentary Upgrade</h3><p>Priority room-tier upgrade consideration at arrival for direct StayScape guests.</p></div>
+          </div>
+          <div class="col-md-4 reveal">
+            <div class="upg-card"><span>03</span><h3>Zero Hidden Fees</h3><p>Transparent nightly rates with clear GST/resort fee calculations before you confirm.</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rm-wave-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1440 58" preserveAspectRatio="none">
+          <path class="rm-wave-fill-paper" d="M0,32 C340,-4 760,56 1140,18 C1280,4 1380,12 1440,24 L1440,58 L0,58 Z" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- SECTION 8: Guest Room Reviews -->
+    <section class="rm-reviews organic-section">
+      <div class="container">
+        <div class="rm-heading-row reveal">
+          <div>
+            <div class="eyebrow"><span></span> SUITE STORIES</div>
+            <h2 class="section-title">What Guests Love About Our Rooms</h2>
+          </div>
+          <p class="section-copy">Verified reflections on sleep quality, private decks, and quiet suite hospitality.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4 reveal">
+            <div class="rm-review-card">
+              <div class="rm-stars">★★★★★</div>
+              <p>"The Ocean Horizon Suite felt like floating above the reef—the custom pillow menu gave us the best sleep of our trip."</p>
+              <strong>Aarav &amp; Maya · Maldives</strong>
+            </div>
+          </div>
+          <div class="col-md-4 reveal">
+            <div class="rm-review-card">
+              <div class="rm-stars">★★★★★</div>
+              <p>"Our heated Canopy Pool Villa in Bali offered complete privacy surrounded by birdsong and lush jungle."</p>
+              <strong>Claire &amp; Thomas · Bali</strong>
+            </div>
+          </div>
+          <div class="col-md-4 reveal">
+            <div class="rm-review-card">
+              <div class="rm-stars">★★★★★</div>
+              <p>"Having a full kitchen and two sunlit bedrooms at The Olive Residences made our 10-day family trip effortless."</p>
+              <strong>Rohan Verma · Singapore</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 9: Rooms FAQ & CTA -->
+    <section class="rm-cta">
+      <div class="rm-wave-top" aria-hidden="true">
+        <svg viewBox="0 0 1440 58" preserveAspectRatio="none">
+          <path class="rm-wave-fill-paper" d="M0,0 L1440,0 L1440,26 C1120,62 760,-8 410,36 C210,60 80,44 0,24 Z" />
+        </svg>
+      </div>
+
+      <div class="container text-center rm-cta-inner reveal">
+        <div class="eyebrow light-eyebrow justify-content-center"><span></span> RESERVE YOUR SUITE <span></span></div>
+        <h2>Ready to Wake Up Somewhere<br>Unforgettable</h2>
+        <p>Select any suite above to view full pricing calculators, or reserve directly with our concierge desk.</p>
+        <div class="d-flex flex-wrap justify-content-center gap-3">
+          <a href="reservations.html" class="btn btn-gold d-inline-flex align-items-center gap-2">Reserve Your Room <i class="bi bi-arrow-right"></i></a>
+          <a href="facilities.html" class="btn rm-btn-glass">Explore Facilities</a>
+        </div>
+      </div>
+
+      <div class="rm-wave-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1440 58" preserveAspectRatio="none">
+          <path class="rm-wave-fill-footer" d="M0,32 C340,-4 760,56 1140,18 C1280,4 1380,12 1440,24 L1440,58 L0,58 Z" />
+        </svg>
+      </div>
+    </section>
+  </main>
+
+  <!-- Enlarged Footer (Matching Home) -->
+  <div class="rm-footer-shell">
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row g-4 g-lg-5 footer-main">
+          <div class="col-lg-3 col-md-12">
+            <a class="navbar-brand brand-lockup footer-brand" href="index.html">
+              <span class="brand-mark-svg" aria-hidden="true">
+                <svg viewBox="0 0 36 36" width="38" height="38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M18 5C14.8 10.2 14.2 16.4 18 22.5C21.8 16.4 21.2 10.2 18 5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+                  <path d="M18 22.5C12.2 21.6 7.8 17.5 6.5 11.8C11.4 12.1 15.6 15.6 18 22.5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+                  <path d="M18 22.5C23.8 21.6 28.2 17.5 29.5 11.8C24.6 12.1 20.4 15.6 18 22.5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+                  <path d="M10 25.5C14.8 27.6 21.2 27.6 26 25.5" stroke="#dfb66f" stroke-width="1.6" stroke-linecap="round" />
+                </svg>
+              </span>
+              <span><strong>StayScape</strong><small>HOTELS · RESORTS · EXPERIENCES</small></span>
+            </a>
+            <p class="footer-about">A thoughtful collection of places to pause, explore and feel at home wherever the journey takes you.</p>
+            <div class="social-links">
+              <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+              <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+              <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+              <a href="#" aria-label="X"><i class="bi bi-twitter-x"></i></a>
+            </div>
+          </div>
+
+          <div class="col-6 col-sm-4 col-lg-2">
+            <h6>Explore</h6>
+            <ul class="footer-link-list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="home2.html">Home 2</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="properties.html">Properties</a></li>
+              <li><a href="rooms.html">Rooms</a></li>
+              <li><a href="facilities.html">Facilities</a></li>
+              <li><a href="service.html">Service</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-sm-8 col-lg-4">
+            <h6>Support &amp; Sub Pages</h6>
+            <ul class="footer-link-list footer-subgrid">
+              <li><a href="special-offers.html">Special Offers</a></li>
+              <li><a href="experiences.html">Experiences</a></li>
+              <li><a href="reservations.html">Reservations</a></li>
+              <li><a href="contact.html#faq">FAQs</a></li>
+              <li><a href="terms.html">Terms &amp; Conditions</a></li>
+              <li><a href="privacy.html">Privacy Policy</a></li>
+              <li><a href="login.html">Guest Login</a></li>
+              <li><a href="register.html">Create Account</a></li>
+            </ul>
+          </div>
+
+          <div class="col-12 col-lg-3">
+            <h6>Get in Touch</h6>
+            <p class="footer-contact"><i class="bi bi-geo-alt"></i> Chennai, India</p>
+            <p class="footer-contact"><i class="bi bi-envelope"></i> hello@stayscape.example</p>
+            <p class="footer-contact"><i class="bi bi-telephone"></i> +91 98765 43210</p>
+            <a href="reservations.html" class="footer-contact-link">Reserve a Sanctuary <i class="bi bi-arrow-up-right"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 StayScape. All rights reserved.</span>
+          <div class="footer-bottom-links">
+            <a href="special-offers.html">Special Offers</a>
+            <a href="reservations.html">Reservations</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms &amp; Conditions</a>
+            <a href="contact.html">Support</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <div class="toast-message" id="toastMessage" role="status"></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/rooms-data.js"></script>
+  <script src="js/rooms.js"></script>
+</body>
+</html>

@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Facilities &amp; Spaces | StayScape</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <meta name="description" content="Explore StayScape restaurants, saltwater swimming pools, conference halls, botanical spas, and recreational facilities.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <link href="css/facilities.css" rel="stylesheet">
+</head>
+<body class="facilities-page">
+  <!-- Navbar (Matching Home) -->
+  <nav class="navbar navbar-expand-xl navbar-dark site-nav fixed-top">
+    <div class="container-fluid px-lg-5">
+      <a class="navbar-brand brand-lockup" href="index.html">
+        <span class="brand-mark-svg" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="32" height="32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 5C14.8 10.2 14.2 16.4 18 22.5C21.8 16.4 21.2 10.2 18 5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+            <path d="M18 22.5C12.2 21.6 7.8 17.5 6.5 11.8C11.4 12.1 15.6 15.6 18 22.5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+            <path d="M18 22.5C23.8 21.6 28.2 17.5 29.5 11.8C24.6 12.1 20.4 15.6 18 22.5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+            <path d="M10 25.5C14.8 27.6 21.2 27.6 26 25.5" stroke="#dfb66f" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span><strong>StayScape</strong><small>HOTELS · RESORTS · EXPERIENCES</small></span>
+      </a>
+
+      <div class="nav-tools order-xl-3">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme"><i class="bi bi-sun-fill"></i></button>
+        <button class="icon-btn" id="directionToggle" aria-label="Toggle text direction">LTR</button>
+        <div class="dropdown">
+          <button class="icon-btn" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Profile">
+            <i class="bi bi-person"></i><i class="bi bi-chevron-down tiny-chevron"></i>
+          </button>
+          <ul class="dropdown-menu dropdown-menu-end profile-menu">
+            <li><a class="dropdown-item" href="login.html"><i class="bi bi-box-arrow-in-right me-2"></i>Login</a></li>
+            <li><a class="dropdown-item" href="register.html"><i class="bi bi-person-plus me-2"></i>Register</a></li>
+          </ul>
+        </div>
+        <a href="reservations.html" class="btn btn-gold nav-cta d-none d-sm-inline-flex align-items-center gap-2">Discover Stays <i class="bi bi-arrow-right"></i></a>
+      </div>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse order-xl-2" id="mainNav">
+        <ul class="navbar-nav mx-auto align-items-xl-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="home2.html">Home 2</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="properties.html">Properties</a></li>
+          <li class="nav-item"><a class="nav-link" href="rooms.html">Rooms</a></li>
+          <li class="nav-item"><a class="nav-link active" href="facilities.html">Facilities</a></li>
+          <li class="nav-item"><a class="nav-link" href="service.html">Service</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="fac-hero">
+    <div class="fac-hero-bg"></div>
+    <div class="fac-hero-shade"></div>
+
+    <div class="container fac-hero-content">
+      <div class="fac-eyebrow"><span></span> RESORT FACILITIES &amp; SPACES <span></span></div>
+      <h1>Everything You Need,<br>Thoughtfully Designed</h1>
+      <p>From coastal fine-dining restaurants and heated infinity pools to executive conference halls and sunset recreation.</p>
+      <div class="d-flex flex-wrap align-items-center gap-3 hero-actions">
+        <a href="#restaurants" class="btn btn-gold d-inline-flex align-items-center gap-2">Explore Facilities <i class="bi bi-arrow-right"></i></a>
+        <a href="rooms.html" class="btn fac-btn-glass d-inline-flex align-items-center gap-2"><i class="bi bi-door-open"></i> View Rooms &amp; Rates</a>
+      </div>
+    </div>
+
+    <div class="fac-hero-wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 116" preserveAspectRatio="none">
+        <path class="fac-wave-stroke-gold" d="M0,46 C290,104 600,6 950,36 C1180,55 1330,100 1440,66" />
+        <path class="fac-wave-fill-paper" d="M0,54 C290,112 600,14 950,44 C1180,63 1330,106 1440,72 L1440,116 L0,116 Z" />
+      </svg>
+    </div>
+
+    <!-- Quick Jump Bar -->
+    <div class="container fac-jump-wrap">
+      <div class="fac-jump-bar">
+        <a href="#restaurants"><i class="bi bi-cup-hot"></i><span>Restaurants</span></a>
+        <a href="#pools"><i class="bi bi-water"></i><span>Swimming Pools</span></a>
+        <a href="#conference"><i class="bi bi-easel2"></i><span>Conference Halls</span></a>
+        <a href="#recreation"><i class="bi bi-compass"></i><span>Recreation</span></a>
+        <a href="#wellness"><i class="bi bi-flower1"></i><span>Spa &amp; Fitness</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECTION 1: Facilities Overview Grid -->
+    <section class="fac-overview organic-section">
+      <svg class="fac-palm fac-palm-right" viewBox="0 0 220 260" fill="currentColor" aria-hidden="true">
+        <path d="M210,15 C155,45 125,85 110,145 C140,115 170,95 215,82 C175,112 142,140 124,185 C155,165 186,154 218,150 C178,175 148,198 132,245 C118,200 105,165 125,115 C88,128 52,155 24,195 C46,145 84,112 130,95 C88,92 48,104 12,128 C48,88 94,72 145,74 C112,52 72,42 30,48 C78,28 132,30 175,54 C162,34 150,18 135,5 C165,12 190,15 210,15 Z" />
+      </svg>
+
+      <div class="container">
+        <div class="fac-heading-row reveal">
+          <div>
+            <div class="eyebrow"><span></span> UNDER ONE ROOF</div>
+            <h2 class="section-title">Six Signature Pillars of Comfort</h2>
+          </div>
+          <p class="section-copy">Every StayScape destination brings culinary spaces, tranquil pools, event salons, and coastal leisure together.</p>
+        </div>
+
+        <div class="fac-tile-grid reveal">
+          <a href="#restaurants" class="fac-tile"><i class="bi bi-cup-hot"></i><strong>Restaurants</strong><small>3 Dining Venues</small></a>
+          <a href="#pools" class="fac-tile"><i class="bi bi-water"></i><strong>Swimming Pools</strong><small>Infinity &amp; Lagoon</small></a>
+          <a href="#conference" class="fac-tile"><i class="bi bi-easel2"></i><strong>Conference Halls</strong><small>Up to 140 Guests</small></a>
+          <a href="#recreation" class="fac-tile"><i class="bi bi-compass"></i><strong>Recreation</strong><small>Water &amp; Estate</small></a>
+          <a href="#wellness" class="fac-tile"><i class="bi bi-flower1"></i><strong>Botanical Spa</strong><small>8 AM – 9 PM</small></a>
+          <a href="#wellness" class="fac-tile"><i class="bi bi-heart-pulse"></i><strong>Fitness Studio</strong><small>24/7 Keycard</small></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: Restaurants & Culinary Venues -->
+    <section class="fac-restaurants organic-section" id="restaurants">
+      <svg class="fac-palm fac-palm-left" viewBox="0 0 220 260" fill="currentColor" aria-hidden="true">
+        <path d="M210,15 C155,45 125,85 110,145 C140,115 170,95 215,82 C175,112 142,140 124,185 C155,165 186,154 218,150 C178,175 148,198 132,245 C118,200 105,165 125,115 C88,128 52,155 24,195 C46,145 84,112 130,95 C88,92 48,104 12,128 C48,88 94,72 145,74 C112,52 72,42 30,48 C78,28 132,30 175,54 C162,34 150,18 135,5 C165,12 190,15 210,15 Z" />
+      </svg>
+
+      <div class="container">
+        <div class="fac-heading-row reveal">
+          <div>
+            <div class="eyebrow"><span></span> RESTAURANTS &amp; BARS</div>
+            <h2 class="section-title">Inspired Coastal Dining Spaces</h2>
+          </div>
+          <a href="service-details.html?id=dining-culinary" class="btn btn-gold">Reserve a Table <i class="bi bi-arrow-right ms-1"></i></a>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6 reveal">
+            <article class="fac-card">
+              <div class="fac-card-img">
+                <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85" alt="The Horizon Coastal Grill" loading="lazy" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+                <span class="fac-badge">OPEN-FIRE SEAFOOD</span>
+              </div>
+              <div class="fac-card-body">
+                <h3>The Horizon Coastal Grill</h3>
+                <p>Daily ocean harvest, wood-fired coastal platters, and open-air twilight seating beside the pool.</p>
+                <div class="fac-meta"><span><i class="bi bi-clock"></i> 12:30 PM – 11:00 PM</span><span><i class="bi bi-people"></i> 64 Seats</span></div>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-4 col-md-6 reveal">
+            <article class="fac-card">
+              <div class="fac-card-img">
+                <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=85" alt="Saffron Courtyard Kitchen" loading="lazy" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+                <span class="fac-badge">ALL-DAY DINING</span>
+              </div>
+              <div class="fac-card-body">
+                <h3>Saffron Courtyard Kitchen</h3>
+                <p>Artisanal breakfasts, farm-to-table regional specialties, and bespoke plant-forward tasting menus.</p>
+                <div class="fac-meta"><span><i class="bi bi-clock"></i> 7:00 AM – 10:30 PM</span><span><i class="bi bi-people"></i> 88 Seats</span></div>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-4 col-md-12 reveal">
+            <article class="fac-card">
+              <div class="fac-card-img">
+                <img src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?auto=format&fit=crop&w=900&q=85" alt="Sunset Terrace Lounge" loading="lazy" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+                <span class="fac-badge">BOTANICAL LOUNGE</span>
+              </div>
+              <div class="fac-card-body">
+                <h3>Sunset Terrace &amp; Tea Salon</h3>
+                <p>Handcrafted botanical infusions, afternoon heritage teas, and twilight acoustic vinyl sessions.</p>
+                <div class="fac-meta"><span><i class="bi bi-clock"></i> 4:00 PM – Midnight</span><span><i class="bi bi-people"></i> 42 Seats</span></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: Swimming Pools & Cabanas (Deep Forest Wave Band) -->
+    <section class="fac-pools" id="pools">
+      <div class="fac-wave-top" aria-hidden="true">
+        <svg viewBox="0 0 1440 58" preserveAspectRatio="none">
+          <path class="fac-wave-fill-paper" d="M0,0 L1440,0 L1440,26 C1120,62 760,-8 410,36 C210,60 80,44 0,24 Z" />
+        </svg>
+      </div>
+
+      <div class="container fac-band-inner">
+        <div class="row align-items-end mb-4 reveal">
+          <div class="col-lg-6">
+            <div class="eyebrow light-eyebrow"><span></span> SWIMMING POOLS</div>
+            <h2 class="section-title text-white">Heated Infinity &amp; Lagoon Pools</h2>
+          </div>
+          <div class="col-lg-6">
+            <p class="text-white-50 mb-0">Saltwater horizon pools, quiet garden lagoons, and private shaded cabanas with chilled citrus towel service.</p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4 reveal">
+            <div class="pool-card">
+              <img src="assets/Luxury Tropical Resort at Sunset.png" alt="Oceanfront Saltwater Infinity Pool">
+              <div class="pool-overlay">
+                <small>6:30 AM – 10:00 PM</small>
+                <h3>Oceanfront Infinity Pool</h3>
+                <span>42m heated saltwater edge · Cabanas</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 reveal">
+            <div class="pool-card">
+              <img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=900&q=85" alt="Garden Lagoon Lap Pool" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+              <div class="pool-overlay">
+                <small>ADULT QUIET ZONE</small>
+                <h3>Palm Garden Lap Pool</h3>
+                <span>25m shaded canopy lane · Hydro-loungers</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 reveal">
+            <div class="pool-card">
+              <img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=900&q=85" alt="Twilight Poolside Cabanas" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+              <div class="pool-overlay">
+                <small>POOLSIDE SERVICE</small>
+                <h3>Sunset Cabana Decks</h3>
+                <span>Private daybeds · Artisanal refreshments</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="fac-wave-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1440 58" preserveAspectRatio="none">
+          <path class="fac-wave-fill-paper" d="M0,26 C320,-8 680,62 1060,22 C1240,4 1360,18 1440,36 L1440,58 L0,58 Z" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- SECTION 4: Conference Halls & Executive Salons -->
+    <section class="fac-conference organic-section" id="conference">
+      <svg class="fac-palm fac-palm-right" viewBox="0 0 220 260" fill="currentColor" aria-hidden="true">
+        <path d="M210,15 C155,45 125,85 110,145 C140,115 170,95 215,82 C175,112 142,140 124,185 C155,165 186,154 218,150 C178,175 148,198 132,245 C118,200 105,165 125,115 C88,128 52,155 24,195 C46,145 84,112 130,95 C88,92 48,104 12,128 C48,88 94,72 145,74 C112,52 72,42 30,48 C78,28 132,30 175,54 C162,34 150,18 135,5 C165,12 190,15 210,15 Z" />
+      </svg>
+
+      <div class="container">
+        <div class="fac-heading-row reveal">
+          <div>
+            <div class="eyebrow"><span></span> CONFERENCE HALLS &amp; EVENTS</div>
+            <h2 class="section-title">Gatherings Shaped With Clarity</h2>
+          </div>
+          <a href="contact.html" class="btn btn-gold">Inquire Event Space <i class="bi bi-arrow-right ms-1"></i></a>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-4 reveal">
+            <div class="conf-card">
+              <div class="conf-head"><span>BOARDROOM</span><strong>24 Guests</strong></div>
+              <h3>The Timber Executive Salon</h3>
+              <p>Daylight-filled conference room with acoustic cedar paneling, 4K display wall, and espresso terrace.</p>
+              <ul>
+                <li><i class="bi bi-check2"></i> 72 m² · Seamless hybrid AV</li>
+                <li><i class="bi bi-check2"></i> Dedicated hospitality host</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-4 reveal">
+            <div class="conf-card">
+              <div class="conf-head"><span>GRAND PAVILION</span><strong>140 Guests</strong></div>
+              <h3>Coastal Glass Conference Hall</h3>
+              <p>Pillar-free banquet and summit pavilion opening onto sculpted seaside lawns for keynotes and weddings.</p>
+              <ul>
+                <li><i class="bi bi-check2"></i> 310 m² · Divisible dual halls</li>
+                <li><i class="bi bi-check2"></i> Custom stage &amp; banquet menus</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-4 reveal">
+            <div class="conf-card">
+              <div class="conf-head"><span>OUTDOOR TERRACE</span><strong>60 Guests</strong></div>
+              <h3>Courtyard Breakout Lounge</h3>
+              <p>Shaded pergola seating for strategy workshops, cocktail receptions, and twilight networking.</p>
+              <ul>
+                <li><i class="bi bi-check2"></i> Private acoustic sound system</li>
+                <li><i class="bi bi-check2"></i> Barista &amp; mocktail cart</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: Recreational Facilities (3-Circle Collage) -->
+    <section class="fac-recreation organic-section" id="recreation">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5 reveal">
+            <div class="fac-collage">
+              <div class="fac-circle fac-main">
+                <img src="https://images.unsplash.com/photo-1533104816931-20fa691ff6ca?auto=format&fit=crop&w=900&q=85" alt="Coastal water recreation" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+              </div>
+              <div class="fac-circle fac-top">
+                <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=500&q=85" alt="Kayaking lagoon trail" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+              </div>
+              <div class="fac-circle fac-bottom">
+                <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=500&q=85" alt="Nature estate trails" onerror="this.onerror=null;this.src='assets/Luxury Tropical Resort at Sunset.png'">
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7 reveal">
+            <div class="eyebrow"><span></span> RECREATIONAL FACILITIES</div>
+            <h2 class="section-title">Play, Explore, and Unwind Outdoors</h2>
+            <p class="section-copy mb-4">Complimentary coastal water craft, manicured court games, and guided twilight activities keep every day fresh.</p>
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <div class="rec-card"><i class="bi bi-tsunami"></i><div><h4>Kayaks &amp; Reef Snorkeling</h4><p>Complimentary lagoon gear and guided coral mornings.</p></div></div>
+              </div>
+              <div class="col-sm-6">
+                <div class="rec-card"><i class="bi bi-bicycle"></i><div><h4>Bamboo Coastal Cycling</h4><p>Cruiser bicycles for dawn village and palm trails.</p></div></div>
+              </div>
+              <div class="col-sm-6">
+                <div class="rec-card"><i class="bi bi-trophy"></i><div><h4>Tennis &amp; Padel Courts</h4><p>Floodlit clay &amp; padel courts with loaner racquets.</p></div></div>
+              </div>
+              <div class="col-sm-6">
+                <div class="rec-card"><i class="bi bi-fire"></i><div><h4>Bonfire &amp; Stargazing Deck</h4><p>Evening telescope gatherings with roasted coffee.</p></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: Botanical Spa & Fitness Studio (Deep Forest Wave Band) -->
+    <section class="fac-wellness" id="wellness">
+      <div class="fac-wave-top" aria-hidden="true">
+        <svg viewBox="0 0 1440 58" preserveAspectRatio="none">
+          <path class="fac-wave-fill-paper" d="M0,0 L1440,0 L1440,34 C1110,-6 740,58 370,18 C190,-2 75,18 0,32 Z" />
+        </svg>
+      </div>
+
+      <div class="container fac-band-inner">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 reveal">
+            <div class="eyebrow light-eyebrow"><span></span> SPA &amp; MOVEMENT</div>
+            <h2 class="section-title text-white">Botanical Spa Pavilions &amp; 24/7 Studio</h2>
+            <p class="text-white-50 mb-4">Restore balance in tranquil Ayurvedic treatment suites with herbal steam lounges, or energize in glass-walled fitness studios overlooking the ocean.</p>
+            <a href="service-details.html?id=wellness-rejuvenation" class="btn btn-gold d-inline-flex align-items-center gap-2">Explore Spa Menu <i class="bi bi-arrow-right"></i></a>
+          </div>
+          <div class="col-lg-6 reveal">
+            <div class="row g-3">
+              <div class="col-6">
+                <div class="well-mini-card"><i class="bi bi-flower1"></i><h4>6 Spa Suites</h4><p>Private soaking baths &amp; couple’s pavilions.</p></div>
+              </div>
+              <div class="col-6">
+                <div class="well-mini-card"><i class="bi bi-heart-pulse"></i><h4>24/7 Movement</h4><p>Artisan timber weights &amp; reformer pilates.</p></div>
+              </div>
+              <div class="col-6">
+                <div class="well-mini-card"><i class="bi bi-sunrise"></i><h4>Yoga Deck</h4><p>Complimentary 7 AM oceanfront sessions.</p></div>
+              </div>
+              <div class="col-6">
+                <div class="well-mini-card"><i class="bi bi-droplet"></i><h4>Hydrotherapy</h4><p>Herbal steam, sauna &amp; cold plunge pool.</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="fac-wave-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1440 58" preserveAspectRatio="none">
+          <path class="fac-wave-fill-paper" d="M0,32 C340,-4 760,56 1140,18 C1280,4 1380,12 1440,24 L1440,58 L0,58 Z" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- SECTION 7: Family & Kids Sanctuary Spaces -->
+    <section class="fac-family organic-section">
+      <div class="container">
+        <div class="fac-heading-row reveal">
+          <div>
+            <div class="eyebrow"><span></span> FOR YOUNG EXPLORERS</div>
+            <h2 class="section-title">Family &amp; Junior Facilities</h2>
+          </div>
+          <p class="section-copy">Thoughtful spaces allowing children to explore craft and nature while parents enjoy quiet afternoon rest.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4 reveal"><div class="fam-card"><i class="bi bi-water"></i><h3>Shaded Splash Lagoon</h3><p>Lifeguard-monitored shallow coastal pool beside family daybeds.</p></div></div>
+          <div class="col-md-4 reveal"><div class="fam-card"><i class="bi bi-palette"></i><h3>Junior Nature Studio</h3><p>Pottery, shell art, and afternoon baking with resort chefs.</p></div></div>
+          <div class="col-md-4 reveal"><div class="fam-card"><i class="bi bi-film"></i><h3>Lawn Cinema Under Stars</h3><p>Weekend family screenings with warm popcorn and floor cushions.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8: Daily Facility Hours & Access Guide -->
+    <section class="fac-hours organic-section">
+      <svg class="fac-palm fac-palm-left" viewBox="0 0 220 260" fill="currentColor" aria-hidden="true">
+        <path d="M210,15 C155,45 125,85 110,145 C140,115 170,95 215,82 C175,112 142,140 124,185 C155,165 186,154 218,150 C178,175 148,198 132,245 C118,200 105,165 125,115 C88,128 52,155 24,195 C46,145 84,112 130,95 C88,92 48,104 12,128 C48,88 94,72 145,74 C112,52 72,42 30,48 C78,28 132,30 175,54 C162,34 150,18 135,5 C165,12 190,15 210,15 Z" />
+      </svg>
+
+      <div class="container">
+        <div class="hours-panel reveal">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-4">
+              <div class="eyebrow"><span></span> DAILY SCHEDULE</div>
+              <h2 class="section-title">Facility Hours &amp; Access</h2>
+              <p class="section-copy mb-0">All resort guests enjoy complimentary access to pools, fitness studios, and non-motorized water craft.</p>
+            </div>
+            <div class="col-lg-8">
+              <div class="hours-grid">
+                <div><strong>Restaurants</strong><span>7:00 AM – 11:00 PM</span></div>
+                <div><strong>Infinity Pools</strong><span>6:30 AM – 10:00 PM</span></div>
+                <div><strong>Botanical Spa</strong><span>8:00 AM – 9:00 PM</span></div>
+                <div><strong>Fitness Studio</strong><span>Open 24 Hours</span></div>
+                <div><strong>Water Recreation</strong><span>7:00 AM – 6:00 PM</span></div>
+                <div><strong>Conference Halls</strong><span>By Reservation</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 9: Facilities CTA -->
+    <section class="fac-cta">
+      <div class="fac-wave-top" aria-hidden="true">
+        <svg viewBox="0 0 1440 58" preserveAspectRatio="none">
+          <path class="fac-wave-fill-paper" d="M0,0 L1440,0 L1440,26 C1120,62 760,-8 410,36 C210,60 80,44 0,24 Z" />
+        </svg>
+      </div>
+
+      <div class="container text-center fac-cta-inner reveal">
+        <div class="eyebrow light-eyebrow justify-content-center"><span></span> EXPERIENCE IT ALL <span></span></div>
+        <h2>Pair Your Sanctuary Suite<br>With Every Facility</h2>
+        <p>Browse our rooms and pricing plans or speak directly with our events &amp; concierge team.</p>
+        <div class="d-flex flex-wrap justify-content-center gap-3">
+          <a href="rooms.html" class="btn btn-gold d-inline-flex align-items-center gap-2">Explore Rooms &amp; Rates <i class="bi bi-arrow-right"></i></a>
+          <a href="contact.html" class="btn fac-btn-glass">Contact Concierge</a>
+        </div>
+      </div>
+
+      <div class="fac-wave-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1440 58" preserveAspectRatio="none">
+          <path class="fac-wave-fill-footer" d="M0,32 C340,-4 760,56 1140,18 C1280,4 1380,12 1440,24 L1440,58 L0,58 Z" />
+        </svg>
+      </div>
+    </section>
+  </main>
+
+  <!-- Enlarged Footer (Matching Home) -->
+  <div class="fac-footer-shell">
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row g-4 g-lg-5 footer-main">
+          <div class="col-lg-3 col-md-12">
+            <a class="navbar-brand brand-lockup footer-brand" href="index.html">
+              <span class="brand-mark-svg" aria-hidden="true">
+                <svg viewBox="0 0 36 36" width="38" height="38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M18 5C14.8 10.2 14.2 16.4 18 22.5C21.8 16.4 21.2 10.2 18 5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+                  <path d="M18 22.5C12.2 21.6 7.8 17.5 6.5 11.8C11.4 12.1 15.6 15.6 18 22.5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+                  <path d="M18 22.5C23.8 21.6 28.2 17.5 29.5 11.8C24.6 12.1 20.4 15.6 18 22.5Z" stroke="#dfb66f" stroke-width="1.6" stroke-linejoin="round" />
+                  <path d="M10 25.5C14.8 27.6 21.2 27.6 26 25.5" stroke="#dfb66f" stroke-width="1.6" stroke-linecap="round" />
+                </svg>
+              </span>
+              <span><strong>StayScape</strong><small>HOTELS · RESORTS · EXPERIENCES</small></span>
+            </a>
+            <p class="footer-about">A thoughtful collection of places to pause, explore and feel at home wherever the journey takes you.</p>
+            <div class="social-links">
+              <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+              <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+              <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+              <a href="#" aria-label="X"><i class="bi bi-twitter-x"></i></a>
+            </div>
+          </div>
+
+          <div class="col-6 col-sm-4 col-lg-2">
+            <h6>Explore</h6>
+            <ul class="footer-link-list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="home2.html">Home 2</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="properties.html">Properties</a></li>
+              <li><a href="rooms.html">Rooms</a></li>
+              <li><a href="facilities.html">Facilities</a></li>
+              <li><a href="service.html">Service</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-sm-8 col-lg-4">
+            <h6>Support &amp; Sub Pages</h6>
+            <ul class="footer-link-list footer-subgrid">
+              <li><a href="special-offers.html">Special Offers</a></li>
+              <li><a href="experiences.html">Experiences</a></li>
+              <li><a href="reservations.html">Reservations</a></li>
+              <li><a href="contact.html#faq">FAQs</a></li>
+              <li><a href="terms.html">Terms &amp; Conditions</a></li>
+              <li><a href="privacy.html">Privacy Policy</a></li>
+              <li><a href="login.html">Guest Login</a></li>
+              <li><a href="register.html">Create Account</a></li>
+            </ul>
+          </div>
+
+          <div class="col-12 col-lg-3">
+            <h6>Get in Touch</h6>
+            <p class="footer-contact"><i class="bi bi-geo-alt"></i> Chennai, India</p>
+            <p class="footer-contact"><i class="bi bi-envelope"></i> hello@stayscape.example</p>
+            <p class="footer-contact"><i class="bi bi-telephone"></i> +91 98765 43210</p>
+            <a href="reservations.html" class="footer-contact-link">Reserve a Sanctuary <i class="bi bi-arrow-up-right"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 StayScape. All rights reserved.</span>
+          <div class="footer-bottom-links">
+            <a href="special-offers.html">Special Offers</a>
+            <a href="reservations.html">Reservations</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms &amp; Conditions</a>
+            <a href="contact.html">Support</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <div class="toast-message" id="toastMessage" role="status"></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/facilities.js"></script>
+</body>
+</html>

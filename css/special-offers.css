@@ -1,0 +1,157 @@
+/* StayScape Special Offers & Packages — Concept 01 Design */
+.offers-page{background:var(--paper);overflow-x:hidden}
+.offers-page .site-nav{padding:16px 0;background:linear-gradient(180deg,rgba(6,24,19,.86) 0%,rgba(6,24,19,.32) 68%,transparent 100%)}
+.offers-page .site-nav.scrolled{background:rgba(12,39,32,.97);backdrop-filter:blur(14px);padding:10px 0;box-shadow:0 10px 28px rgba(5,20,16,.28)}
+.offers-page .site-nav .navbar-nav{gap:2px}
+.offers-page .site-nav .nav-link{padding:12px 9px!important;white-space:nowrap}
+.offers-page .brand-mark-svg{width:34px;height:34px;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+.offers-page .nav-tools .icon-btn{border-color:rgba(255,255,255,.42);background:rgba(8,28,22,.36);backdrop-filter:blur(6px)}
+
+/* Hero */
+.offer-hero{min-height:600px;height:min(680px,82vh);position:relative;display:flex;align-items:center;background:#102a22;padding-bottom:64px}
+.offer-hero-bg{position:absolute;inset:0;background:url("https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1600&q=85") center/cover no-repeat,url("../assets/Luxury Tropical Resort at Sunset.png") center/cover no-repeat}
+.offer-hero-overlay{position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,26,21,.9) 0%,rgba(7,30,24,.68) 48%,rgba(9,34,28,.22) 100%),linear-gradient(180deg,rgba(5,22,18,.42) 0%,transparent 35%,rgba(6,24,19,.52) 100%)}
+.offer-hero-content{position:relative;z-index:3;padding-top:64px;color:#fff}
+.offer-eyebrow{font-size:10px;letter-spacing:3.2px;font-weight:700;color:#e9c98d;display:inline-flex;align-items:center;gap:12px;margin-bottom:16px}
+.offer-eyebrow span{width:30px;height:1px;background:rgba(233,201,141,.78)}
+.offer-hero h1{font:400 clamp(44px,5.6vw,74px)/1.04 var(--serif);letter-spacing:-1.4px;color:#fff;max-width:740px;margin:0 0 18px;text-shadow:0 8px 30px rgba(4,18,14,.35)}
+.offer-hero-content>p{max-width:540px;color:rgba(246,243,236,.92);font-size:15px;line-height:1.72;margin-bottom:28px}
+.offer-btn-glass{border:1px solid rgba(255,255,255,.6);background:rgba(9,30,24,.46);color:#fff}
+.offer-btn-glass:hover{background:rgba(255,255,255,.16);color:#fff}
+
+.offer-hero-wave{position:absolute;left:0;right:0;bottom:-1px;z-index:2;line-height:0;pointer-events:none}
+.offer-hero-wave svg{width:100%;height:86px;display:block}
+.offer-stroke-gold{fill:none;stroke:rgba(223,182,111,.46);stroke-width:1.8}
+.offer-fill-paper{fill:var(--paper)}
+.offer-fill-footer{fill:#0a221a}
+
+.organic-section{position:relative;overflow:hidden}
+.offer-palm{position:absolute;width:230px;height:auto;color:#5b6d5e;opacity:.12;pointer-events:none;z-index:0}
+.offer-palm-right{right:-42px;top:24px}
+.offer-palm-left{left:-42px;top:24px;transform:scaleX(-1)}
+.offer-wave-top,.offer-wave-bottom{line-height:0;width:100%;pointer-events:none;position:relative;z-index:2}
+.offer-wave-top svg,.offer-wave-bottom svg{width:100%;height:54px;display:block}
+
+.offers-page .section-title{font:400 clamp(32px,3.8vw,48px)/1.12 var(--serif);letter-spacing:-.7px;color:var(--forest)}
+.offers-page .eyebrow{font-size:10px;letter-spacing:2.8px;color:#8f6b3e}
+.offers-page .light-eyebrow{color:#e9c98d}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.is-visible{opacity:1;transform:none}
+
+/* Spotlight Banner */
+.offer-spotlight{padding:64px 0 42px;background:var(--paper)}
+.offer-feature-banner{background:#f5ecdc;border:1px solid rgba(223,182,111,.45);border-radius:24px;overflow:hidden;box-shadow:0 22px 46px rgba(16,46,36,.1)}
+.offer-banner-media{position:relative;height:100%;min-height:360px;background:#102e24}
+.offer-banner-media img{width:100%;height:100%;object-fit:cover;display:block}
+.offer-badge-lg{position:absolute;left:20px;top:20px;background:var(--gold);color:#1c261e;font-size:10px;font-weight:700;letter-spacing:1.5px;padding:7px 14px;border-radius:30px}
+.offer-banner-body{padding:40px 38px;display:flex;flex-direction:column;justify-content:center;height:100%}
+.offer-banner-body h2{font:500 clamp(26px,2.8vw,34px)/1.18 var(--serif);color:var(--forest);margin:10px 0 14px}
+.offer-banner-body p{font-size:14.5px;line-height:1.75;color:#5a6258;margin-bottom:20px}
+.offer-perk-row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:24px;font-size:12.5px;font-weight:600;color:var(--forest)}
+.offer-perk-row i{color:#8f6b3e;margin-right:5px}
+.offer-code-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.offer-copy-btn{border:1px dashed rgba(18,56,44,.4);background:#fffaf1;color:var(--forest);border-radius:30px;padding:10px 16px;font-size:12px;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:.2s}
+.offer-copy-btn:hover{border-color:var(--forest);background:#fff}
+
+/* Offer Grid */
+.offer-catalog{padding:48px 0 92px;background:var(--paper)}
+.offer-filter-pills{display:flex;flex-wrap:wrap;gap:8px}
+.offer-filter-btn{border:1px solid rgba(18,56,44,.18);background:#fffaf1;color:var(--forest);border-radius:30px;padding:8px 16px;font-size:12px;font-weight:600;cursor:pointer;transition:.2s}
+.offer-filter-btn:hover,.offer-filter-btn.active{background:var(--forest);color:#fff;border-color:var(--forest)}
+
+.offer-card{background:#fffaf1;border:1px solid rgba(18,56,44,.1);border-radius:20px;overflow:hidden;height:100%;display:flex;flex-direction:column;transition:transform .3s ease,box-shadow .3s ease}
+.offer-card:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(16,46,36,.12)}
+.offer-card-media{position:relative;height:215px;overflow:hidden;background:#102e24}
+.offer-card-media img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.offer-card:hover .offer-card-media img{transform:scale(1.06)}
+.offer-pill-tag{position:absolute;left:14px;top:14px;background:rgba(16,46,36,.9);color:#f0cf96;border:1px solid rgba(223,182,111,.4);font-size:9.5px;font-weight:700;letter-spacing:1.3px;padding:5px 12px;border-radius:30px}
+.offer-card-body{padding:22px;display:flex;flex-direction:column;flex:1}
+.offer-card-body h3{font:500 22px/1.25 var(--serif);color:var(--forest);margin:0 0 10px}
+.offer-card-body p{font-size:13.5px;line-height:1.7;color:#5c645a;margin-bottom:18px}
+.offer-card-meta{margin-top:auto;padding-top:14px;border-top:1px solid rgba(18,56,44,.1);display:flex;align-items:center;justify-content:space-between;gap:10px}
+.offer-go-btn{display:inline-flex;align-items:center;gap:6px;padding:9px 15px;border-radius:26px;background:var(--gold);color:#1c261e;font-size:12px;font-weight:700;transition:.2s}
+.offer-go-btn:hover{background:var(--gold-2);color:#17231c}
+
+/* Perks Dark Band */
+.offer-perks{background:#102e24;color:#fff;position:relative;overflow:hidden}
+.offer-perks-inner{padding:52px 0 64px;position:relative;z-index:2}
+.offer-perk-card{background:rgba(255,255,255,.06);border:1px solid rgba(223,182,111,.28);border-radius:18px;padding:24px;height:100%}
+.offer-perk-card i{font-size:24px;color:var(--gold);display:block;margin-bottom:14px}
+.offer-perk-card h3{font:500 20px/1.25 var(--serif);color:#fff;margin-bottom:8px}
+.offer-perk-card p{font-size:13.5px;line-height:1.7;color:rgba(235,232,224,.8);margin:0}
+
+/* Seasons */
+.offer-seasons{padding:86px 0;background:var(--paper)}
+.offer-season-box{background:#f5ecdc;border:1px solid rgba(18,56,44,.1);border-radius:18px;padding:26px;height:100%}
+.offer-season-box small{font-size:10px;font-weight:700;letter-spacing:1.8px;color:#8f6b3e;display:block;margin-bottom:8px}
+.offer-season-box h3{font:500 22px/1.25 var(--serif);color:var(--forest);margin-bottom:10px}
+.offer-season-box p{font-size:13.5px;line-height:1.72;color:#5c645a;margin:0}
+
+/* CTA */
+.offer-cta{position:relative;min-height:400px;overflow:hidden;text-align:center;background:#102e24}
+.offer-cta-bg{position:absolute;inset:0;background:url("../assets/Luxury Tropical Resort at Sunset.png") center/cover no-repeat}
+.offer-cta-overlay{position:absolute;inset:0;background:rgba(8,28,22,.78)}
+.offer-cta-content{position:relative;z-index:3;color:#fff;padding:84px 15px 96px}
+.offer-cta-content h2{font:400 clamp(34px,4.8vw,54px)/1.12 var(--serif);color:#fff;margin:16px 0}
+.offer-cta-content p{max-width:520px;margin:0 auto 28px;font-size:14.5px;line-height:1.8;color:rgba(240,238,232,.86)}
+
+/* Footer */
+.offer-footer-shell{background:#0a221a;color:#fff;position:relative;overflow:hidden}
+.offers-page .site-footer{background:#0a221a;padding:54px 0 32px}
+.offers-page .footer-brand strong{font-size:30px}
+.offers-page .footer-brand small{font-size:9px;letter-spacing:1.5px}
+.offers-page .footer-about{max-width:340px;font-size:13.5px;line-height:1.75;color:rgba(214,224,217,.84);margin:16px 0 22px}
+.offers-page .site-footer .social-links{display:flex;flex-wrap:wrap;gap:10px}
+.offers-page .site-footer .social-links a{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.1);border:1px solid rgba(223,182,111,.25);color:#f3ece0;display:grid;place-items:center;font-size:15px}
+.offers-page .site-footer .social-links a:hover{background:var(--gold);border-color:var(--gold);color:var(--forest)}
+.offers-page .site-footer h6{font-size:13px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:#e6c58a;margin:6px 0 18px}
+.footer-subgrid{list-style:none;padding:0;margin:0;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px!important}
+.footer-subgrid a{font-size:13.5px;color:rgba(226,234,228,.88);transition:.2s}
+.footer-subgrid a:hover{color:var(--gold)}
+.offers-page .footer-contact{font-size:13.5px;color:rgba(226,234,228,.88);margin-bottom:12px;display:flex;gap:10px}
+.offers-page .footer-contact i{color:var(--gold)}
+.offers-page .footer-contact-link{font-size:13.5px;font-weight:600;color:var(--gold);display:inline-flex;align-items:center;gap:6px;margin-top:4px}
+.offers-page .footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:44px;padding-top:20px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;font-size:13px;color:rgba(196,210,201,.82)}
+.offers-page .footer-bottom-links{display:flex;flex-wrap:wrap;gap:20px}
+
+/* Dark Mode */
+body.dark-mode.offers-page{--paper:#16241e;--ink:#f2ebdf;background:#16241e}
+body.dark-mode.offers-page .section-title,
+body.dark-mode.offers-page .offer-banner-body h2,
+body.dark-mode.offers-page .offer-card-body h3,
+body.dark-mode.offers-page .offer-season-box h3,
+body.dark-mode.offers-page .offer-perk-row{color:#f4ecde}
+body.dark-mode.offers-page .offer-banner-body p,
+body.dark-mode.offers-page .offer-card-body p,
+body.dark-mode.offers-page .offer-season-box p{color:#c9d0c7}
+body.dark-mode.offers-page .offer-feature-banner,
+body.dark-mode.offers-page .offer-card,
+body.dark-mode.offers-page .offer-season-box{background:#21352c;border-color:rgba(223,182,111,.24)}
+body.dark-mode.offers-page .offer-copy-btn,
+body.dark-mode.offers-page .offer-filter-btn{background:#182a22;color:#f3ebdd;border-color:rgba(223,182,111,.35)}
+body.dark-mode.offers-page .offer-filter-btn.active{background:var(--gold);color:#1c261e;border-color:var(--gold)}
+body.dark-mode.offers-page .offer-perks .section-title,
+body.dark-mode.offers-page .offer-cta-content h2{color:#fff}
+
+html[dir="rtl"] body.offers-page{text-align:right}
+@media(max-width:1199px){.offers-page .site-nav{background:rgba(12,39,32,.97)}.offers-page .navbar-nav{align-items:flex-start!important}.offers-page .site-nav .nav-link{padding:9px 0!important}}
+@media(max-width:767px){.offer-banner-body{padding:26px 22px}.footer-subgrid{grid-template-columns:1fr}}
+/* Solid Mobile & Tablet Navbar Override */
+@media (max-width: 1199px) {
+  .site-nav,
+  body .site-nav,
+  .site-nav.scrolled,
+  body .site-nav.scrolled {
+    background: rgba(11, 37, 29, 0.98) !important;
+    backdrop-filter: blur(14px);
+    box-shadow: 0 10px 26px rgba(4, 18, 14, 0.3);
+  }
+  .site-nav .navbar-collapse {
+    background: #0b261d !important;
+    border: 1px solid rgba(223, 182, 111, 0.24);
+    border-radius: 16px;
+    margin-top: 12px;
+    padding: 14px 18px 18px;
+    box-shadow: 0 18px 38px rgba(4, 18, 14, 0.42);
+  }
+}

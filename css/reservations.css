@@ -1,0 +1,163 @@
+/* StayScape Reservations Desk — Concept 01 Editorial Design */
+.reservations-page{background:var(--paper);overflow-x:hidden}
+.reservations-page .site-nav{padding:16px 0;background:linear-gradient(180deg,rgba(6,24,19,.86) 0%,rgba(6,24,19,.32) 68%,transparent 100%)}
+.reservations-page .site-nav.scrolled{background:rgba(12,39,32,.97);backdrop-filter:blur(14px);padding:10px 0;box-shadow:0 10px 28px rgba(5,20,16,.28)}
+.reservations-page .site-nav .navbar-nav{gap:2px}
+.reservations-page .site-nav .nav-link{padding:12px 9px!important;white-space:nowrap}
+.reservations-page .brand-mark-svg{width:34px;height:34px;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+.reservations-page .nav-tools .icon-btn{border-color:rgba(255,255,255,.42);background:rgba(8,28,22,.36);backdrop-filter:blur(6px)}
+
+/* Hero */
+.res-hero{min-height:460px;height:min(520px,68vh);position:relative;display:flex;align-items:center;background:#102a22;padding-bottom:44px}
+.res-hero-bg{position:absolute;inset:0;background:url("../assets/Luxury Tropical Resort at Sunset.png") center/cover no-repeat}
+.res-hero-overlay{position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,26,21,.92) 0%,rgba(7,30,24,.72) 52%,rgba(9,34,28,.28) 100%),linear-gradient(180deg,rgba(5,22,18,.42) 0%,transparent 35%,rgba(6,24,19,.52) 100%)}
+.res-hero-content{position:relative;z-index:3;padding-top:68px;color:#fff}
+.res-eyebrow{font-size:10px;letter-spacing:3.2px;font-weight:700;color:#e9c98d;display:inline-flex;align-items:center;gap:12px;margin-bottom:14px}
+.res-eyebrow span{width:30px;height:1px;background:rgba(233,201,141,.78)}
+.res-hero h1{font:400 clamp(40px,5vw,66px)/1.05 var(--serif);letter-spacing:-1.2px;color:#fff;max-width:720px;margin:0 0 14px}
+.res-hero-content>p{max-width:540px;color:rgba(246,243,236,.9);font-size:14.5px;line-height:1.72;margin:0}
+
+.res-hero-wave{position:absolute;left:0;right:0;bottom:-1px;z-index:2;line-height:0;pointer-events:none}
+.res-hero-wave svg{width:100%;height:78px;display:block}
+.res-stroke-gold{fill:none;stroke:rgba(223,182,111,.46);stroke-width:1.8}
+.res-fill-paper{fill:var(--paper)}
+.res-fill-footer{fill:#0a221a}
+
+.organic-section{position:relative;overflow:hidden}
+.res-palm{position:absolute;width:230px;height:auto;color:#5b6d5e;opacity:.12;pointer-events:none;z-index:0}
+.res-palm-right{right:-42px;top:24px}
+.res-wave-top,.res-wave-bottom{line-height:0;width:100%;pointer-events:none;position:relative;z-index:2}
+.res-wave-top svg,.res-wave-bottom svg{width:100%;height:54px;display:block}
+
+.reservations-page .section-title{font:400 clamp(28px,3.2vw,40px)/1.14 var(--serif);color:var(--forest)}
+.reservations-page .eyebrow{font-size:10px;letter-spacing:2.8px;color:#8f6b3e}
+.reservations-page .light-eyebrow{color:#e9c98d}
+.reservations-page .section-copy{font-size:14px;line-height:1.75;color:#5b6359}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .65s ease,transform .65s ease}
+.reveal.is-visible{opacity:1;transform:none}
+
+/* Studio & Prefill Banner */
+.res-studio{padding:52px 0 92px;background:var(--paper)}
+.res-prefill-banner{background:#f5ecdc;border:1px solid rgba(223,182,111,.65);border-radius:18px;padding:18px 24px}
+.res-prefill-icon{width:44px;height:44px;border-radius:50%;background:var(--forest);color:var(--gold);display:grid;place-items:center;font-size:20px;flex-shrink:0}
+.res-prefill-banner small{display:block;font-size:10px;font-weight:700;letter-spacing:1.8px;color:#8f6b3e;margin-bottom:2px}
+.res-prefill-banner h2{font:500 22px/1.2 var(--serif);color:var(--forest);margin:0}
+
+.res-form-panel,.res-confirmed-card{background:#fffaf1;border:1px solid rgba(18,56,44,.12);border-radius:24px;padding:34px;box-shadow:0 20px 44px rgba(16,46,36,.07)}
+.res-step-heading{font:600 15px/1.3 var(--sans);color:var(--forest);display:flex;align-items:center;gap:10px;padding-bottom:10px;border-bottom:1px solid rgba(18,56,44,.12);margin-bottom:16px}
+.res-step-heading span{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--forest);color:var(--gold);font-size:11px;font-weight:700}
+
+#resBookingForm label:not(.res-addon-check){display:block;font-size:10px;font-weight:700;letter-spacing:1.2px;color:#7d6b52;margin-bottom:6px}
+#resBookingForm input[type="text"],#resBookingForm input[type="email"],#resBookingForm input[type="tel"],#resBookingForm input[type="date"],#resBookingForm select,#resBookingForm textarea{width:100%;border:1px solid rgba(18,56,44,.18);background:#fff;border-radius:12px;padding:11px 14px;font-size:13.5px;color:var(--forest);outline:none;transition:border-color .2s}
+#resBookingForm input:focus,#resBookingForm select:focus,#resBookingForm textarea:focus{border-color:var(--forest)}
+
+.res-promo-group{display:flex;gap:6px}
+.res-promo-group input{flex:1;min-width:0}
+.res-promo-group button{border:1px solid var(--forest);background:var(--forest);color:#fff;border-radius:12px;padding:0 16px;font-size:12px;font-weight:700;cursor:pointer}
+.res-promo-group button:hover{background:#1c4f3e}
+
+.res-addon-check{display:flex;align-items:flex-start;gap:10px;padding:12px 13px;border-radius:14px;background:#f5ecdc;border:1px solid rgba(18,56,44,.12);cursor:pointer;height:100%;transition:.2s}
+.res-addon-check:hover{border-color:var(--gold)}
+.res-addon-check input{margin-top:4px;accent-color:var(--forest)}
+.res-addon-check strong{display:block;font-size:12.5px;color:var(--forest)}
+.res-addon-check small{display:block;font-size:11px;color:#62685e}
+
+/* Confirmation Card */
+.res-confirm-badge{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:30px;background:#102e24;color:var(--gold);font-size:11px;font-weight:700;letter-spacing:1.4px;margin-bottom:16px}
+.res-confirmed-card h2{font:500 32px/1.15 var(--serif);color:var(--forest);margin-bottom:10px}
+.res-receipt-box{background:#f5ecdc;border:1px solid rgba(18,56,44,.12);border-radius:16px;padding:20px;font-size:13.5px;display:grid;gap:10px;margin-top:20px}
+.res-receipt-row{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed rgba(18,56,44,.15);padding-bottom:8px}
+.res-receipt-row:last-child{border-bottom:0;padding-bottom:0;font-weight:700;font-size:15px}
+
+/* Right Sticky Summary */
+.res-summary-card{position:sticky;top:96px;background:#102e24;color:#fff;border:1px solid rgba(223,182,111,.42);border-radius:24px;padding:30px;box-shadow:0 24px 48px rgba(10,30,22,.16)}
+.res-tag{display:inline-block;padding:5px 12px;border-radius:24px;background:var(--gold);color:#1c261e;font-size:10px;font-weight:700;letter-spacing:1.4px;margin-bottom:12px}
+.res-summary-head h3{font:500 26px/1.2 var(--serif);color:#fff;margin:0 0 6px}
+.res-summary-head p{font-size:13px;color:rgba(235,232,224,.78);margin:0 0 20px}
+.res-summary-meta{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;background:rgba(255,255,255,.06);border-radius:16px;padding:16px;margin-bottom:20px}
+.res-summary-meta span{display:block;font-size:10px;letter-spacing:1.2px;text-transform:uppercase;color:#e9c98d;margin-bottom:3px}
+.res-summary-meta strong{font-size:13.5px;color:#fff}
+
+.res-price-list{display:flex;flex-direction:column;gap:10px;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,.15);margin-bottom:18px;font-size:13.5px}
+.res-price-list>div{display:flex;justify-content:space-between;gap:10px;color:rgba(235,232,224,.86)}
+.res-discount-line{color:#f0cf96!important}
+.res-grand-total{padding-top:10px;border-top:1px solid rgba(223,182,111,.35);font-size:16px;font-weight:700;color:#fff!important}
+.res-grand-total strong{font:600 22px/1 var(--serif);color:var(--gold)}
+
+.res-summary-perks p{font-size:12.5px;color:rgba(235,232,224,.82);margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.res-summary-perks i{color:var(--gold)}
+.res-summary-perks a{color:var(--gold);text-decoration:underline;font-weight:600}
+
+/* Privileges Band */
+.res-privileges{background:#102e24;color:#fff;position:relative;overflow:hidden}
+.res-priv-inner{padding:52px 0 64px;position:relative;z-index:2}
+.res-step-pill{background:rgba(255,255,255,.06);border:1px solid rgba(223,182,111,.28);border-radius:18px;padding:24px;height:100%}
+.res-step-pill span{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--gold);color:#1c261e;font-size:12px;font-weight:700;margin-bottom:14px}
+.res-step-pill h3{font:500 21px/1.25 var(--serif);color:#fff;margin-bottom:8px}
+.res-step-pill p{font-size:13.5px;line-height:1.7;color:rgba(235,232,224,.8);margin:0}
+
+/* Footer */
+.res-footer-shell{background:#0a221a;color:#fff;position:relative;overflow:hidden}
+.reservations-page .site-footer{background:#0a221a;padding:54px 0 32px}
+.reservations-page .footer-brand strong{font-size:30px}
+.reservations-page .footer-brand small{font-size:9px;letter-spacing:1.5px}
+.reservations-page .footer-about{max-width:340px;font-size:13.5px;line-height:1.75;color:rgba(214,224,217,.84);margin:16px 0 22px}
+.reservations-page .site-footer .social-links{display:flex;flex-wrap:wrap;gap:10px}
+.reservations-page .site-footer .social-links a{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.1);border:1px solid rgba(223,182,111,.25);color:#f3ece0;display:grid;place-items:center;font-size:15px}
+.reservations-page .site-footer .social-links a:hover{background:var(--gold);border-color:var(--gold);color:var(--forest)}
+.reservations-page .site-footer h6{font-size:13px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:#e6c58a;margin:6px 0 18px}
+.footer-subgrid{list-style:none;padding:0;margin:0;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px!important}
+.footer-subgrid a{font-size:13.5px;color:rgba(226,234,228,.88);transition:.2s}
+.footer-subgrid a:hover{color:var(--gold)}
+.reservations-page .footer-contact{font-size:13.5px;color:rgba(226,234,228,.88);margin-bottom:12px;display:flex;gap:10px}
+.reservations-page .footer-contact i{color:var(--gold)}
+.reservations-page .footer-contact-link{font-size:13.5px;font-weight:600;color:var(--gold);display:inline-flex;align-items:center;gap:6px;margin-top:4px}
+.reservations-page .footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:44px;padding-top:20px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;font-size:13px;color:rgba(196,210,201,.82)}
+.reservations-page .footer-bottom-links{display:flex;flex-wrap:wrap;gap:20px}
+
+/* Dark Mode */
+body.dark-mode.reservations-page{--paper:#16241e;--ink:#f2ebdf;background:#16241e}
+body.dark-mode.reservations-page .section-title,
+body.dark-mode.reservations-page .res-step-heading,
+body.dark-mode.reservations-page .res-prefill-banner h2,
+body.dark-mode.reservations-page .res-confirmed-card h2,
+body.dark-mode.reservations-page .res-addon-check strong{color:#f4ecde}
+body.dark-mode.reservations-page .section-copy,
+body.dark-mode.reservations-page .res-addon-check small,
+body.dark-mode.reservations-page #resBookingForm label:not(.res-addon-check){color:#c9d0c7}
+body.dark-mode.reservations-page .res-form-panel,
+body.dark-mode.reservations-page .res-confirmed-card{background:#1d3028;border-color:rgba(223,182,111,.24)}
+body.dark-mode.reservations-page .res-prefill-banner,
+body.dark-mode.reservations-page .res-addon-check,
+body.dark-mode.reservations-page .res-receipt-box{background:#253c32;border-color:rgba(223,182,111,.28);color:#f4ecde}
+body.dark-mode.reservations-page #resBookingForm input[type="text"],
+body.dark-mode.reservations-page #resBookingForm input[type="email"],
+body.dark-mode.reservations-page #resBookingForm input[type="tel"],
+body.dark-mode.reservations-page #resBookingForm input[type="date"],
+body.dark-mode.reservations-page #resBookingForm select,
+body.dark-mode.reservations-page #resBookingForm textarea{background:#16251f;border-color:rgba(223,182,111,.3);color:#f4ecde}
+body.dark-mode.reservations-page .res-privileges .section-title{color:#fff}
+
+html[dir="rtl"] body.reservations-page{text-align:right}
+@media(max-width:1199px){.reservations-page .site-nav{background:rgba(12,39,32,.97)}.reservations-page .navbar-nav{align-items:flex-start!important}.reservations-page .site-nav .nav-link{padding:9px 0!important}}
+@media(max-width:991px){.res-summary-card{position:static}}
+@media(max-width:767px){.res-form-panel{padding:24px 18px}.footer-subgrid{grid-template-columns:1fr}}
+/* Solid Mobile & Tablet Navbar Override */
+@media (max-width: 1199px) {
+  .site-nav,
+  body .site-nav,
+  .site-nav.scrolled,
+  body .site-nav.scrolled {
+    background: rgba(11, 37, 29, 0.98) !important;
+    backdrop-filter: blur(14px);
+    box-shadow: 0 10px 26px rgba(4, 18, 14, 0.3);
+  }
+  .site-nav .navbar-collapse {
+    background: #0b261d !important;
+    border: 1px solid rgba(223, 182, 111, 0.24);
+    border-radius: 16px;
+    margin-top: 12px;
+    padding: 14px 18px 18px;
+    box-shadow: 0 18px 38px rgba(4, 18, 14, 0.42);
+  }
+}
